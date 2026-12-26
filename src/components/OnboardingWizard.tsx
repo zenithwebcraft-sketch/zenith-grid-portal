@@ -5,14 +5,18 @@ import Link from 'next/link';
 import {
   ArrowLeft,
   ArrowRight,
+  BookOpen,
   CalendarDays,
   Check,
-  Copy,
-  Download,
+  CheckCircle2,
+  ImagePlus,
+  Loader2,
   Palette,
+  Send,
   Sparkles,
   Target,
   User,
+  Wand2,
 } from 'lucide-react';
 import { TagInput } from '@/components/TagInput';
 import type {
@@ -22,6 +26,7 @@ import type {
   CtaMechanismOption,
   NicheOption,
 } from '@/types/portal';
+import type { ProfileAnalysisResult } from '@/app/api/analyze-profile/route';
 
 interface OnboardingWizardProps {
   clientId: string;
@@ -139,13 +144,21 @@ function createDefaultConfig(clientId: string): BrandConfig {
         body: 'Inter',
       },
     },
+    knowledge_base: {
+      key_topics: [],
+      raw_knowledge_notes: '',
+    },
   };
 }
 
 export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
   const [step, setStep] = useState<number>(1);
-  const [showPreview, setShowPreview] = useState(false);
-  const [copied, setCopied] = useState(false);
+  const [analyzing, setAnalyzing] = useState(false);
+  const [analyzeError, setAnalyzeError] = useState<string | null>(null);
+  const [analyzeSuccess, setAnalyzeSuccess] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [submitted, setSubmitted] = useState(false);
   const [config, setConfig] = useState<BrandConfig>(() =>
     createDefaultConfig(clientId)
   );
@@ -188,6 +201,13 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
               ...data.visual_brand_kit?.typography,
             },
           },
+          knowledge_base: {
+            key_topics: data.knowledge_base?.key_topics ?? prev.knowledge_base?.key_topics ?? [],
+            raw_knowledge_notes:
+              data.knowledge_base?.raw_knowledge_notes ??
+              prev.knowledge_base?.raw_knowledge_notes ??
+              '',
+          },
         }));
       } catch {
         // Ignorar si no existe aún
@@ -207,15 +227,6 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
       ),
     [config.cadence_and_pillars.pillars]
   );
-
-  const formattedJson = useMemo(() => {
-    const output: BrandConfig = {
-      ...config,
-      client_id: clientId,
-      updated_at: new Date().toISOString(),
-    };
-    return JSON.stringify(output, null, 2);
-  }, [config, clientId]);
 
   function togglePreferredDay(day: string) {
     const current = config.cadence_and_pillars.preferred_days;
@@ -250,100 +261,149 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
     });
   }
 
-  function handleDownloadJson() {
-    const blob = new Blob([formattedJson], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'brand_config.json';
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    URL.revokeObjectURL(url);
-  }
+  async function handleAnalyzeScreenshot(
+    e: React.ChangeEvent<HTMLInputElement>
+  ) {
+    const file = e.target.files?.[0];
+    if (!file) return;
 
-  async function handleCopyJson() {
+    setAnalyzing(true);
+    setAnalyzeError(null);
+    setAnalyzeSuccess(false);
+
     try {
-      await navigator.clipboard.writeText(formattedJson);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    } catch {
-      // Fallback silencioso
+      const formData = new FormData();
+      formData.append('image', file);
+
+      const res = await fetch('/api/analyze-profile', {
+        method: 'POST',
+        body: formData,
+      });
+
+      const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.error || 'No se pudo analizar la captura.');
+      }
+
+      const analysis = data.analysis as ProfileAnalysisResult;
+      setConfig((prev) => ({
+        ...prev,
+        identity: {
+          ...prev.identity,
+          ig_handle: analysis.ig_handle || prev.identity.ig_handle,
+          display_name: analysis.display_name || prev.identity.display_name,
+          niche: analysis.niche || prev.identity.niche,
+          account_size: analysis.account_size || prev.identity.account_size,
+        },
+        brand_context: {
+          ...prev.brand_context,
+          bio_promise: analysis.bio_promise || prev.brand_context.bio_promise,
+          tone_of_voice:
+            analysis.tone_of_voice?.length > 0
+              ? analysis.tone_of_voice
+              : prev.brand_context.tone_of_voice,
+          jobs_to_be_done:
+            analysis.jobs_to_be_done?.length === 3
+              ? analysis.jobs_to_be_done
+              : prev.brand_context.jobs_to_be_done,
+          main_objections:
+            analysis.main_objections?.length === 2
+              ? analysis.main_objections
+              : prev.brand_context.main_objections,
+          main_offer: analysis.main_offer || prev.brand_context.main_offer,
+          dm_keywords:
+            analysis.dm_keywords?.length > 0
+              ? analysis.dm_keywords
+              : prev.brand_context.dm_keywords,
+        },
+        visual_brand_kit: {
+          ...prev.visual_brand_kit,
+          colors: {
+            ...prev.visual_brand_kit.colors,
+            ...analysis.colors,
+          },
+        },
+      }));
+      setAnalyzeSuccess(true);
+    } catch (err) {
+      setAnalyzeError(
+        err instanceof Error
+          ? err.message
+          : 'Ocurrió un error al analizar la captura.'
+      );
+    } finally {
+      setAnalyzing(false);
+      e.target.value = '';
     }
   }
 
-  if (showPreview) {
+  async function handleSubmitOnboarding() {
+    setSubmitting(true);
+    setSubmitError(null);
+
+    try {
+      const payload: BrandConfig = {
+        ...config,
+        client_id: clientId,
+        updated_at: new Date().toISOString(),
+      };
+
+      const res = await fetch('/api/submit-onboarding', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+
+      const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.error || 'No se pudo enviar tu configuración.');
+      }
+
+      setSubmitted(true);
+    } catch (err) {
+      setSubmitError(
+        err instanceof Error
+          ? err.message
+          : 'Ocurrió un error al enviar tu configuración.'
+      );
+    } finally {
+      setSubmitting(false);
+    }
+  }
+
+  if (submitted) {
     return (
-      <div className="mx-auto max-w-4xl space-y-6">
-        <div className="flex flex-col justify-between gap-4 rounded-2xl border border-white/[0.08] bg-[#111622] p-6 sm:flex-row sm:items-center">
-          <div>
-            <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-medium text-emerald-300">
-              <Check className="h-3.5 w-3.5" />
-              <span>Configuración lista</span>
-            </div>
-            <h1 className="mt-2 text-xl font-semibold text-white">
-              Vista previa de <code className="font-mono text-indigo-300">brand_config.json</code>
-            </h1>
-            <p className="mt-1 text-sm text-slate-400">
-              Guarda este archivo en{' '}
-              <code className="rounded bg-white/[0.06] px-1.5 py-0.5 font-mono text-xs text-slate-200">
-                /public/data/clients/{clientId}/brand_config.json
-              </code>
-            </p>
+      <div className="mx-auto max-w-2xl py-8">
+        <div className="rounded-3xl border border-emerald-500/30 bg-[#111622] p-8 text-center shadow-2xl shadow-emerald-950/20 sm:p-10">
+          <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl border border-emerald-500/30 bg-emerald-500/15 text-emerald-300">
+            <CheckCircle2 className="h-8 w-8" />
           </div>
 
-          <div className="flex flex-wrap gap-2.5">
-            <button
-              type="button"
-              onClick={() => setShowPreview(false)}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-white/[0.08] bg-white/[0.03] px-3.5 py-2 text-xs font-medium text-slate-300 transition hover:bg-white/[0.07]"
-            >
-              <ArrowLeft className="h-3.5 w-3.5" />
-              <span>Editar pasos</span>
-            </button>
-            <button
-              type="button"
-              onClick={handleCopyJson}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-500/30 bg-indigo-500/15 px-3.5 py-2 text-xs font-medium text-indigo-200 transition hover:bg-indigo-500/25"
-            >
-              {copied ? (
-                <>
-                  <Check className="h-3.5 w-3.5 text-emerald-400" />
-                  <span>¡JSON Copiado!</span>
-                </>
-              ) : (
-                <>
-                  <Copy className="h-3.5 w-3.5" />
-                  <span>Copiar JSON</span>
-                </>
-              )}
-            </button>
-            <button
-              type="button"
-              onClick={handleDownloadJson}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 px-4 py-2 text-xs font-medium text-white shadow-lg shadow-indigo-500/20 transition hover:from-indigo-500 hover:to-violet-500"
-            >
-              <Download className="h-3.5 w-3.5" />
-              <span>Descargar brand_config.json</span>
-            </button>
-          </div>
-        </div>
+          <h1 className="mt-6 text-2xl font-semibold text-white">
+            ¡Listo! Recibimos tu información.
+          </h1>
+          <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-slate-300">
+            Estamos preparando tu grilla estratégica y te notificaremos cuando
+            esté lista en tu portal.
+          </p>
 
-        <div className="overflow-hidden rounded-2xl border border-white/[0.08] bg-[#080A0F]">
-          <div className="flex items-center justify-between border-b border-white/[0.08] px-4 py-2.5">
-            <span className="font-mono text-xs text-slate-400">
-              brand_config.json
-            </span>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/dashboard"
-              className="text-xs font-medium text-indigo-400 hover:text-indigo-300"
+              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 px-5 py-2.5 text-sm font-medium text-white shadow-lg shadow-indigo-500/25 transition hover:from-indigo-500 hover:to-violet-500"
             >
-              Volver a mi Grilla →
+              <span>Ir a mi Portal</span>
+              <ArrowRight className="h-4 w-4" />
             </Link>
+            <button
+              type="button"
+              onClick={() => setSubmitted(false)}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-white/[0.08] bg-white/[0.03] px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/[0.07]"
+            >
+              <ArrowLeft className="h-4 w-4" />
+              <span>Editar configuración</span>
+            </button>
           </div>
-          <pre className="max-h-[540px] overflow-auto p-4 font-mono text-xs leading-relaxed text-slate-200">
-            {formattedJson}
-          </pre>
         </div>
       </div>
     );
@@ -422,6 +482,68 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
               <p className="text-xs text-slate-400">
                 Datos base del perfil de Instagram y canal de comunicación.
               </p>
+            </div>
+
+            {/* AI Autofill from Instagram Screenshot */}
+            <div className="rounded-2xl border border-indigo-500/30 bg-gradient-to-br from-indigo-500/10 via-violet-500/10 to-transparent p-4 sm:p-5">
+              <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+                <div className="space-y-1">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-300">
+                    <Wand2 className="h-3.5 w-3.5" />
+                    <span>Autocompletado inteligente con IA</span>
+                  </div>
+                  <p className="text-sm font-medium text-white">
+                    ¿Quieres ahorrar tiempo? Sube una captura de tu perfil de
+                    Instagram y nuestra IA pre-llenará tu configuración.
+                  </p>
+                  <p className="text-xs text-slate-400">
+                    Extraemos tu bio, tono, oferta, palabras clave y paleta de
+                    colores automáticamente (PNG, JPG o WEBP).
+                  </p>
+                </div>
+
+                <label
+                  className={`inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl border border-indigo-400/40 bg-indigo-600 px-4 py-2.5 text-xs font-semibold text-white shadow-lg shadow-indigo-500/20 transition hover:bg-indigo-500 ${
+                    analyzing ? 'pointer-events-none opacity-70' : ''
+                  }`}
+                >
+                  {analyzing ? (
+                    <>
+                      <Loader2 className="h-4 w-4 animate-spin" />
+                      <span>Analizando perfil...</span>
+                    </>
+                  ) : (
+                    <>
+                      <ImagePlus className="h-4 w-4" />
+                      <span>Subir captura de IG</span>
+                    </>
+                  )}
+                  <input
+                    type="file"
+                    accept="image/png,image/jpeg,image/webp"
+                    onChange={handleAnalyzeScreenshot}
+                    disabled={analyzing}
+                    className="hidden"
+                  />
+                </label>
+              </div>
+
+              {analyzeSuccess && (
+                <div className="mt-3 flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-300">
+                  <Check className="h-4 w-4 shrink-0" />
+                  <span>
+                    ¡Perfil analizado! Pre-llenamos tu identidad, contexto de
+                    marca y colores. Revisa y ajusta lo que necesites en los
+                    siguientes pasos.
+                  </span>
+                </div>
+              )}
+
+              {analyzeError && (
+                <div className="mt-3 rounded-xl border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs text-rose-300">
+                  {analyzeError}
+                </div>
+              )}
             </div>
 
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -750,6 +872,59 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
               }
               hint="Palabras que los usuarios comentarán o enviarán por DM."
             />
+
+            {/* Knowledge Base Section */}
+            <div className="space-y-4 rounded-2xl border border-white/[0.08] bg-[#0B0E14]/70 p-4 sm:p-5">
+              <div>
+                <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-300">
+                  <BookOpen className="h-3.5 w-3.5" />
+                  <span>Tus temas clave / Base de conocimiento</span>
+                </div>
+                <p className="mt-1 text-xs text-slate-400">
+                  Indica de 3 a 5 temas o servicios sobre los que quieres educar.
+                  Si no tienes documentos propios, usaremos esto para investigar
+                  y crear tu base de conocimiento.
+                </p>
+              </div>
+
+              <TagInput
+                label="Temas o servicios clave (3 a 5)"
+                placeholder="Ej. Tarot terapéutico, Barras de Access, Coaching emocional..."
+                tags={config.knowledge_base?.key_topics ?? []}
+                onChange={(tags) =>
+                  setConfig({
+                    ...config,
+                    knowledge_base: {
+                      raw_knowledge_notes:
+                        config.knowledge_base?.raw_knowledge_notes ?? '',
+                      key_topics: tags,
+                    },
+                  })
+                }
+                hint="Presiona Enter o coma después de cada tema."
+              />
+
+              <div>
+                <label className="mb-1.5 block text-xs font-medium text-slate-300">
+                  FAQs, lista de servicios o texto de referencia (opcional)
+                </label>
+                <textarea
+                  rows={4}
+                  value={config.knowledge_base?.raw_knowledge_notes ?? ''}
+                  onChange={(e) =>
+                    setConfig({
+                      ...config,
+                      knowledge_base: {
+                        key_topics: config.knowledge_base?.key_topics ?? [],
+                        raw_knowledge_notes: e.target.value,
+                      },
+                    })
+                  }
+                  placeholder="Pega aquí tus preguntas frecuentes, detalles de tus sesiones/productos, precios o notas clave para alimentar tu grilla..."
+                  className="w-full rounded-xl border border-white/[0.08] bg-[#0B0E14] px-3.5 py-2.5 text-sm text-white placeholder-slate-500 outline-none focus:border-indigo-500/60"
+                />
+              </div>
+            </div>
           </div>
         )}
 
@@ -1137,12 +1312,18 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
           </div>
         )}
 
+        {submitError && (
+          <div className="mt-5 rounded-xl border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-xs text-rose-300">
+            {submitError}
+          </div>
+        )}
+
         {/* Navigation Footer */}
         <div className="mt-8 flex items-center justify-between border-t border-white/[0.08] pt-5">
           <button
             type="button"
             onClick={() => setStep((s) => Math.max(1, s - 1))}
-            disabled={step === 1}
+            disabled={step === 1 || submitting}
             className="inline-flex items-center gap-1.5 rounded-xl border border-white/[0.08] bg-white/[0.03] px-4 py-2 text-xs font-medium text-slate-300 transition hover:bg-white/[0.07] disabled:opacity-40"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
@@ -1161,11 +1342,21 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
           ) : (
             <button
               type="button"
-              onClick={() => setShowPreview(true)}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 px-5 py-2 text-xs font-medium text-white shadow-lg shadow-emerald-500/20 transition hover:from-emerald-500 hover:to-teal-500"
+              onClick={handleSubmitOnboarding}
+              disabled={submitting}
+              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 px-5 py-2.5 text-xs font-semibold text-white shadow-lg shadow-emerald-500/20 transition hover:from-emerald-500 hover:to-teal-500 disabled:opacity-60"
             >
-              <Check className="h-3.5 w-3.5" />
-              <span>Generar brand_config.json</span>
+              {submitting ? (
+                <>
+                  <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                  <span>Enviando configuración...</span>
+                </>
+              ) : (
+                <>
+                  <Send className="h-3.5 w-3.5" />
+                  <span>Enviar mi configuración →</span>
+                </>
+              )}
             </button>
           )}
         </div>

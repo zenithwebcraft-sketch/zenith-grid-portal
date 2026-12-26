@@ -68,6 +68,10 @@ export interface BrandConfig {
       body: string;
     };
   };
+  knowledge_base?: {
+    key_topics: string[];
+    raw_knowledge_notes?: string;
+  };
 }
 
 export interface GridItem {
