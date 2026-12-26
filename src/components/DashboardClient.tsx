@@ -107,7 +107,7 @@ const SAMPLE_DEMO_ITEMS: GridItem[] = [
     script_or_slides: [
       '0-3s: Gancho con resultado real y prueba en pantalla.',
       '3-18s: Desglosa el flujo: Reel educativo → Palabra clave → DM automatizado.',
-      '18-30s: Invitación a implementar el sistema con Zenith Grid Portal.',
+      '18-30s: Invitación a implementar el sistema con Zenith Studio Portal.',
     ],
     caption:
       'No necesitas 100K seguidores para facturar con Instagram.\n\nNecesitas un embudo claro desde tu contenido hasta tu DM.\n\nComenta GRID para ver cómo lo implementamos.',

@@ -58,7 +58,7 @@ export function LoginForm() {
         </div>
         <div>
           <h1 className="text-xl font-semibold tracking-tight text-white">
-            Zenith Grid Portal
+            Zenith Studio Portal
           </h1>
           <p className="text-xs text-slate-400">
             Acceso de clientes · studio.zenithwebcraft.com

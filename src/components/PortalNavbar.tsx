@@ -44,7 +44,7 @@ export function PortalNavbar({ user }: PortalNavbarProps) {
             </div>
             <div className="leading-tight">
               <span className="block text-sm font-semibold tracking-tight text-white">
-                Zenith Grid Portal
+                Zenith Studio Portal
               </span>
               <span className="block text-[11px] font-medium text-slate-400">
                 by ZenithWebCraft

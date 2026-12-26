@@ -13,7 +13,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Zenith Grid Portal | ZenithWebCraft',
+  title: 'Zenith Studio Portal | ZenithWebCraft',
   description:
     'Plataforma multi-cliente de estrategia y grilla mensual de Instagram por ZenithWebCraft.',
 };
