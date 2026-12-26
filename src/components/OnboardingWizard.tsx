@@ -684,21 +684,34 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
                   </summary>
                   <ol className="mt-2 list-decimal space-y-1.5 pl-4 leading-relaxed text-slate-300">
                     <li>
-                      Abre Telegram, busca{' '}
-                      <code className="rounded bg-white/[0.06] px-1 py-0.5 font-mono text-[11px] text-indigo-200">
+                      Abre{' '}
+                      <a
+                        href="https://t.me/userinfobot"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-mono text-[11px] font-medium text-indigo-300 underline decoration-indigo-400/50 underline-offset-2 transition hover:text-indigo-200"
+                      >
                         @userinfobot
-                      </code>{' '}
+                      </a>{' '}
                       y presiona <strong>Iniciar</strong> (
                       <code className="font-mono text-[11px]">/start</code>). Te
                       responderá con tu número en{' '}
                       <code className="font-mono text-[11px] text-emerald-300">
                         Id:
                       </code>{' '}
-                      (cópialo y pégalo aquí).
+                      (cópialo y pégalo arriba).
                     </li>
                     <li>
-                      Antes de terminar, abre nuestro bot oficial y presiona{' '}
-                      <strong>Iniciar</strong> (
+                      Antes de terminar, abre nuestro bot oficial{' '}
+                      <a
+                        href="https://t.me/zwc_radar_bot"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-mono text-[11px] font-medium text-indigo-300 underline decoration-indigo-400/50 underline-offset-2 transition hover:text-indigo-200"
+                      >
+                        @zwc_radar_bot
+                      </a>{' '}
+                      y presiona <strong>Iniciar</strong> (
                       <code className="font-mono text-[11px]">/start</code>) para
                       autorizar que te enviemos tu contenido diario.
                     </li>
