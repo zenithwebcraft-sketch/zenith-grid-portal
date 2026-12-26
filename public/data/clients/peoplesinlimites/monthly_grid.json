@@ -1,7 +1,7 @@
 {
   "client_id": "peoplesinlimites",
   "month": "Enero 2027",
-  "updated_at": "2026-12-26T01:18:00.000Z",
+  "updated_at": "2026-12-26T02:46:23.825630Z",
   "items": [
     {
       "id": "psl-2027-01-01",
@@ -10,23 +10,25 @@
       "suggested_time": "11:00",
       "pillar": "Atracción",
       "format": "Trial Reel",
-      "topic": "Trial Reel + Stories: Empezar el año sin presión ni resoluciones imposibles",
-      "hook_3s": "No necesitas reinventarte hoy; solo necesitas bajar el ruido mental.",
+      "topic": "Empezando el año sin sobrecarga mental",
+      "hook_3s": "¿Quieres empezar el año con mil propósitos pero la cabeza no te da para más?",
       "cta_keyword": "CLARIDAD",
       "status": "Pendiente",
       "script_or_slides": [
-        "0-3s (Trial Reel): Toma serena con taza de té. Texto: 'No necesitas 12 metas nuevas hoy'.",
-        "3-15s: Explica por qué la sobrecarga de exigencias en enero agota antes de empezar.",
-        "15-25s: Propón una sola pregunta de claridad emocional para arrancar el mes.",
-        "Stories del día: Encuesta '¿Cómo amaneció tu mente hoy? A) En calma B) Con mil pendientes'."
+        "0-3s (Hook): ¿Quieres empezar el año con mil propósitos pero la cabeza no te da para más?",
+        "3-15s (Desarrollo): Cada enero nos exigimos metas imposibles arrastrando la misma fatiga mental del año anterior. ¿Y si este año el primer paso no es hacer más, sino soltar?",
+        "15-30s (Propuesta): Te acompaño a vaciar la mente y encontrar claridad emocional sin dogmas raros ni fórmulas rígidas.",
+        "30-45s (CTA): Comenta la palabra CLARIDAD y te cuento cómo una sesión 1:1 puede cambiar tu enfoque.",
+        "Idea de Story 1 del día: Una cajita de preguntas interactiva diciendo: '¿Con cuántas pestañas mentales abiertas arrancas este 2027?'",
+        "Idea de Story 2 del día: Una foto cálida con café o mate y texto: 'Menos presión, más espacio interno. ¿Empezamos?'"
       ],
-      "caption": "Enero no tiene que ser una carrera de productividad.\n\nAntes de llenar tu agenda de metas, date permiso de escuchar qué necesita tu mente para soltar la carga del año pasado.\n\nSi buscas empezar con serenidad y enfoque, comenta CLARIDAD y te cuento cómo trabajamos en sesión.",
+      "caption": "Empezar un nuevo ciclo no tiene por qué sentirse como una lista interminable de obligaciones que te ahogan. A veces, lo más valiente que puedes hacer por ti es detenerte y ordenar el caos interno. Si este año quieres avanzar con ligereza, sin dogmas ni presiones absurdas, estoy aquí para acompañarte. Comenta la palabra CLARIDAD y conversemos sobre tu espacio 1:1.",
       "hashtags": [
-        "#claridademocional",
-        "#bienestarmental",
-        "#coachingpersonal",
-        "#vidaconproposito",
-        "#peoplesinlimites"
+        "#ClaridadEmocional",
+        "#BienestarSinDogmas",
+        "#PazMental",
+        "#CrecimientoPersonal",
+        "#Sesion1a1"
       ]
     },
     {
@@ -61,26 +63,32 @@
       "suggested_time": "20:00",
       "pillar": "Oferta",
       "format": "Carrusel 4:5",
-      "topic": "Feed + Entrega en lote de guiones: Tu mapa de claridad 1:1 para arrancar el año",
-      "hook_3s": "Cuando todo se siente urgente, elegir bien se vuelve casi imposible.",
-      "cta_keyword": "SESION",
+      "topic": "Descubre el descanso profundo con Barras de Access",
+      "hook_3s": "¿Sientes que tu mente no se apaga ni durmiendo?",
+      "cta_keyword": "BARRAS",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Cuando todo se siente urgente, tu mente se bloquea.",
-        "Lámina 2: El problema no es falta de disciplina, es saturación emocional.",
-        "Lámina 3: En una Sesión 1:1 combinamos Coaching, Tarot o Barras de Access según lo que necesites.",
-        "Lámina 4: Sin dogmas ni juicios: un espacio práctico para ordenar tus decisiones.",
-        "Lámina 5 (CTA): Comenta SESION y te envío los detalles y horarios disponibles.",
-        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la semana 2 (4 al 10 de enero)."
+        "Lámina 1: ¿Sientes que tu mente no se apaga ni durmiendo?",
+        "Lámina 2: Vivimos en una época de hiperestimulación constante donde el agotamiento mental es casi la norma.",
+        "Lámina 3: Las Barras de Access son un método internacional presente en más de 170 países para relajar el sistema nervioso.",
+        "Lámina 4: Consiste en un toque suave sobre 32 puntos específicos de la cabeza, sin esfuerzo cognitivo ni posturas extrañas.",
+        "Lámina 5: Ofrece un descanso profundo que te ayuda a contrarrestar el burnout y la sobrecarga digital.",
+        "Lámina 6: Lo que experimentas: mente más silenciosa, relajación profunda y un descanso nocturno mucho más reparador.",
+        "Lámina 7: No es magia ni sugestión: es darle a tu cuerpo el espacio físico que necesita para soltar el estrés acumulado.",
+        "Lámina 8: ¿Te imaginas cómo sería vivir con menos ruido mental y mayor claridad para decidir?",
+        "Lámina 9 (CTA): Comenta BARRAS y agenda tu sesión 1:1 para experimentarlo tú mismo."
       ],
-      "caption": "Tomar decisiones importantes con la mente saturada solo genera más desgaste.\n\nEn nuestras sesiones 1:1 (Coaching, Tarot terapéutico o Barras de Access) creamos un espacio cálido y sin dogmas para que recuperes tu centro.\n\nComenta SESION y te comparto la información por DM.",
+      "caption": "La sobrecarga mental no se quita solo queriendo ignorarla; a veces el cuerpo necesita una vía directa para soltar el estrés. Las Barras de Access son una herramienta maravillosa y sin dogmas para regalarle a tu sistema nervioso el descanso que merece. Si estás cansado de sobrepensar todo el tiempo, comenta la palabra BARRAS y te mando toda la info para tu sesión.",
       "hashtags": [
-        "#sesion1a1",
-        "#coachingemocional",
-        "#tarotconsciente",
-        "#barrasdeaccess",
-        "#claridadmental"
-      ]
+        "#BarrasDeAccess",
+        "#SobrecargaMental",
+        "#RelajacionProfunda",
+        "#BienestarIntegral",
+        "#SaludEmocional"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "07a94c32330fcaf7304ec959792f043d5371d6913b6d371135ab82c8778c3a44",
+      "source_section_title": "El Lado Positivo de las Barras de Access: Orígenes, Beneficios, Tendencias, Casos de Éxito y Futuro (Parte 1)"
     },
     {
       "id": "psl-2027-01-04",
@@ -89,23 +97,25 @@
       "suggested_time": "12:30",
       "pillar": "Atracción",
       "format": "Trial Reel",
-      "topic": "Trial Reel + Stories: Por qué sientes cansancio aunque hayas dormido 8 horas",
-      "hook_3s": "Dormir 8 horas no descansa una mente que sigue resolviendo problemas.",
-      "cta_keyword": "BARRAS",
+      "topic": "Mitos y verdades sobre el Tarot",
+      "hook_3s": "¿Te da miedo lo que te puedan decir en una lectura de Tarot?",
+      "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "0-3s (Trial Reel): Primer plano mirando a cámara. Texto: '¿Duermes 8 horas y sigues agotada?'.",
-        "3-16s: Explica la diferencia entre cansancio físico y sobrecarga mental acumulada.",
-        "16-28s: Presenta las Barras de Access como una herramienta gentil para bajar el volumen mental.",
-        "Stories del día: Caja de preguntas '¿Qué pensamiento te roba más energía últimamente?'."
+        "0-3s (Hook): ¿Te da miedo lo que te puedan decir en una lectura de Tarot?",
+        "3-15s (Desarrollo): Es normal temerle a lo desconocido o pensar que una carta va a dictar un destino fatal. Pero el Tarot no es un juicio divino ni una sentencia fija.",
+        "15-30s (Propuesta): Es un espejo, un lenguaje simbólico que te ayuda a ver con claridad lo que ya está pasando en tu mente y tus emociones.",
+        "30-45s (CTA): Comenta SESION y descubre una lectura sincera, cálida y sin dogmas para ganar perspectiva.",
+        "Idea de Story 1 del día: Encuesta rápida: '¿Alguna vez te has leído el Tarot? Sí / Me da curiosidad'.",
+        "Idea de Story 2 del día: Texto reflexivo: 'El Tarot no define tu futuro, te muestra las herramientas que tienes hoy en el presente'."
       ],
-      "caption": "El descanso físico no siempre apaga el ruido mental.\n\nCuando llevas meses sosteniendo decisiones, pendientes y emociones en silencio, el cuerpo pide una pausa distinta.\n\nComenta BARRAS si quieres saber cómo funciona una sesión de Barras de Access.",
+      "caption": "Mucha gente me escribe diciendo: 'Tengo curiosidad por el Tarot, pero me da miedo que me digan algo malo'. Despreocúpate. En mis sesiones no hay fatalidades ni verdades absolutas impuestas; hay un espacio seguro para mirar tus procesos con honestidad y claridad. Comenta la palabra SESION y agendemos tu espacio.",
       "hashtags": [
-        "#sobrecargamental",
-        "#barrasdeaccess",
-        "#estresacumulado",
-        "#descansomental",
-        "#bienestarintegral"
+        "#LecturaDeTarot",
+        "#TarotSinDogmas",
+        "#ClaridadEmocional",
+        "#Autoconocimiento",
+        "#EspaciosSeguros"
       ]
     },
     {
@@ -115,25 +125,32 @@
       "suggested_time": "18:30",
       "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "Objeción #1: ¿Las Barras de Access realmente funcionan o es solo sugestión?",
-      "hook_3s": "\"¿Eso de las Barras de Access funciona de verdad o es pura sugestión?\"",
-      "cta_keyword": "BARRAS",
+      "topic": "Entendiendo la estructura del Tarot",
+      "hook_3s": "¿Sabes qué significan realmente las cartas del Tarot?",
+      "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: La duda más honesta que recibo sobre las Barras de Access.",
-        "Lámina 2: Es normal ser escéptica cuando has probado mil cosas para bajar el estrés.",
-        "Lámina 3: Qué pasa en sesión: toques suaves en 32 puntos de la cabeza que invitan al sistema nervioso a soltar alerta.",
-        "Lámina 4: No se trata de 'creer ciegamente', sino de observar cómo cambia tu diálogo interno después.",
-        "Lámina 5 (CTA): Comenta BARRAS y te cuento qué puedes esperar en tu primera sesión."
+        "Lámina 1: ¿Sabes qué significan realmente las cartas del Tarot?",
+        "Lámina 2: Lejos del misticismo rígido, el Tarot es un sistema estructurado de símbolos que refleja la psique humana.",
+        "Lámina 3: Los 22 Arcanos Mayores representan los grandes arquetipos, aprendizajes y transformaciones profundas de la vida.",
+        "Lámina 4: Los Arcanos Menores se dividen en cuatro palos tradicionales conectados con la experiencia cotidiana.",
+        "Lámina 5: Bastos (Fuego): Representan la voluntad, el impulso creador, la acción y la energía vital.",
+        "Lámina 6: Copas (Agua): Conectan directamente con los sentimientos, los vínculos, la intuición y el afecto.",
+        "Lámina 7: Espadas (Aire): Reflejan el pensamiento, la comunicación, la búsqueda de claridad y las decisiones.",
+        "Lámina 8: Oros (Tierra): Hablan de los recursos materiales, el oficio, la estabilidad y la concreción práctica.",
+        "Lámina 9: Cada carta es una llave para entender tu propio momento presente sin dogmas.",
+        "Lámina 10 (CTA): Comenta SESION y exploremos juntos lo que tus cartas tienen para decirte hoy."
       ],
-      "caption": "Si alguna vez pensaste que las Barras de Access son solo sugestión, este carrusel es para ti.\n\nNo necesitas tener fe ciega ni seguir ningún dogma. La experiencia es práctica, gentil y se siente en la ligereza mental al terminar.\n\nComenta BARRAS y resolvemos tus dudas por DM.",
+      "caption": "Conocer la estructura del Tarot nos ayuda a perderle el miedo y a entenderlo como lo que es: un lenguaje fascinante de autoconocimiento. Cada arcano es un espejo de nuestra propia experiencia humana. Si quieres explorar tus propias respuestas en un espacio cálido y sin fórmulas rígidas, comenta la palabra SESION.",
       "hashtags": [
-        "#barrasdeaccess",
-        "#accessconsciousness",
-        "#calmamnetal",
-        "#gestiondelestres",
-        "#saludmental"
-      ]
+        "#TarotEducativo",
+        "#ArcanosMayores",
+        "#Autoconocimiento",
+        "#TarotConsciente",
+        "#CrecimientoPersonal"
+      ],
+      "source_chunk_id": "00de4af5b25c6af6f02a98703a28b0aebb95d94bafb2e81a03d5913d00c71cc1",
+      "source_section_title": "1. Qué es el Tarot y cuál es su estructura (Parte 2)"
     },
     {
       "id": "psl-2027-01-06",
@@ -142,76 +159,91 @@
       "suggested_time": "12:00",
       "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "3 señales de que estás tomando decisiones desde el miedo y no desde la claridad",
-      "hook_3s": "Si tu decisión viene acompañada de urgencia en el pecho, espera un momento.",
-      "cta_keyword": "CLARIDAD",
+      "topic": "La simpleza y efectividad de las Barras de Access",
+      "hook_3s": "¿Y si relajar tu mente fuera más sencillo de lo que crees?",
+      "cta_keyword": "BARRAS",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: 3 señales de que decides desde el miedo (y no desde la claridad).",
-        "Lámina 2: Señal 1 — Buscas validación externa en 5 personas antes de actuar.",
-        "Lámina 3: Señal 2 — Sientes prisa artificial por cerrar algo para dejar de sentir incomodidad.",
-        "Lámina 4: Señal 3 — Ignoras tu intuición por miedo a decepcionar a otros.",
-        "Lámina 5 (CTA): Guarda este post y comenta CLARIDAD si estás frente a una decisión clave."
+        "Lámina 1: ¿Y si relajar tu mente fuera más sencillo de lo que crees?",
+        "Lámina 2: A veces buscamos soluciones hipercomplicadas para calmar el estrés diario.",
+        "Lámina 3: Una de las grandes fortalezas de las Barras de Access es su accesibilidad y naturalidad.",
+        "Lámina 4: No necesitas años de estudio ni creencias complejas para experimentar sus beneficios.",
+        "Lámina 5: Su formación oficial se completa en una única jornada presencial donde aprendes la técnica desde cero.",
+        "Lámina 6: Esto permite que terapeutas, coaches y personas de cualquier ámbito la sumen a su día a día.",
+        "Lámina 7: El verdadero poder de la técnica radica en su enfoque práctico y respetuoso con tu cuerpo.",
+        "Lámina 8: Un espacio donde simplemente te permites recibir y soltar la sobrecarga mental acumulada.",
+        "Lámina 9 (CTA): Comenta Barras y descubre cómo vivir con mayor ligereza mental este mes."
       ],
-      "caption": "Decidir desde el miedo suele disfrazarse de 'responsabilidad' o 'prisa'.\n\nAprender a distinguir la voz del temor de tu propia claridad cambia por completo el rumbo de tus proyectos y relaciones.\n\nComenta CLARIDAD si quieres trabajar una decisión importante juntos.",
+      "caption": "Cuidar de tu bienestar mental no debería sentirse como otra tarea pesada en tu agenda. Las Barras de Access ofrecen un camino directo, práctico y sin dogmas para liberar la tensión acumulada en el día a día. Si quieres regalarle a tu mente un respiro real, comenta la palabra BARRAS y te comparto los detalles para tu sesión.",
       "hashtags": [
-        "#tomadedecisiones",
-        "#claridademocional",
-        "#inteligenciaemocional",
-        "#autoconocimiento",
-        "#coachingdevida"
-      ]
+        "#BienestarMental",
+        "#AccessBars",
+        "#CuerpoYMente",
+        "#PazInterior",
+        "#TerapiasComplementarias"
+      ],
+      "source_chunk_id": "0c1fe088cb96c6c16477fb43b74febf71675324d4a8a56716863d3c7048f920c",
+      "source_section_title": "Orígenes, Filosofía y Fundamentos de los 32 Puntos (Parte 5)"
     },
     {
       "id": "psl-2027-01-07",
       "date": "2027-01-07",
       "day_name": "Jueves",
       "suggested_time": "08:00",
-      "pillar": "Atracción",
-      "format": "Reel",
-      "topic": "Meme de nicho / Reel: Cuando dices 'este año sí me priorizo' pero contestas correos a las 11 PM",
-      "hook_3s": "Yo: 'Este año mi paz mental es prioridad'. También yo a las 11:15 PM...",
-      "cta_keyword": "CLARIDAD",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "El arte y la historia detrás del Tarot",
+      "hook_3s": "¿De dónde viene la magia del Tarot?",
+      "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "0-3s (Meme de nicho): Audio en tendencia suave. Texto en pantalla: 'Yo prometiéndome calma este año / Mi mente a las 11 PM repasando todo'.",
-        "3-10s: Transición cálida con sonrisa cómplice.",
-        "10-20s: Mensaje breve: Priorizarte no es un discurso, es poner límites reales a tu energía.",
-        "20-25s: CTA sutil en texto: 'Comenta CLARIDAD si te viste reflejada'."
+        "Lámina 1: ¿De dónde viene la magia del Tarot?",
+        "Lámina 2: Durante siglos, el Tarot ha evolucionado desde juegos de salón hasta convertirse en un profundo mapa de la psique.",
+        "Lámina 3: Su historia se entrelaza con el arte, la literatura y el estudio de los símbolos universales.",
+        "Lámina 4: Lejos de ser un elemento oscuro o tenebroso, ha inspirado a artistas, pensadores y buscadores de autoconocimiento.",
+        "Lámina 5: Cada baraja es una obra de arte visual que nos conecta con relatos universales sobre el viaje humano.",
+        "Lámina 6: El 'Viaje del Loco' en los arcanos mayores resume perfectamente nuestras propias etapas de crecimiento y madurez.",
+        "Lámina 7: Estudiarlo y consultarlo es una forma maravillosa de conectar con tu intuición y narrativa personal.",
+        "Lámina 8: Sin dogmas, sin imposiciones, solo tú interpretando tu propio camino con ayuda de un guía.",
+        "Lámina 9 (CTA): Comenta SESION y vive tu propia experiencia de lectura consciente."
       ],
-      "caption": "Nos reímos porque pasa más de lo que admitimos.\n\nCuidar tu energía no significa desaparecer del mundo, sino dejar de exigirte estar disponible para todo menos para ti.\n\n¿Te pasó esta semana? Comenta CLARIDAD.",
+      "caption": "El Tarot tiene una historia rica y fascinante que va mucho más allá de los clichés populares. Es un puente hacia nuestra propia intuición y un espejo de nuestras vivencias. Si te apetece mirar tus propias historias con una nueva perspectiva, comenta la palabra SESION y agenda tu espacio 1:1 conmigo.",
       "hashtags": [
-        "#limitesanos",
-        "#pazmental",
-        "#rutinaconsciente",
-        "#autocuidadoemocional",
-        "#humorespiritual"
-      ]
+        "#HistoriaDelTarot",
+        "#Simbolismo",
+        "#IntuicionConsciente",
+        "#Sesion1a1",
+        "#CrecimientoPersonal"
+      ],
+      "source_chunk_id": "03582ae4c65acb93be49a0a50af70c8a640473d451b2569aa81bd531da543cfc",
+      "source_section_title": "Literatura, videojuegos y renacimiento artesanal (Parte 4)"
     },
     {
       "id": "psl-2027-01-08",
       "date": "2027-01-08",
       "day_name": "Viernes",
-      "suggested_time": "17:00",
-      "pillar": "Conexión",
-      "format": "Stories",
-      "topic": "Trial Reel + Stories: Ritual de cierre de semana laboral en 5 minutos",
-      "hook_3s": "Antes de cerrar tu viernes, saca esto de tu cabeza.",
-      "cta_keyword": "SESION",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Liberando la sobrecarga mental sin fórmulas rígidas",
+      "hook_3s": "¿Sientes que tu mente no se apaga ni para dormir?",
+      "cta_keyword": "CLARIDAD",
       "status": "Pendiente",
       "script_or_slides": [
-        "Story 1: Foto real de libreta y vela. 'Cierre de viernes sin culpa'.",
-        "Story 2: Ejercicio de 3 líneas: 1) Qué sí logré, 2) Qué suelto hasta el lunes, 3) Qué agradezco.",
-        "Story 3: Encuesta '¿Sueltas el trabajo hoy o te cuesta desconectar?'.",
-        "Trial Reel complementario (18s): 'Cómo desconectar la mente el viernes en 3 pasos simples'."
+        "0-3s (Hook): ¿Sientes que tu mente tiene 50 pestañas abiertas al mismo tiempo y ninguna responde?",
+        "3-15s: Vivimos intentando seguir fórmulas rígidas de productividad y bienestar que solo nos generan más presión. Y no, no necesitas meditar dos horas en el Tíbet para encontrar un respiro.",
+        "15-30s: A través de espacios seguros como las sesiones 1:1 de Coaching, Tarot o Barras de Access, te acompaño a liberar esa sobrecarga mental y recuperar tu centro de forma práctica y cálida.",
+        "30-45s (CTA): Comenta la palabra CLARIDAD y te envío toda la información para agendar tu espacio esta misma semana.",
+        "Idea de Story 1: Caja de preguntas interactiva: ¿Cuál es el pensamiento que más se repite en tu cabeza hoy? (Espacio para desahogo anónimo).",
+        "Idea de Story 2: Foto cálida preparando un té con la encuesta: ¿Necesitas una pausa real hoy? Sí, urgente / Como puedo."
       ],
-      "caption": "Cerrar la semana con intención evita que cargues los pendientes del viernes durante todo el fin de semana.\n\nSi sientes que tu mente no se apaga ni en sábado, escríbeme SESION por DM.",
+      "caption": "La sobrecarga mental no se resuelve con más autoexigencia, se resuelve creando espacios donde por fin puedas respirar sin juicios ni dogmas. Si sientes que tu mente va a mil por hora, estoy aquí para acompañarte a poner orden y calma. Comenta CLARIDAD y conversemos.",
       "hashtags": [
-        "#viernesconsciente",
-        "#desconexionmental",
-        "#habitossaludables",
-        "#coachingholistico",
-        "#peoplesinlimites"
+        "#SobrecargaMental",
+        "#ClaridadEmocional",
+        "#BienestarEmocional",
+        "#EspiritualidadSinDogmas",
+        "#Sesion1a1"
       ]
     },
     {
@@ -222,20 +254,20 @@
       "pillar": "Conexión",
       "format": "Reset",
       "topic": "Reset de Stories (24h sin publicar)",
-      "hook_3s": "Sábado de silencio en Stories para resetear el alcance orgánico.",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
       "cta_keyword": "",
       "status": "Pendiente",
       "script_or_slides": [
-        "Regla del día: 24 horas sin subir Stories.",
-        "Propósito: Recuperar visualización en la primera historia del domingo.",
-        "Tip: Interactuar de forma genuina con comentarios de la semana."
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
       ],
-      "caption": "Reset semanal de Stories (24h sin publicar).",
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
       "hashtags": [
-        "#resetsemanal",
-        "#descansodigital",
-        "#equilibrio",
-        "#mentecalmada",
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
         "#peoplesinlimites"
       ]
     },
@@ -244,53 +276,60 @@
       "date": "2027-01-10",
       "day_name": "Domingo",
       "suggested_time": "20:00",
-      "pillar": "Educación",
+      "pillar": "Oferta",
       "format": "Carrusel 4:5",
-      "topic": "Feed + Entrega en lote de guiones: Objeción #2 — Miedo a lo que salga en una lectura de Tarot",
-      "hook_3s": "\"Me da miedo hacerme una lectura de Tarot por si me sale algo malo.\"",
-      "cta_keyword": "CLARIDAD",
+      "topic": "El futuro del bienestar y las Barras de Access",
+      "hook_3s": "¿Qué pasaría si pudieras apagar el ruido mental de forma natural?",
+      "cta_keyword": "BARRAS",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: El miedo más común antes de una lectura de Tarot.",
-        "Lámina 2: El Tarot terapéutico no es una sentencia ni una bola de cristal fatalista.",
-        "Lámina 3: Es un espejo simbólico de tu momento actual para ver opciones que hoy no distingues.",
-        "Lámina 4: Aquí no predecimos tragedias: ordenamos preguntas, emociones y próximos pasos.",
-        "Lámina 5 (CTA): Comenta CLARIDAD si quieres vivir una lectura respetuosa y sin dogmas.",
-        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la semana 3 (11 al 17 de enero)."
+        "Lámina 1: ¿Qué pasaría si pudieras apagar el ruido mental de forma natural?",
+        "Lámina 2: El bienestar del futuro no busca fórmulas rígidas ni milagros mágicos; busca herramientas prácticas avaladas por la experiencia y el toque humano.",
+        "Lámina 3: Cada vez más estudios exploratorios y reportes de bienestar en entornos profesionales integran terapias corporales y energéticas suaves.",
+        "Lámina 4: Las Barras de Access se posicionan como una técnica clave para soltar la tensión acumulada en el día a día sin necesidad de complicarte.",
+        "Lámina 5: ¿Cómo funciona? A través de un toque suave en puntos específicos de la cabeza que ayuda a disipar cargas mentales y emocionales.",
+        "Lámina 6: No es magia ni sugestión ciega; es un espacio físico y energético para que tu sistema nervioso descanse profundamente.",
+        "Lámina 7: Imagina despertar de una sesión sintiendo que el peso en tus hombros finalmente se ha desvanecido.",
+        "Lámina 8 (CTA): ¿Listo para experimentar la ligereza en ti? Comenta Barras y agenda tu sesión presencial o virtual conmigo."
       ],
-      "caption": "Es completamente válido sentir respeto o nervios antes de una lectura de Tarot si alguna vez te dijeron que 'adivina el destino'.\n\nEn People Sin Límites usamos el Tarot como herramienta de autoconocimiento y claridad emocional, jamás para asustar ni imponer dogmas.\n\nComenta CLARIDAD si te gustaría probar una sesión.",
+      "caption": "El bienestar actual combina la ciencia del descanso con la calidez del toque humano. Las Barras de Access son ese espacio para que tu mente deje de correr y encuentre su propio ritmo de paz, sin dogmas ni complicaciones. Comenta Barras y descubre cómo vivirlo en carne propia.",
       "hashtags": [
-        "#tarotterapeutico",
-        "#tarotevolutivo",
-        "#autodescubrimiento",
-        "#espiritualidadsindogmas",
-        "#claridademocional"
-      ]
+        "#BarrasDeAccess",
+        "#BienestarMental",
+        "#RelajacionProfunda",
+        "#PazInterior",
+        "#PeopleSinLimites"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "14b088148f7ca011d28eb988b4e22173ad3ab81a70ab3b160b62351231a752bc",
+      "source_section_title": "Hacia Dónde se Dirige: Hoja de Ruta y Futuro de las Barras de Access (Parte 9)"
     },
     {
       "id": "psl-2027-01-11",
       "date": "2027-01-11",
       "day_name": "Lunes",
-      "suggested_time": "13:00",
+      "suggested_time": "12:30",
       "pillar": "Atracción",
       "format": "Trial Reel",
-      "topic": "Trial Reel + Stories: No todo pensamiento ansioso es una señal de intuición",
-      "hook_3s": "¿Cómo sabes si es tu intuición o solo ansiedad disfrazada?",
-      "cta_keyword": "CLARIDAD",
+      "topic": "Miedo a lo desconocido en el Tarot",
+      "hook_3s": "¿Te da miedo lo que te puedan decir en una lectura de Tarot?",
+      "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "0-3s (Trial Reel): Texto grande: '¿Intuición o ansiedad? Así las diferencias'.",
-        "3-14s: La ansiedad grita, apura y repite escenarios catastróficos.",
-        "14-24s: La intuición es serena, firme y no necesita convencerte con miedo.",
-        "Stories del día: Sticker deslizante '¿Qué tanto ruido mental sientes hoy?'."
+        "0-3s (Hook): ¿Te da miedo leerte el Tarot porque temes que te anuncien una tragedia?",
+        "3-15s: Es completamente normal sentir ese temor si nos han enseñado a ver el Tarot desde el miedo, el castigo o la adivinación fatalista.",
+        "15-30s: Pero la realidad es otra muy distinta: el Tarot no define tu destino de forma rígida, sino que funciona como un espejo simbólico lleno de arte e historia para mostrarte lo que ya sabes.",
+        "30-45s (CTA): En mis sesiones no hay dogmas ni sentencias oscuras. Comenta SESION y te acompaño a usar el Tarot como una herramienta clara de autoconocimiento.",
+        "Idea de Story 1: Encuesta rápida: ¿Alguna vez te has hecho una lectura de Tarot? Sí, me encantó / No, me da curiosidad pero respeto.",
+        "Idea de Story 2: Texto sobre fondo cálido: 'El futuro no está escrito en piedra; lo construyes con las decisiones de tu presente'."
       ],
-      "caption": "Confundir la ansiedad con la intuición nos hace frenar proyectos hermosos o tomar decisiones apresuradas.\n\nLa intuición nunca te habla desde el pánico.\n\nComenta CLARIDAD si quieres aprender a escuchar tu criterio interno.",
+      "caption": "El miedo al Tarot suele nacer de los mitos que lo rodean. Lejos de ser una sentencia mística inmutable, es una hermosa herramienta de introspección para conectar con tu propia intuición. Aquí no hay juicios ni temor, solo claridad para tu camino. Comenta SESION.",
       "hashtags": [
-        "#intuicion",
-        "#ansiedadmental",
-        "#claridadinterior",
-        "#bienestaremocional",
-        "#coachingconsciente"
+        "#LecturaDeTarot",
+        "#Autoconocimiento",
+        "#Intuicion",
+        "#TarotConsciente",
+        "#SesionesHolisticas"
       ]
     },
     {
@@ -300,25 +339,30 @@
       "suggested_time": "18:30",
       "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "Qué es el Reiki y cómo acompaña tu descanso emocional (sin dogmas)",
-      "hook_3s": "No necesitas 'saber meditar' para beneficiarte de una sesión de Reiki.",
+      "topic": "El Tarot como espejo simbólico a través del tiempo",
+      "hook_3s": "Seis siglos de historia convergen en cada carta de Tarot",
       "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Reiki explicado simple, cálido y sin misticismo exagerado.",
-        "Lámina 2: Es una práctica de acompañamiento energético suave que invita al cuerpo a salir del modo alerta.",
-        "Lámina 3: Ideal cuando sientes nudo emocional, saturación o dificultad para bajar revoluciones.",
-        "Lámina 4: No reemplaza atención médica; suma serenidad y presencia a tu proceso personal.",
-        "Lámina 5 (CTA): Comenta SESION para consultar disponibilidad presencial u online."
+        "Lámina 1: Seis siglos de historia convergen en cada carta de Tarot.",
+        "Lámina 2: Concebido originalmente en el Renacimiento para celebrar la belleza, el arte y la imaginación...",
+        "Lámina 3: ...el juego de cartas trascendió su época para convertirse en un lenguaje universal de símbolos.",
+        "Lámina 4: A lo largo de las generaciones, su misión principal no ha sido predecir desgracias, sino ofrecer un espejo honesto del alma humana.",
+        "Lámina 5: Cada arcano encapsula arquetipos que resuenan profundamente con nuestras alegrías, dudas y transiciones actuales.",
+        "Lámina 6: Cuando te acercas al Tarot sin dogmas ni fórmulas rígidas, descubres una narrativa artística que te ayuda a entender tu propio presente.",
+        "Lámina 7: No necesitas creer en lo imposible para aprovechar su sabiduría; solo necesitas curiosidad y apertura emocional.",
+        "Lámina 8 (CTA): Explora tus propios símbolos en un espacio seguro. Comenta SESION para agendar tu lectura de Tarot 1:1."
       ],
-      "caption": "Muchas personas creen que para tomar Reiki tienen que ser 'muy espirituales' o tener la mente en blanco.\n\nEn realidad, basta con darte una hora de pausa real para que tu cuerpo y tu mente suelten tensión.\n\nComenta SESION si quieres más detalles.",
+      "caption": "El Tarot ha acompañado a la humanidad durante seiscientos años no por magia oscura, sino por su profundo valor artístico y psicológico. Es un espejo simbólico que te devuelve respuestas llenas de arte y claridad. Comenta SESION para vivir esta experiencia.",
       "hashtags": [
-        "#reiki",
-        "#armonizacionenergetica",
-        "#calmaemocional",
-        "#autocuidado",
-        "#bienestarholistico"
-      ]
+        "#HistoriaDelTarot",
+        "#Arquetipos",
+        "#Simbolismo",
+        "#CrecimientoPersonal",
+        "#TarotTerapeutico"
+      ],
+      "source_chunk_id": "0eb3eb4001150c4162821c33840f1d696a6e7446c22df145d2363564aaf6021a",
+      "source_section_title": "Literatura, videojuegos y renacimiento artesanal (Parte 2)"
     },
     {
       "id": "psl-2027-01-13",
@@ -327,77 +371,89 @@
       "suggested_time": "12:00",
       "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "Coaching vs. Tarot vs. Barras de Access: ¿cuál elegir según tu momento?",
-      "hook_3s": "¿No sabes qué sesión necesitas hoy? Esta guía rápida te ayuda a elegir.",
-      "cta_keyword": "SESION",
+      "topic": "Ciencia exploratoria y bienestar con Barras de Access",
+      "hook_3s": "¿Funcionan realmente las Barras de Access o es solo sugestión?",
+      "cta_keyword": "BARRAS",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: ¿Coaching, Tarot o Barras de Access? Cómo elegir en 1 minuto.",
-        "Lámina 2: Elige Barras de Access si tu mente no para y necesitas silencio y ligereza.",
-        "Lámina 3: Elige Tarot terapéutico si necesitas perspectiva ante una duda o etapa de cambio.",
-        "Lámina 4: Elige Coaching si ya sabes qué quieres pero te cuesta estructurar el paso a paso.",
-        "Lámina 5 (CTA): Comenta SESION y te ayudo a elegir la mejor opción para ti."
+        "Lámina 1: ¿Funcionan realmente las Barras de Access o es solo sugestión?",
+        "Lámina 2: Esta es una de las dudas más comunes cuando escuchamos sobre terapias energéticas corporales.",
+        "Lámina 3: En los últimos años, diversas observaciones y evaluaciones exploratorias han puesto la mira en sus efectos sobre el estrés y la tensión cotidiana.",
+        "Lámina 4: Casos de estudio en entornos de alta exigencia han documentado descensos significativos en los niveles reportados de agobio y fatiga mental.",
+        "Lámina 5: Aunque cada persona vive un proceso único, el denominador común es una profunda sensación de descanso y relajación física.",
+        "Lámina 6: Las Barras de Access actúan facilitando que el cuerpo libere patrones de acumulación mental sin necesidad de análisis complejos.",
+        "Lámina 7: El resultado no es una promesa milagrosa, sino un espacio real para que recuperes tu claridad emocional y tu centro.",
+        "Lámina 8 (CTA): Comprueba sus beneficios por ti mismo(a). Comenta Barras y agenda tu sesión personalizada."
       ],
-      "caption": "No todas las etapas piden la misma herramienta.\n\nA veces necesitas ordenar ideas con Coaching, otras veces mirar una situación desde otro ángulo con el Tarot, y otras simplemente descansar la mente con Barras de Access.\n\nComenta SESION y lo vemos juntos por DM.",
+      "caption": "La gran pregunta: ¿sugestión o un espacio real de alivio? La exploración en torno a las Barras de Access nos muestra cómo el cuerpo responde positivamente cuando le permitimos soltar la sobrecarga. Vive la experiencia sin dogmas. Comenta Barras.",
       "hashtags": [
-        "#coachingpersonal",
-        "#tarot",
-        "#barrasdeaccess",
-        "#desarrollopersonal",
-        "#peoplesinlimites"
-      ]
+        "#BienestarHolistico",
+        "#SaludMental",
+        "#TerapiasIntegrativas",
+        "#BarrasDeAccess1a1",
+        "#CalmaEmocional"
+      ],
+      "source_chunk_id": "190590dac9379de349395fcddf0f4ecab72fe9bac58b6e6974a5af755c8d7d03",
+      "source_section_title": "Beneficios Reportados y Evidencia Científica Exploratoria (Parte 5)"
     },
     {
       "id": "psl-2027-01-14",
       "date": "2027-01-14",
       "day_name": "Jueves",
       "suggested_time": "08:00",
-      "pillar": "Oferta",
+      "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "Cómo es una Sesión 1:1 de Barras de Access de principio a fin",
-      "hook_3s": "Esto es exactamente lo que ocurre cuando llegas a tu primera sesión de Barras.",
-      "cta_keyword": "BARRAS",
+      "topic": "El arte y la visión moderna del Tarot",
+      "hook_3s": "Cuando el arte del Renacimiento se une con la visión moderna",
+      "cta_keyword": "CLARIDAD",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Paso a paso de tu primera sesión de Barras de Access.",
-        "Lámina 2: 1) Conversación breve y cálida para escuchar cómo llegas hoy.",
-        "Lámina 3: 2) Te recuestas cómoda, sin necesidad de hablar ni 'hacer nada'.",
-        "Lámina 4: 3) Toque suave en puntos específicos de la cabeza durante 45-60 min.",
-        "Lámina 5 (CTA): Comenta BARRAS y te envío los horarios de esta semana."
+        "Lámina 1: Cuando el arte del Renacimiento se une con la visión moderna del autoconocimiento.",
+        "Lámina 2: Exposiciones históricas han demostrado cómo las cartas clásicas del siglo XV y las icónicas ilustraciones del siglo XX dialogan con el arte contemporáneo.",
+        "Lámina 3: El Tarot nunca ha sido estático; ha evolucionado de la mano de artistas y pensadores que buscaron plasmar la psique humana en papel.",
+        "Lámina 4: Cada baraja es una obra de arte diseñada para activar tu intuición y conectar con tu mundo interior.",
+        "Lámina 5: Al mirar una lámina de Tarot, no estás viendo el futuro fijo; estás contemplando un lienzo de tus propias emociones actuales.",
+        "Lámina 6: Esto es lo que hacemos en cada lectura: traducir ese arte en claridad práctica para tu vida diaria.",
+        "Lámina 7: Sin fórmulas rígidas, sin juicios y con la calidez que mereces para ordenar tus pensamientos.",
+        "Lámina 8 (CTA): Encuentra el mensaje que tu mente necesita escuchar hoy. Comenta CLARIDAD para reservar tu sesión."
       ],
-      "caption": "La incertidumbre suele ser lo único que nos frena de probar algo que nos haría bien.\n\nUna sesión de Barras de Access es tranquila, respetuosa y diseñada para que tu mente respire.\n\nComenta BARRAS y te paso toda la info por DM.",
+      "caption": "El Tarot es un puente vivo entre el arte clásico y nuestra búsqueda actual de sentido. Cada carta es una obra que te invita a mirarte sin miedo y con total libertad. Comenta CLARIDAD y demos el primer paso hacia tu bienestar emocional.",
       "hashtags": [
-        "#barrasdeaccess",
-        "#primerasesion",
-        "#liberacionmental",
-        "#estreslaboral",
-        "#bienestarpersonal"
-      ]
+        "#ArteYTarot",
+        "#IntuicionConsciente",
+        "#ClaridadMental",
+        "#EspiritualidadCercana",
+        "#SesionDeTarot"
+      ],
+      "source_chunk_id": "0ec737cd08a0cc469889ea75e0f62f043e8ab6a2e107e75c8e1b778fe9677f3a",
+      "source_section_title": "Arte monumental y grandes exposiciones (Parte 2)"
     },
     {
       "id": "psl-2027-01-15",
       "date": "2027-01-15",
       "day_name": "Viernes",
-      "suggested_time": "16:30",
-      "pillar": "Conexión",
-      "format": "Stories",
-      "topic": "Trial Reel + Stories: Mitad de enero — qué soltar antes de la segunda quincena",
-      "hook_3s": "Llegamos a mitad de mes: ¿sigues cargando algo que ya no te corresponde?",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Liberando la sobrecarga mental sin fórmulas rígidas",
+      "hook_3s": "Si tu cabeza no para de dar vueltas ni siquiera cuando intentas dormir, detente un segundo a ver esto.",
       "cta_keyword": "CLARIDAD",
       "status": "Pendiente",
       "script_or_slides": [
-        "Story 1: Check-in de mitad de mes con tono cercano.",
-        "Story 2: Testimonio breve (anónimo) sobre claridad después de una sesión.",
-        "Story 3: Encuesta '¿Qué necesitas más hoy? A) Descanso mental B) Claridad para decidir'.",
-        "Trial Reel (20s): '3 frases para soltar la culpa cuando no llegas a todo'."
+        "0-3s (Hook): Si tu cabeza no para de dar vueltas ni siquiera cuando intentas dormir, detente un segundo a ver esto.",
+        "3-15s: La sobrecarga mental no se queta con frases cliché de positivismo tóxico ni obligándote a pensar en positivo. Lo que necesitas es un espacio seguro para soltar.",
+        "15-30s: A través de sesiones 1:1 de Coaching, Tarot o Barras de Access, te acompaño a ganar claridad emocional sin dogmas y a tu propio ritmo.",
+        "30-45s (CTA): Escribe la palabra CLARIDAD en los comentarios y te envío la información para agendar tu espacio esta misma semana.",
+        "Idea de Story 1: Encuesta interactiva. Pregunta: '¿Cómo se siente tu mente hoy?' con opciones 'Colapsada' y 'Neutra'.",
+        "Idea de Story 2: Caja de preguntas con el texto 'Cuéntame qué es lo que más te pesa mentalmente hoy'."
       ],
-      "caption": "No tienes que poder con todo al mismo tiempo.\n\nSi llegaste a mitad de enero sintiendo saturación, date permiso de recalibrar sin juzgarte.\n\nComenta CLARIDAD si necesitas acompañamiento.",
+      "caption": "A veces nos exigimos demasiado intentando resolver todo desde la misma mente que creó el problema. En People Sin Límites creo un espacio cálido y sin dogmas para que puedas respirar, ordenar tus ideas y recuperar tu centro emocional. Sin fórmulas mágicas, con acompañamiento real. Comenta CLARIDAD y conversemos.",
       "hashtags": [
-        "#mitaddemes",
-        "#autocompasion",
-        "#equilibrioemocional",
-        "#coachingcercano",
-        "#peoplesinlimites"
+        "#SobrecargaMental",
+        "#ClaridadEmocional",
+        "#BienestarEmocional",
+        "#PazMental",
+        "#PeopleSinLimites"
       ]
     },
     {
@@ -408,19 +464,20 @@
       "pillar": "Conexión",
       "format": "Reset",
       "topic": "Reset de Stories (24h sin publicar)",
-      "hook_3s": "Pausa de 24 horas en Stories para reiniciar el algoritmo semanal.",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
       "cta_keyword": "",
       "status": "Pendiente",
       "script_or_slides": [
-        "Regla del día: Sin Stories durante 24 horas.",
-        "Enfoque: Desconexión real y respuesta tranquila a DMs."
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
       ],
-      "caption": "Reset semanal de Stories (24h sin publicar).",
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
       "hashtags": [
-        "#resetdestories",
-        "#pausamental",
-        "#sabadoenpausa",
-        "#bienestar",
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
         "#peoplesinlimites"
       ]
     },
@@ -429,28 +486,33 @@
       "date": "2027-01-17",
       "day_name": "Domingo",
       "suggested_time": "20:00",
-      "pillar": "Conexión",
+      "pillar": "Oferta",
       "format": "Carrusel 4:5",
-      "topic": "Feed (Carrusel de historia) + Entrega en lote de guiones: Por qué creé People Sin Límites",
-      "hook_3s": "Durante años creí que pedir ayuda era señal de debilidad.",
-      "cta_keyword": "SESION",
+      "topic": "Reduciendo el estrés y la presión con Barras de Access",
+      "hook_3s": "¿Sabías que incluso en entornos corporativos de alta presión se valida el descanso mental profundo?",
+      "cta_keyword": "BARRAS",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Mi historia detrás de People Sin Límites.",
-        "Lámina 2: Vivía en piloto automático, cumpliendo expectativas y con la mente agotada.",
-        "Lámina 3: Descubrí herramientas como el Coaching, el Tarot consciente y las Barras sin tener que encajar en moldes rígidos.",
-        "Lámina 4: Hoy acompaño a personas reales que buscan calma y dirección práctica.",
-        "Lámina 5 (CTA): Gracias por estar aquí. Si quieres conversar, comenta SESION.",
-        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la semana 4 (18 al 24 de enero)."
+        "Lámina 1: ¿Y si tu mente pudiera descansar de verdad sin tener que irte a vivir a una montaña?",
+        "Lámina 2: En espacios corporativos y de alta exigencia, se ha demostrado que pequeñas pausas de relajación profunda transforman por completo el enfoque diario.",
+        "Lámina 3: Las Barras de Access actúan como ese 'botón de borrar' en un disco duro sobrecargado de pensamientos repetitivos y juicios.",
+        "Lámina 4: A través de un toque ligero en 32 puntos específicos de la cabeza, facilitamos que la carga mental acumulada empiece a disiparse.",
+        "Lámina 5: ¿Es solo sugestión? Lo que experimentas es un estado de relajación profunda donde tu sistema nervioso finalmente se permite soltar el control.",
+        "Lámina 6: Sin dogmas, sin posturas rígidas y adaptado completamente a lo que tu cuerpo necesita en este momento.",
+        "Lámina 7: Imagínate terminar tu semana sintiendo ligereza en lugar de agotamiento crónico.",
+        "Lámina 8 (CTA): Da el primer paso hacia tu bienestar. Comenta Barras y agenda tu sesión 1:1 hoy mismo."
       ],
-      "caption": "Detrás de cada sesión hay una historia humana.\n\nCreé People Sin Límites para ofrecer el espacio que a mí me hubiera encantado encontrar: cálido, honesto, espiritual pero con los pies en la tierra.\n\nComenta SESION si quieres conocer cómo trabajamos.",
+      "caption": "La sobrecarga mental no es una medalla de honor. Permitir que tu mente descanse y libere tanta exigencia acumulada es posible a través de herramientas prácticas como las Barras de Access. Sin dogmas, directo a la experiencia de sentirte más liviano o liviana. Comenta Barras y te cuento cómo agendar tu sesión presencial.",
       "hashtags": [
-        "#historiademarca",
-        "#propositodevida",
-        "#acompanamiento",
-        "#espiritualidadpractica",
-        "#peoplesinlimites"
-      ]
+        "#BarrasDeAccess",
+        "#EstresLaboral",
+        "#BienestarMental",
+        "#RelajacionProfunda",
+        "#PeopleSinLimites"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "190df6482f63ec6f970e8a4ed22688c9ed8e9722c89518f5629837c5249933aa",
+      "source_section_title": "Entornos Corporativos y Alta Dirección (Parte 1)"
     },
     {
       "id": "psl-2027-01-18",
@@ -459,23 +521,25 @@
       "suggested_time": "12:30",
       "pillar": "Atracción",
       "format": "Trial Reel",
-      "topic": "Trial Reel + Stories: El costo invisible de postergar una conversación contigo misma",
-      "hook_3s": "Lo que no resuelves por dentro, lo terminas cargando en tu cuerpo.",
-      "cta_keyword": "CLARIDAD",
+      "topic": "Perdiendo el miedo a lo que dice el Tarot",
+      "hook_3s": "Si te da miedo hacerte una lectura de Tarot porque crees que te van a adivinar una tragedia, quédate aquí.",
+      "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "0-3s (Trial Reel): Toma natural caminando o en escritorio. Texto: 'Lo que postergas por dentro pesa el doble'.",
-        "3-15s: Explica cómo evitar una decisión drena más energía que enfrentarla con calma.",
-        "15-25s: Invitación suave a hacer una pausa reflexiva esta semana.",
-        "Stories del día: Pregunta abierta '¿Qué decisión llevas semanas pateando hacia adelante?'."
+        "0-3s (Hook): Si te da miedo hacerte una lectura de Tarot porque crees que te van a adivinar una tragedia, quédate aquí.",
+        "3-15s: El Tarot no es una sentencia escrita en piedra ni un decreto fatalista. Es un espejo simbólico para ver con claridad lo que ya está pasando en tu interior.",
+        "15-30s: Lejos del miedo y los dogmas, una lectura consciente te empodera para tomar decisiones desde la calma y no desde la ansiedad.",
+        "30-45s (CTA): ¿Quieres explorar tus bloqueos actuales con guía y empatía? Comenta SESION y agendamos tu espacio.",
+        "Idea de Story 1: Sticker de votación. '¿Alguna vez te ha dado miedo el Tarot?' (Sí / Curiosidad nada más).",
+        "Idea de Story 2: Imagen minimalista con frase: 'El Tarot no predice tu futuro, te muestra las herramientas que ya tienes para crearlo'."
       ],
-      "caption": "A veces no estamos cansadas de trabajar; estamos cansadas de evitar esa conversación honesta con nosotras mismas.\n\nComenta CLARIDAD si quieres ordenar tus ideas en un espacio seguro.",
+      "caption": "Una de las objeciones más comunes es el miedo a lo que nos puedan decir en el Tarot. Pero la verdad es que el Tarot es un lenguaje arquetípico hermoso que te ayuda a conectar con tu propia intuición y claridad emocional, sin juicios ni temores infundados. ¿Te animas a vivir una lectura desde la cercanía y el respeto? Comenta SESION.",
       "hashtags": [
-        "#claridadmental",
-        "#decisiones",
-        "#bienestarinterior",
-        "#crecimientopersonal",
-        "#peoplesinlimites"
+        "#LecturaDeTarot",
+        "#Intuicion",
+        "#ClaridadEmocional",
+        "#CrecimientoPersonal",
+        "#PeopleSinLimites"
       ]
     },
     {
@@ -485,25 +549,30 @@
       "suggested_time": "18:30",
       "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "3 preguntas poderosas para hacerle al Tarot cuando estás bloqueada",
-      "hook_3s": "La calidad de tu lectura de Tarot depende de la calidad de tus preguntas.",
-      "cta_keyword": "CLARIDAD",
+      "topic": "El Tarot como lenguaje cultural y herramienta de autoconocimiento",
+      "hook_3s": "El Tarot no es solo adivinación: es arte, historia y un espejo profundo de la psique humana.",
+      "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Deja de preguntar '¿qué va a pasar?' y prueba estas 3 preguntas.",
-        "Lámina 2: 1) ¿Qué necesito comprender de esta situación que hoy no estoy viendo?",
-        "Lámina 3: 2) ¿Qué actitud mía está sosteniendo este bloqueo?",
-        "Lámina 4: 3) ¿Cuál es el siguiente paso más sano para mi paz mental?",
-        "Lámina 5 (CTA): Guarda este carrusel y comenta CLARIDAD si quieres agendar tu lectura."
+        "Lámina 1: El Tarot en la actualidad y su legado cultural.",
+        "Lámina 2: Hoy en día, el Tarot vive una auténtica época dorada de aprecio cultural, artístico y personal.",
+        "Lámina 3: Su lenguaje visual ha trascendido los espacios cerrados para integrarse en la vida cotidiana, el arte y la literatura universal.",
+        "Lámina 4: ¿Por qué sigue vigente? Porque sus arquetipos conectan directamente con las experiencias humanas universales.",
+        "Lámina 5: Enfrentar un Arcano es mirar de frente nuestras propias emociones, dudas y potenciales de transformación.",
+        "Lámina 6: En People Sin Límites utilizamos el Tarot como una herramienta de coaching y claridad, libre de dogmas o fórmulas rígidas.",
+        "Lámina 7: No necesitas saber nada de cartomancia previa; solo la disposición de escucharte a ti mismo.",
+        "Lámina 8 (CTA): ¿Listo para una perspectiva diferente sobre tus retos actuales? Comenta SESION y descubre tu lectura 1:1."
       ],
-      "caption": "Cuando preguntas desde el empoderamiento, el Tarot deja de ser incertidumbre y se convierte en un mapa claro de acción.\n\n¿Cuál de estas 3 preguntas te resuena más hoy? Comenta CLARIDAD.",
+      "caption": "El lenguaje visual del Tarot es un puente maravilloso hacia nuestro autoconocimiento. Lejos de la superstición rígida, hoy lo entendemos como una expresión cultural y terapéutica profunda que nos ayuda a ordenar la mente. Comenta SESION y reserva tu espacio de guía personalizada.",
       "hashtags": [
-        "#preguntasdetarot",
-        "#tarotconsciente",
-        "#autoconocimiento",
-        "#claridad",
-        "#guiainterior"
-      ]
+        "#TarotTerapeutico",
+        "#Autoconocimiento",
+        "#Simbolismo",
+        "#CrecimientoPersonal",
+        "#PeopleSinLimites"
+      ],
+      "source_chunk_id": "1ab2b20cf00cf12310e316c3bfa41674f0837a077447533520e2837cfeb29ecc",
+      "source_section_title": "6. El Tarot en la actualidad y su legado cultural"
     },
     {
       "id": "psl-2027-01-20",
@@ -512,76 +581,89 @@
       "suggested_time": "12:00",
       "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "Cómo bajar el ruido mental en 10 minutos antes de una reunión o decisión clave",
-      "hook_3s": "Haz esto durante 10 minutos cuando sientas la cabeza a punto de explotar.",
+      "topic": "Los 32 puntos y el alivio de la sobrecarga mental",
+      "hook_3s": "Imagina poder pulsar un botón de borrar en tu mente cuando los pensamientos repetitivos no te dejan en paz.",
       "cta_keyword": "BARRAS",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Mini protocolo de 10 minutos para recuperar centro.",
-        "Lámina 2: Minuto 1-3: Descarga en papel todo lo que te preocupa sin filtro.",
-        "Lámina 3: Minuto 4-7: Respira lento (inhala 4s, exhala 6s) para avisarle al cuerpo que estás a salvo.",
-        "Lámina 4: Minuto 8-10: Elige UNA sola acción posible hoy y suelta el resto.",
-        "Lámina 5 (CTA): Si necesitas un reseteo más profundo, comenta BARRAS."
+        "Lámina 1: Limpiando el disco duro mental: ¿Qué son los 32 puntos?",
+        "Lámina 2: La metáfora más habitual para explicar las Barras de Access es la de liberar espacio en un disco duro sobrecargado.",
+        "Lámina 3: El toque ligero en estos puntos facilita que se disipe la carga acumulada de pensamientos repetitivos y creencias limitantes.",
+        "Lámina 4: Estos 32 puntos agrupan distintas dimensiones de la experiencia humana y emocional.",
+        "Lámina 5: ¿El resultado? Un espacio interno donde la ansiedad cede y la claridad toma el lugar del caos.",
+        "Lámina 6: Es una experiencia profundamente relajante, ideal si sientes que tu cabeza procesa demasiada información al mismo tiempo.",
+        "Lámina 7: Sin dogmas ni expectativas mágicas: solo tu sistema nervioso encontrando el descanso que merece.",
+        "Lámina 8 (CTA): Experimenta la ligereza en ti. Comenta Barras y agenda tu sesión 1:1."
       ],
-      "caption": "No siempre puedes cambiar lo que pasa afuera en 10 minutos, pero sí puedes cambiar desde dónde lo enfrentas.\n\nGuarda esta guía para tu próxima semana intensa. Y si buscas liberar carga acumulada, comenta BARRAS.",
+      "caption": "Nuestra mente acumula juicios, preocupaciones y bucles de pensamiento que agotan nuestra energía vital. Las Barras de Access ofrecen un camino físico y sutil para relajar el sistema y disipar esa sobrecarga. Comenta Barras y agenda tu sesión presencial.",
       "hashtags": [
-        "#rutinadecalma",
-        "#manejodelestres",
-        "#respiracionconsciente",
-        "#productividadsana",
-        "#barrasdeaccess"
-      ]
+        "#BarrasDeAccess",
+        "#BienestarEmocional",
+        "#CalmaMental",
+        "#SaludHolistica",
+        "#PeopleSinLimites"
+      ],
+      "source_chunk_id": "1c50ef1ade2c88b6edea28253fa6aae5ac75e35475166e55afdf542d71bfcf04",
+      "source_section_title": "Orígenes, Filosofía y Fundamentos de los 32 Puntos (Parte 3)"
     },
     {
       "id": "psl-2027-01-21",
       "date": "2027-01-21",
       "day_name": "Jueves",
       "suggested_time": "08:00",
-      "pillar": "Atracción",
-      "format": "Reel",
-      "topic": "Reel de opinión cercana: Espiritualidad sin dogmas ni culpa",
-      "hook_3s": "No necesitas levantarte a las 5 AM ni seguir rituales rígidos para conectar contigo.",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "El arte y la sabiduría atemporal detrás del Tarot",
+      "hook_3s": "Detrás de cada arcano hay siglos de historia, arte y un mapa perfecto para entender tu momento presente.",
       "cta_keyword": "CLARIDAD",
       "status": "Pendiente",
       "script_or_slides": [
-        "0-3s: Hablando directo a cámara en tono cálido.",
-        "3-15s: Desmonta la idea de que el bienestar espiritual tiene que ser perfecto o estético.",
-        "15-26s: Tu proceso es válido incluso en días caóticos o cansados.",
-        "26-30s: CTA: 'Comenta CLARIDAD si conectas con esta forma de ver la vida'."
+        "Lámina 1: El renacimiento del Tarot como obra de arte y guía interior.",
+        "Lámina 2: A lo largo de la historia, mentes creativas, artistas y estudiosos han nutrido el universo visual del Tarot.",
+        "Lámina 3: Cada carta es una pequeña obra maestra repleta de símbolos que hablan directamente a nuestro inconsciente.",
+        "Lámina 4: Cuando te acercas a una lectura sin miedo y sin dogmas, descubres que las imágenes te devuelven tus propias respuestas.",
+        "Lámina 5: No se trata de adivinar el futuro, sino de ganar claridad en el presente para decidir con poder personal.",
+        "Lámina 6: En nuestras sesiones 1:1 integramos esta sabiduría ancestral con un enfoque cálido, empático y humano.",
+        "Lámina 7: Permítete explorar lo que tus pensamientos no logran ordenar por sí solos.",
+        "Lámina 8 (CTA): Da el primer paso hacia tu autodescubrimiento. Comenta CLARIDAD y recibe toda la info."
       ],
-      "caption": "La espiritualidad que suma es la que te da paz en la vida real, no la que te agrega una lista nueva de exigencias.\n\nSin dogmas, sin culpas, a tu ritmo.\n\nComenta CLARIDAD si piensas igual.",
+      "caption": "El Tarot es un lenguaje visual fascinante que ha trascendido generaciones para convertirse en un faro de autoconocimiento. Acércate a él sin miedo y descubre lo que tu intuición tiene para decirte hoy. Comenta CLARIDAD y agenda tu sesión 1:1.",
       "hashtags": [
-        "#espiritualidadsindogmas",
-        "#bienestarreal",
-        "#vidaconsciente",
-        "#autenticidad",
-        "#peoplesinlimites"
-      ]
+        "#SabiduriaAtemporal",
+        "#TarotYArte",
+        "#ClaridadMental",
+        "#CrecimientoHolistico",
+        "#PeopleSinLimites"
+      ],
+      "source_chunk_id": "1d7b248b77d87106c9de6920627148a5b896567a78c87a9eefed5b0f091973c3",
+      "source_section_title": "Literatura, videojuegos y renacimiento artesanal (Parte 7)"
     },
     {
       "id": "psl-2027-01-22",
       "date": "2027-01-22",
       "day_name": "Viernes",
-      "suggested_time": "17:30",
-      "pillar": "Conexión",
-      "format": "Stories",
-      "topic": "Trial Reel + Stories: Preguntas frecuentes reales antes de agendar",
-      "hook_3s": "Las 3 dudas que más me escriben por DM antes de su primera sesión.",
-      "cta_keyword": "SESION",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Liberando la sobrecarga mental sin fórmulas rígidas",
+      "hook_3s": "Sientes que tu mente no se apaga ni durmiendo?",
+      "cta_keyword": "CLARIDAD",
       "status": "Pendiente",
       "script_or_slides": [
-        "Story 1: 'Hoy respondo dudas sin filtro sobre mis sesiones'.",
-        "Story 2: ¿Puedo hacer sesión online? Sí, Coaching y Tarot 100% online.",
-        "Story 3: ¿Qué pasa si nunca hice Barras o Tarot? Te guío paso a paso.",
-        "Trial Reel (20s): '3 mitos sobre las sesiones de Tarot y Coaching'."
+        "0-3s (Hook): Sientes que tu mente no se apaga ni durmiendo?",
+        "3-15s: La sobrecarga mental no se quita queriendo controlarlo todo con la razón. A veces solo necesitas un espacio seguro para soltar el ruido sin dogmas ni juicios.",
+        "15-30s: En una sesión 1:1 trabajamos con herramientas como Tarot, Barras de Access o Coaching para devolverte a tu centro y aclarar tus emociones de forma natural.",
+        "30-45s (CTA): Escribe la palabra CLARIDAD en los comentarios y te envío la información completa para agendar tu espacio esta semana.",
+        "Idea de Story 1: Encuesta interactiva. Pregunta: ¿Qué tanto te cuesta desconectar del trabajo al terminar el día? Opciones: Muchísimo / Un poco / Ya ni me acuerdo.",
+        "Idea de Story 2: Caja de preguntas anónima. ¿Qué situación te está quitando más energía mental hoy?"
       ],
-      "caption": "Preguntar antes de agendar también es parte de cuidarte.\n\nSi tienes alguna duda sobre Coaching, Tarot o Barras de Access, comenta SESION y la conversamos por DM.",
+      "caption": "Vivir con la sensación de que tu cabeza va a mil por hora no es sostenible ni tiene por qué ser tu normalidad. En People Sin Límites te acompalamos a liberar esa sobrecarga mental y ganar claridad emocional de forma totalmente práctica, sin fórmulas rígidas ni dogmas que no van contigo. Date el permiso de parar. Comenta CLARIDAD y te cuento cómo podemos trabajar juntos en una sesión 1:1.",
       "hashtags": [
-        "#preguntasfrecuentes",
-        "#coachingonline",
-        "#tarotonline",
-        "#confianza",
-        "#peoplesinlimites"
+        "#sobrecargamental",
+        "#claridademocional",
+        "#bienestaremocional",
+        "#espiritualidadsinmitos",
+        "#sesion1a1"
       ]
     },
     {
@@ -592,19 +674,20 @@
       "pillar": "Conexión",
       "format": "Reset",
       "topic": "Reset de Stories (24h sin publicar)",
-      "hook_3s": "Reset semanal de 24 horas sin Stories.",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
       "cta_keyword": "",
       "status": "Pendiente",
       "script_or_slides": [
-        "Regla del día: 0 Stories publicadas por 24 horas.",
-        "Objetivo: Mantener fresca la interacción de la comunidad para el cierre de mes."
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
       ],
-      "caption": "Reset semanal de Stories (24h sin publicar).",
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
       "hashtags": [
-        "#resetdestories",
-        "#desconexion",
-        "#sabado",
-        "#bienestardigital",
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
         "#peoplesinlimites"
       ]
     },
@@ -615,51 +698,58 @@
       "suggested_time": "20:00",
       "pillar": "Oferta",
       "format": "Carrusel 4:5",
-      "topic": "Feed + Entrega en lote de guiones: Agenda abierta última semana de enero",
-      "hook_3s": "Cierra enero con la mente liviana, no arrastrando el cansancio a febrero.",
-      "cta_keyword": "SESION",
+      "topic": "El futuro del bienestar y la resiliencia al estrés",
+      "hook_3s": "Tu sistema nervioso necesita más que solo descanso pasivo",
+      "cta_keyword": "BARRAS",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Última semana de enero: ¿cómo quieres llegar a febrero?",
-        "Lámina 2: Opciones disponibles 1:1 — Coaching, Tarot terapéutico, Reiki y Barras de Access.",
-        "Lámina 3: Para quién es: si sientes saturación, dudas importantes o desgaste emocional.",
-        "Lámina 4: Espacios limitados para garantizar acompañamiento cercano.",
-        "Lámina 5 (CTA): Comenta SESION y te envío los cupos de la semana.",
-        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la semana 5 (25 al 31 de enero)."
+        "Lámina 1: Tu sistema nervioso necesita más que solo descanso pasivo",
+        "Lámina 2: Investigaciones recientes en salud autonómica y variabilidad de la frecuencia cardíaca demuestran algo fascinante...",
+        "Lámina 3: El verdadero descanso no ocurre solo por dormir más, sino por lograr una auténtica regulación de la respuesta al estrés.",
+        "Lámina 4: Aquí es donde las Barras de Access se convierten en una herramienta clave para calmar el sistema de forma medible y profunda.",
+        "Lámina 5: Al relajar la sobrecarga electromagnética acumulada por los pensamientos repetitivos, el cuerpo recupera su estado natural de resiliencia.",
+        "Lámina 6: Lo mejor de todo es que no requiere meditaciones complejas ni dogmas estrictos: es un espacio físico de absoluta desconexión.",
+        "Lámina 7: Imagina transitar tus semanas con mayor estabilidad emocional y menos fatiga mental acumulada.",
+        "Lámina 8 (CTA): ¿Quieres comprobarlo por ti mismo? Comenta BARRAS y te explico cómo reservar tu sesión 1:1."
       ],
-      "caption": "No esperes a estar al límite para darte una hora de cuidado mental y emocional.\n\nEsta última semana de enero tengo espacios abiertos para sesiones 1:1.\n\nComenta SESION y te comparto los horarios disponibles por DM.",
+      "caption": "La ciencia del bienestar sigue avanzando hacia métodos que entienden el cuerpo y la mente como un solo sistema. Recientes estudios sobre la variabilidad de la frecuencia cardíaca reflejan que protocolos enfocados en liberar la tensión acumulada ayudan a construir una verdadera resiliencia al estrés. Las Barras de Access son un espacio diseñado exactamente para eso: calmar el ruido mental y devolverle ligereza a tu día a día, sin fórmulas mágicas ni creencias rígidas. Comenta BARRAS y agenda tu sesión 1:1.",
       "hashtags": [
-        "#agendaabierta",
-        "#sesion1a1",
-        "#coachingemocional",
         "#barrasdeaccess",
-        "#tarotconsciente"
-      ]
+        "#sistemanervioso",
+        "#gestiondelestres",
+        "#bienestarconsciente",
+        "#peoplesinlimites"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "1cddcf389c368add5e933a38f3a2d43583db062efc1cb6978920848dcaca2129",
+      "source_section_title": "Hacia Dónde se Dirige: Hoja de Ruta y Futuro de las Barras de Access (Parte 4)"
     },
     {
       "id": "psl-2027-01-25",
       "date": "2027-01-25",
       "day_name": "Lunes",
-      "suggested_time": "12:00",
+      "suggested_time": "12:30",
       "pillar": "Atracción",
       "format": "Trial Reel",
-      "topic": "Trial Reel + Stories: Señal silenciosa de que necesitas parar 1 hora",
-      "hook_3s": "Si todo te irrita últimamente, probablemente no es tu carácter: es saturación.",
-      "cta_keyword": "BARRAS",
+      "topic": "Mitos sobre el Tarot: ¿Miedo a lo que te puedan decir?",
+      "hook_3s": "Y si el Tarot no fuera para adivinar el futuro, sino para aclararte el presente?",
+      "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "0-3s (Trial Reel): Texto en pantalla: 'Cuando todo te irrita, no es tu carácter'.",
-        "3-15s: Explica cómo la sobrecarga mental se manifiesta como impaciencia.",
-        "15-24s: Invita a observar con compasión en lugar de culparse.",
-        "Stories del día: Encuesta rápida '¿Qué te devuelve la calma más rápido?'."
+        "0-3s (Hook): Y si el Tarot no fuera para adivinar el futuro, sino para aclararte el presente?",
+        "3-15s: Uno de los mayores miedos antes de una lectura es pensar que te van a decir algo malo o inamovible. Pero el Tarot no define tu destino, refleja lo que ya sabes y no quieres ver.",
+        "15-30s: Es un espejo honesto y sin dogmas que te ayuda a ordenar el caos que tienes en la cabeza para tomar mejores decisiones.",
+        "30-45s (CTA): ¿Te animas a mirarte con honestidad y claridad? Escribe SESION y agenda tu lectura 1:1 conmigo.",
+        "Idea de Story 1: Encuesta. ¿Alguna vez te ha dado curiosidad el Tarot pero te ha frenado el qué dirán? Opciones: Sí, la verdad / No, cero miedo.",
+        "Idea de Story 2: Testimonio corto en texto sobre cómo una lectura ayudó a destrabar una decisión laboral o personal."
       ],
-      "caption": "La irritabilidad constante suele ser la alarma silenciosa de una mente que lleva demasiado tiempo sin soltar tensión.\n\nComenta BARRAS si quieres explorar cómo liberar esa sobrecarga.",
+      "caption": "El mayor miedo frente al Tarot es creer que alguien más tiene el poder sobre tu futuro. La realidad es completamente distinta: una lectura consciente funciona como un espejo que pone luz sobre tus propias emociones, ayudándote a salir de la confusión y a ganar claridad sobre el momento que estás transitando. Aquí no hay adivinanzas ni sentencias rígidas, solo un espacio seguro para ti. Comenta SESION y reserva tu espacio.",
       "hashtags": [
-        "#saturacionmental",
-        "#autocuidado",
-        "#inteligenciaemocional",
-        "#barrasdeaccess",
-        "#bienestar"
+        "#tarotterapeutico",
+        "#lecturadetarot",
+        "#claridadmental",
+        "#crecimientoemocional",
+        "#coachingholistico"
       ]
     },
     {
@@ -669,25 +759,30 @@
       "suggested_time": "18:30",
       "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "4 mitos sobre el Coaching emocional que te alejan de pedir apoyo",
-      "hook_3s": "El Coaching no es alguien diciéndote qué hacer con tu vida.",
-      "cta_keyword": "CLARIDAD",
+      "topic": "El fascinante origen histórico del Tarot",
+      "hook_3s": "De dónde vienen realmente las cartas del Tarot?",
+      "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: 4 mitos sobre el Coaching que vale la pena soltar.",
-        "Lámina 2: Mito 1 — 'Te dan consejos genéricos'. Realidad: te hacemos las preguntas correctas.",
-        "Lámina 3: Mito 2 — 'Es solo positivismo tóxico'. Realidad: validamos tus emociones y armamos planes reales.",
-        "Lámina 4: Mito 3 — 'Tienes que estar en crisis'. Realidad: funciona increíble para prevenir desgaste.",
-        "Lámina 5 (CTA): Comenta CLARIDAD si quieres vivir una sesión enfocada en tus metas."
+        "Lámina 1: De dónde vienen realmente las cartas del Tarot?",
+        "Lámina 2: Su historia es un viaje fascinante de intercambio cultural entre Oriente y Europa que comenzó hace siglos.",
+        "Lámina 3: Los primeros naipes llegaron a Europa hacia finales del siglo 1377, con una estructura muy similar a los juegos tradicionales de los estados islámicos.",
+        "Lámina 4: Aquellas barajas iniciales constaban de palos como Espadas, Copas y Monedas, adaptados posteriormente en Europa como los Bastos que hoy conocemos.",
+        "Lámina 5: El gran salto creativo ocurrió en el norte de Italia durante el siglo XV, al incorporarse una secuencia de triunfos alegóricos llamados trionfi.",
+        "Lámina 6: Lo que empezó como un juego de salón con figuras mitológicas evolucionó con el tiempo hasta convertirse en un lenguaje simbólico profundo.",
+        "Lámina 7: Hoy en día, utilizamos ese mismo lenguaje simbólico no para adivinar el futuro, sino como una herramienta de autoconocimiento y claridad emocional.",
+        "Lámina 8 (CTA): ¿Quieres descubrir lo que las cartas tienen para reflejar sobre tu momento actual? Comenta SESION y agenda tu lectura 1:1."
       ],
-      "caption": "Pedir acompañamiento no significa entregarle tu poder a otra persona.\n\nSignifica contar con un espejo profesional que te ayude a ordenar tus ideas con respeto.\n\nComenta CLARIDAD para conocer más.",
+      "caption": "El Tarot tiene una historia rica que va mucho más allá de los mitos modernos. Desde su llegada a Europa en el siglo XIV hasta su transformación en el norte de Italia, estas cartas han evolucionado para convertirse en una poderosa herramienta de reflexión y autoconocimiento. En mis sesiones 1:1 usamos este lenguaje milenario sin dogmas, para ayudarte a comprender tu presente y tomar decisiones con calma. Comenta SESION para agendar.",
       "hashtags": [
-        "#coachingdevida",
-        "#mitosdelcoaching",
-        "#claridademocional",
-        "#crecimientopersonal",
-        "#peoplesinlimites"
-      ]
+        "#historiadeltarot",
+        "#tarotancestral",
+        "#autoconocimiento",
+        "#simbolismo",
+        "#sesiones1a1"
+      ],
+      "source_chunk_id": "20b1df1903210c215158f3db2638ea85f4643aace2e93bce50d6d9c9f448ef48",
+      "source_section_title": "2. Orígenes históricos y raíces culturales (Parte 1)"
     },
     {
       "id": "psl-2027-01-27",
@@ -696,77 +791,87 @@
       "suggested_time": "12:00",
       "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "Checklist de claridad antes de cerrar enero y planear febrero",
-      "hook_3s": "5 minutos con estas 4 preguntas valen más que 10 listas de pendientes.",
+      "topic": "Espacios y rituales para el bienestar consciente",
+      "hook_3s": "El entorno importa: hacia dónde va el bienestar consciente",
       "cta_keyword": "CLARIDAD",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Checklist de cierre de mes (sin exigencias irreales).",
-        "Lámina 2: 1) ¿Qué me dio paz este mes y quiero repetir en febrero?",
-        "Lámina 3: 2) ¿Qué drenó mi energía y necesito ajustar?",
-        "Lámina 4: 3) ¿Cuál es mi única prioridad emocional para las próximas 4 semanas?",
-        "Lámina 5 (CTA): Guarda este post y comenta CLARIDAD si quieres hacer tu mapa de febrero en sesión."
+        "Lámina 1: El entorno importa: hacia dónde va el bienestar consciente",
+        "Lámina 2: El movimiento global del bienestar está evolucionando hacia espacios que integran la sostenibilidad, la calma y la comunidad global.",
+        "Lámina 3: Ya no se trata solo de buscar soluciones rápidas, sino de construir un estilo de vida donde el cuidado mental y físico sea sostenible.",
+        "Lámina 4: Desde ecorresorts regenerativos hasta centros internacionales de encuentro, la tendencia global es volver a lo esencial.",
+        "Lámina 5: Pero no necesitas viajar al otro lado del mundo para encontrar ese espacio de pausa y reconexión.",
+        "Lámina 6: El cambio real empieza cuando decides crear un santuario dentro de tu propia rutina diaria, liberando la sobrecarga mental.",
+        "Lámina 7: Combinar herramientas como las Barras de Access, el coaching y el tarot te permite habitar tu mente con mayor ligereza y claridad.",
+        "Lámina 8 (CTA): Comenta CLARIDAD y descubre cómo podemos trabajar juntos para devolverle paz a tus semanas."
       ],
-      "caption": "Cerrar el mes con preguntas honestas te da dirección sin caer en la autoexigencia.\n\nGuarda este checklist para hacerlo hoy con un café.\n\nComenta CLARIDAD si quieres trabajar tu enfoque de febrero juntos.",
+      "caption": "El bienestar real trasciende las modas pasajeras: se trata de crear entornos y hábitos sostenibles que cuiden tanto de tu mente como de tu entorno. Así como los grandes proyectos globales buscan espacios de regeneración, tú también mereces un espacio propio para vaciar la mochila mental y recuperar tu claridad emocional. Comenta CLARIDAD y demos el primer paso hacia tu bienestar sin dogmas.",
       "hashtags": [
-        "#cierredeenero",
-        "#planificacionconsciente",
-        "#claridadmental",
-        "#autodescubrimiento",
-        "#peoplesinlimites"
-      ]
+        "#bienestarsostenible",
+        "#pazmental",
+        "#saludemocional",
+        "#espaciosdecalma",
+        "#desarrollopersonal"
+      ],
+      "source_chunk_id": "21cc0d67f8cc19116b70afd0b21292040f42b404cd5207b6735443582bd589d9",
+      "source_section_title": "Hacia Dónde se Dirige: Hoja de Ruta y Futuro de las Barras de Access (Parte 6)"
     },
     {
       "id": "psl-2027-01-28",
       "date": "2027-01-28",
       "day_name": "Jueves",
       "suggested_time": "08:00",
-      "pillar": "Oferta",
+      "pillar": "Educación",
       "format": "Carrusel 4:5",
-      "topic": "Cómo combinar Tarot + Coaching en una sola sesión de claridad",
-      "hook_3s": "¿Y si pudieras unir intuición y estrategia práctica en una sola hora?",
+      "topic": "La evolución del Tarot: Del juego medieval al autoconocimiento",
+      "hook_3s": "Sabías que el Tarot empezó como un juego de salón?",
       "cta_keyword": "SESION",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Por qué unir Tarot terapéutico + Coaching funciona tan bien.",
-        "Lámina 2: El Tarot nos muestra el trasfondo emocional y los puntos ciegos.",
-        "Lámina 3: El Coaching traduce esa comprensión en decisiones y pasos concretos.",
-        "Lámina 4: Sales de la sesión con alivio emocional y un plan claro.",
-        "Lámina 5 (CTA): Comenta SESION y reserva tu espacio de febrero."
+        "Lámina 1: Sabías que el Tarot empezó como un juego de salón?",
+        "Lámina 2: Durante los siglos XVII y XVIII, en regiones de Europa central y los Alpes, se popularizaron variantes lúdicas como el Tarock.",
+        "Lámina 3: Eran tradiciones vivas donde las personas se reunían a disfrutar socialmente de las cartas sin ningún misticismo rígido asociado.",
+        "Lámina 4: Con los siglos, la baraja evolucionó a través del grabado en madera, dando origen a icónicas expresiones como el Tarot de Marsella.",
+        "Lámina 5: Este recorrido histórico nos demuestra que los símbolos del Tarot siempre han sido moldeados por la cultura humana para contar historias.",
+        "Lámina 6: Hoy en día, quitamos los mantos de misterio excesivo y miedo para centrarnos en lo verdaderamente útil: tu autoconocimiento.",
+        "Lámina 7: Una lectura no predice un futuro inalterable; te da perspectiva para que seas tú quien decida el rumbo de tus pasos.",
+        "Lámina 8 (CTA): Atrévete a vivir una lectura libre de juicios y dogmas. Comenta SESION para agendar tu espacio 1:1."
       ],
-      "caption": "No tienes que elegir entre tu lado intuitivo y tu lado práctico.\n\nCuando unimos Tarot consciente y Coaching, la comprensión se transforma en acción serena.\n\nComenta SESION para agendar.",
+      "caption": "Lejos de las leyendas oscuras que a veces se le atribuyen, el Tarot tiene raíces profundamente ligadas al disfrute social, la cultura y el arte de contar historias a través de imágenes. En mis sesiones 1:1 rescato esa esencia práctica y reflexiva para que uses el simbolismo de las cartas a tu favor, sin miedos ni verdades absolutas. Comenta SESION y agendemos tu espacio.",
       "hashtags": [
-        "#tarotycoaching",
-        "#sesion1a1",
-        "#claridademocional",
-        "#estrategiapersonal",
-        "#peoplesinlimites"
-      ]
+        "#tarotmarsella",
+        "#origenpuestoyenpractica",
+        "#reflexiondiaria",
+        "#coachingespiritual",
+        "#sesionpersonalizada"
+      ],
+      "source_chunk_id": "21555d40a10235bc00f909486545295c1af378c1500076caf28f1b3a74bb8417",
+      "source_section_title": "La era del grabado en madera y el Tarot de Marsella (siglos XVII–XVIII) (Parte 2)"
     },
     {
       "id": "psl-2027-01-29",
       "date": "2027-01-29",
       "day_name": "Viernes",
-      "suggested_time": "17:00",
-      "pillar": "Atracción",
-      "format": "Trial Reel",
-      "topic": "Trial Reel + Stories: Lo que cambia cuando dejas de pelear con tu ritmo",
-      "hook_3s": "Ir a tu ritmo no es ir lento; es llegar con energía.",
-      "cta_keyword": "CLARIDAD",
+      "suggested_time": "11:00",
+      "pillar": "Conexión",
+      "format": "Stories",
+      "topic": "Pausa consciente para cerrar la semana sin sobrecarga",
+      "hook_3s": "Antes de terminar tu semana, respira hondo y responde esto en tus historias.",
+      "cta_keyword": "",
       "status": "Pendiente",
       "script_or_slides": [
-        "0-3s (Trial Reel): Texto: 'Ir a tu ritmo no es ir lento'.",
-        "3-16s: Reflexión breve sobre respetar ciclos de energía y descanso.",
-        "16-25s: Invitación a cerrar enero con amabilidad.",
-        "Stories del día: Repost de los 2 posts más guardados del mes."
+        "Frame 1 (Reflexión): ¿Cómo llegas a este viernes? ¿Con la batería al 10% o lista para descansar?",
+        "Frame 2 (Interactivo - Encuesta): ¿Sientes que tu mente sigue corriendo aunque ya sea fin de semana? Opciones: Sí, no para / Necesito desconectar ya",
+        "Frame 3 (Caja de preguntas): Cuéntame en una sola palabra cómo se siente tu cuerpo ahora mismo.",
+        "Frame 4 (Cierre): Recuerda que liberar la sobrecarga mental no es un lujo, es una necesidad. Permítete soltar."
       ],
-      "caption": "Comparar tu proceso con el de otros solo añade ruido.\n\nRespetar tu propio ritmo te devuelve la constancia y la paz.\n\nComenta CLARIDAD si te hizo sentido hoy.",
+      "caption": "El cuerpo y la mente recuerdan todo lo que cargaste durante la semana. Dales el permiso de soltar antes de que empiece el descanso. Cuéntame por aquí cómo cierras tu día.",
       "hashtags": [
-        "#turitmo",
-        "#bienestaremocional",
-        "#procesopersonal",
-        "#vidaconsciente",
-        "#peoplesinlimites"
+        "#SobrecargaMental",
+        "#PausaConsciente",
+        "#BienestarEmocional",
+        "#SaludMentalSinDogmas",
+        "#PeopleSinLimites"
       ]
     },
     {
@@ -777,18 +882,20 @@
       "pillar": "Conexión",
       "format": "Reset",
       "topic": "Reset de Stories (24h sin publicar)",
-      "hook_3s": "Último sábado de enero en pausa de Stories (24h).",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
       "cta_keyword": "",
       "status": "Pendiente",
       "script_or_slides": [
-        "Regla del día: 24 horas sin Stories para resetear el alcance antes de febrero."
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
       ],
-      "caption": "Reset semanal de Stories (24h sin publicar).",
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
       "hashtags": [
-        "#resetdestories",
+        "#resetcreativo",
         "#pausaconsciente",
-        "#findemes",
-        "#bienestar",
+        "#equilibriomental",
+        "#autodescubrimiento",
         "#peoplesinlimites"
       ]
     },
@@ -799,26 +906,32 @@
       "suggested_time": "20:00",
       "pillar": "Oferta",
       "format": "Carrusel 4:5",
-      "topic": "Feed + Entrega en lote de guiones: Arranca febrero con mente ligera y dirección",
-      "hook_3s": "Mañana empieza febrero: ¿qué conversación pendiente quieres resolver este mes?",
-      "cta_keyword": "SESION",
+      "topic": "Ciencia y bienestar: Cómo las Barras de Access reducen el estrés",
+      "hook_3s": "¿Sabías que las Barras de Access se utilizan en centros médicos militares para reducir el estrés?",
+      "cta_keyword": "BARRAS",
       "status": "Pendiente",
       "script_or_slides": [
-        "Lámina 1: Bienvenido febrero: arranca con claridad, no con sobrecarga.",
-        "Lámina 2: Durante enero vimos cómo soltar ruido mental, dudas sobre Barras y miedos sobre el Tarot.",
-        "Lámina 3: Febrero es tu oportunidad de vivir una Sesión 1:1 diseñada a tu medida.",
-        "Lámina 4: Coaching, Tarot terapéutico, Reiki o Barras de Access.",
-        "Lámina 5 (CTA): Comenta SESION y te envío los cupos de la primera semana de febrero.",
-        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la primera semana de febrero."
+        "Lámina 1: ¿Funcionan las Barras de Access o es solo sugestión? Vamos a los datos reales.",
+        "Lámina 2: En centros de alta exigencia como el Walter Reed National Military Medical Center, se han estudiado técnicas complementarias para la sobrecarga mental.",
+        "Lámina 3: Un programa piloto con personal médico y militares evaluó el impacto de sesiones de Barras de Access en situaciones de alta presión.",
+        "Lámina 4: Los resultados del caso de estudio mostraron una reducción del 52% en el estrés percibido por los participantes.",
+        "Lámina 5: Asimismo, se reportó una disminución del 35% en la tensión y el malestar físico asociado al ritmo acelerado.",
+        "Lámina 6: Instituciones como la Marina de Brasil también han integrado la técnica para apoyar el equilibrio psicológico y la claridad cognitiva de sus equipos.",
+        "Lámina 7: ¿Qué significa esto? Que relajar las ondas cerebrales mediante el toque suave de 32 puntos no es magia, es un descanso profundo para tu sistema nervioso.",
+        "Lámina 8: Sin dogmas ni fórmulas rígidas. Solo un espacio para que tu mente deje de correr en círculos.",
+        "Lámina 9 (CTA): ¿Quieres experimentar el alivio de una sesión de Barras de Access? Comentra la palabra BARRAS y te comparto los detalles para agendar tu espacio."
       ],
-      "caption": "Gracias por acompañarnos todo enero en People Sin Límites.\n\nSi este mes sentiste el llamado de ordenar tus emociones, soltar estrés con Barras de Access o ganar perspectiva con una sesión 1:1, febrero es un gran momento.\n\nComenta SESION y coordinamos por DM.",
+      "caption": "A veces dudamos de lo que no encaja en la lógica tradicional, pero el cuerpo habla por sí solo cuando finalmente logra soltar el control. Los datos en entornos de alta exigencia demuestran que calmar la mente no es un lujo, es una herramienta clave para recuperar la claridad emocional y física. Si quieres comprobarlo por ti misma, comenta BARRAS y te cuento cómo agendar tu sesión 1:1.",
       "hashtags": [
-        "#febreroconsciente",
-        "#sesion1a1",
-        "#claridademocional",
-        "#barrasdeaccess",
-        "#peoplesinlimites"
-      ]
+        "#BarrasDeAccess",
+        "#ClaridadEmocional",
+        "#GestionDelEstres",
+        "#BienestarSinDogmas",
+        "#PeopleSinLimites"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "2370a99ac47c5bcd78b16f332f29f859e11a9b9e8f727136f219df527deb62e3",
+      "source_section_title": "Salud Militar, Fuerzas Armadas y Primera Línea (Parte 1)"
     }
   ]
 }
