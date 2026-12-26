@@ -678,6 +678,32 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
                   placeholder="Ej. 123456789"
                   className="w-full rounded-xl border border-white/[0.08] bg-[#0B0E14] px-3.5 py-2.5 font-mono text-sm text-white placeholder-slate-500 outline-none focus:border-indigo-500/60"
                 />
+                <details className="mt-2 rounded-xl border border-white/[0.06] bg-[#0B0E14]/60 px-3 py-2 text-xs text-slate-400">
+                  <summary className="cursor-pointer select-none font-medium text-indigo-300 hover:text-indigo-200">
+                    ¿Cómo encuentro mi Telegram Chat ID?
+                  </summary>
+                  <ol className="mt-2 list-decimal space-y-1.5 pl-4 leading-relaxed text-slate-300">
+                    <li>
+                      Abre Telegram, busca{' '}
+                      <code className="rounded bg-white/[0.06] px-1 py-0.5 font-mono text-[11px] text-indigo-200">
+                        @userinfobot
+                      </code>{' '}
+                      y presiona <strong>Iniciar</strong> (
+                      <code className="font-mono text-[11px]">/start</code>). Te
+                      responderá con tu número en{' '}
+                      <code className="font-mono text-[11px] text-emerald-300">
+                        Id:
+                      </code>{' '}
+                      (cópialo y pégalo aquí).
+                    </li>
+                    <li>
+                      Antes de terminar, abre nuestro bot oficial y presiona{' '}
+                      <strong>Iniciar</strong> (
+                      <code className="font-mono text-[11px]">/start</code>) para
+                      autorizar que te enviemos tu contenido diario.
+                    </li>
+                  </ol>
+                </details>
               </div>
             </div>
           </div>
@@ -889,7 +915,7 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
 
               <TagInput
                 label="Temas o servicios clave (3 a 5)"
-                placeholder="Ej. Tarot terapéutico, Barras de Access, Coaching emocional..."
+                placeholder="Ej. Estrategia digital, Clases de inglés, Diseño de interiores..."
                 tags={config.knowledge_base?.key_topics ?? []}
                 onChange={(tags) =>
                   setConfig({
@@ -920,7 +946,7 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
                       },
                     })
                   }
-                  placeholder="Pega aquí tus preguntas frecuentes, detalles de tus sesiones/productos, precios o notas clave para alimentar tu grilla..."
+                  placeholder="Pega aquí tus preguntas frecuentes, lista de servicios o productos, precios o notas clave para alimentar tu grilla..."
                   className="w-full rounded-xl border border-white/[0.08] bg-[#0B0E14] px-3.5 py-2.5 text-sm text-white placeholder-slate-500 outline-none focus:border-indigo-500/60"
                 />
               </div>
