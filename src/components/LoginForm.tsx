@@ -50,12 +50,8 @@ export function LoginForm() {
     }
   }
 
-  function handleDemoLogin() {
-    void submitLogin({ mode: 'code', accessCode: 'PEOPLES-DEMO' });
-  }
-
   return (
-    <div className="w-full max-w-md rounded-2xl border border-white/[0.08] bg-[#111622]/90 p-6 shadow-2xl shadow-black/50 backdrop-blur-xl sm:p-8">
+    <div className="mx-auto w-full max-w-md rounded-2xl border border-white/[0.08] bg-[#111622]/90 p-6 shadow-2xl shadow-black/50 backdrop-blur-xl sm:p-8">
       <div className="mb-6 flex items-center gap-3">
         <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 via-violet-500 to-blue-500 shadow-lg shadow-indigo-500/25">
           <Sparkles className="h-5 w-5 text-white" />
@@ -65,7 +61,7 @@ export function LoginForm() {
             Zenith Grid Portal
           </h1>
           <p className="text-xs text-slate-400">
-            Acceso de clientes · grid.zenithwebcraft.com
+            Acceso de clientes · studio.zenithwebcraft.com
           </p>
         </div>
       </div>
@@ -150,7 +146,7 @@ export function LoginForm() {
                 required
                 value={accessCode}
                 onChange={(e) => setAccessCode(e.target.value)}
-                placeholder="Ej. PEOPLES-DEMO"
+                placeholder="Ej. CODIGO-ACCESO"
                 className="w-full rounded-xl border border-white/[0.08] bg-[#0B0E14] py-2.5 pl-10 pr-3.5 font-mono text-sm uppercase text-white placeholder-slate-500 outline-none transition focus:border-indigo-500/60 focus:ring-2 focus:ring-indigo-500/20"
               />
             </div>
@@ -172,28 +168,6 @@ export function LoginForm() {
           <ArrowRight className="h-4 w-4" />
         </button>
       </form>
-
-      <div className="mt-6 border-t border-white/[0.08] pt-5">
-        <p className="mb-2.5 text-center text-[11px] font-medium uppercase tracking-wider text-slate-500">
-          Cuenta Piloto Preconfigurada
-        </p>
-        <button
-          type="button"
-          onClick={handleDemoLogin}
-          disabled={loading}
-          className="flex w-full items-center justify-between rounded-xl border border-indigo-500/30 bg-indigo-500/10 px-4 py-2.5 text-left transition hover:border-indigo-400/50 hover:bg-indigo-500/15 disabled:opacity-60"
-        >
-          <div>
-            <span className="block text-xs font-semibold text-indigo-200">
-              Probar como @peoplesinlimites
-            </span>
-            <span className="block font-mono text-[11px] text-indigo-300/80">
-              demo@peoplesinlimites.com · PEOPLES-DEMO
-            </span>
-          </div>
-          <ArrowRight className="h-4 w-4 text-indigo-300" />
-        </button>
-      </div>
     </div>
   );
 }
