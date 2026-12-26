@@ -1,27 +1,52 @@
 {
   "client_id": "peoplesinlimites",
-  "updated_at": "",
+  "updated_at": "2026-12-26T01:13:32.304Z",
   "identity": {
     "ig_handle": "@peoplesinlimites",
     "display_name": "People Sin Límites",
     "niche": "marca_personal",
     "account_size": "0_to_10k",
-    "timezone": "America/Mexico_City",
-    "telegram_chat_id": ""
+    "timezone": "America/New_York",
+    "telegram_chat_id": "641824365"
   },
   "brand_context": {
-    "bio_promise": "",
-    "tone_of_voice": [],
-    "forbidden_claims": [],
-    "jobs_to_be_done": ["", "", ""],
-    "main_objections": ["", ""],
-    "main_offer": "",
+    "bio_promise": "Sesiones de Coaching, Tarot, Reiki y Barras de Access. Te acompaño a liberar sobrecarga mental y ganar claridad emocional sin dogmas ni fórmulas rígidas.",
+    "tone_of_voice": [
+      "Cálido",
+      "Cercano",
+      "Empoderador",
+      "Espiritual sin dogmas"
+    ],
+    "forbidden_claims": [
+      "Promesas de curación médica",
+      "Resultados financieros garantizados",
+      "Lunes de motivación genérico"
+    ],
+    "jobs_to_be_done": [
+      "Liberar sobrecarga mental y estrés acumulado del día a día",
+      "Obtener claridad emocional antes de tomar una decisión importante",
+      "Reconectar con tu propósito personal y fortalecer el autodescubrimiento"
+    ],
+    "main_objections": [
+      "No sé si las Barras de Access realmente funcionan o si es solo sugestión",
+      "Me da miedo lo que me puedan decir en una lectura de Tarot"
+    ],
+    "main_offer": "Sesión 1:1 (Tarot, Barras de Access o Coaching)",
     "cta_mechanism": "comment_to_dm",
-    "dm_keywords": []
+    "dm_keywords": [
+      "CLARIDAD",
+      "BARRAS",
+      "SESION"
+    ]
   },
   "cadence_and_pillars": {
     "weekly_feed_frequency": 4,
-    "preferred_days": ["Monday", "Wednesday", "Friday", "Sunday"],
+    "preferred_days": [
+      "Wednesday",
+      "Sunday",
+      "Tuesday",
+      "Thursday"
+    ],
     "trial_reels_per_week": 2,
     "stories_reset_day": "Saturday",
     "batch_video_scripts_day": "Sunday",
@@ -54,7 +79,7 @@
         "id": "oferta",
         "name": "Oferta",
         "percentage": 15,
-        "default_format": "Reel",
+        "default_format": "Carrusel 4:5",
         "objective": "Convertir audiencia en leads y clientes mediante DM",
         "color": "#10B981"
       }
@@ -62,14 +87,14 @@
   },
   "visual_brand_kit": {
     "colors": {
-      "primary": "#6366F1",
-      "secondary": "#3B82F6",
-      "accent": "#A855F7",
-      "background": "#0B0E14",
-      "text": "#F8FAFC"
+      "primary": "#2d1b4e",
+      "secondary": "#6b3fa0",
+      "accent": "#d4af37",
+      "background": "#120a21",
+      "text": "#f8f5ff"
     },
     "typography": {
-      "headings": "Inter",
+      "headings": "Playfair Display",
       "body": "Inter"
     }
   }

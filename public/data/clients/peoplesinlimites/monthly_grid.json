@@ -1,6 +1,824 @@
 {
   "client_id": "peoplesinlimites",
-  "month": "",
-  "updated_at": "",
-  "items": []
+  "month": "Enero 2027",
+  "updated_at": "2026-12-26T01:18:00.000Z",
+  "items": [
+    {
+      "id": "psl-2027-01-01",
+      "date": "2027-01-01",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Trial Reel + Stories: Empezar el año sin presión ni resoluciones imposibles",
+      "hook_3s": "No necesitas reinventarte hoy; solo necesitas bajar el ruido mental.",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Trial Reel): Toma serena con taza de té. Texto: 'No necesitas 12 metas nuevas hoy'.",
+        "3-15s: Explica por qué la sobrecarga de exigencias en enero agota antes de empezar.",
+        "15-25s: Propón una sola pregunta de claridad emocional para arrancar el mes.",
+        "Stories del día: Encuesta '¿Cómo amaneció tu mente hoy? A) En calma B) Con mil pendientes'."
+      ],
+      "caption": "Enero no tiene que ser una carrera de productividad.\n\nAntes de llenar tu agenda de metas, date permiso de escuchar qué necesita tu mente para soltar la carga del año pasado.\n\nSi buscas empezar con serenidad y enfoque, comenta CLARIDAD y te cuento cómo trabajamos en sesión.",
+      "hashtags": [
+        "#claridademocional",
+        "#bienestarmental",
+        "#coachingpersonal",
+        "#vidaconproposito",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-02",
+      "date": "2027-01-02",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-03",
+      "date": "2027-01-03",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Feed + Entrega en lote de guiones: Tu mapa de claridad 1:1 para arrancar el año",
+      "hook_3s": "Cuando todo se siente urgente, elegir bien se vuelve casi imposible.",
+      "cta_keyword": "SESION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Cuando todo se siente urgente, tu mente se bloquea.",
+        "Lámina 2: El problema no es falta de disciplina, es saturación emocional.",
+        "Lámina 3: En una Sesión 1:1 combinamos Coaching, Tarot o Barras de Access según lo que necesites.",
+        "Lámina 4: Sin dogmas ni juicios: un espacio práctico para ordenar tus decisiones.",
+        "Lámina 5 (CTA): Comenta SESION y te envío los detalles y horarios disponibles.",
+        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la semana 2 (4 al 10 de enero)."
+      ],
+      "caption": "Tomar decisiones importantes con la mente saturada solo genera más desgaste.\n\nEn nuestras sesiones 1:1 (Coaching, Tarot terapéutico o Barras de Access) creamos un espacio cálido y sin dogmas para que recuperes tu centro.\n\nComenta SESION y te comparto la información por DM.",
+      "hashtags": [
+        "#sesion1a1",
+        "#coachingemocional",
+        "#tarotconsciente",
+        "#barrasdeaccess",
+        "#claridadmental"
+      ]
+    },
+    {
+      "id": "psl-2027-01-04",
+      "date": "2027-01-04",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Trial Reel + Stories: Por qué sientes cansancio aunque hayas dormido 8 horas",
+      "hook_3s": "Dormir 8 horas no descansa una mente que sigue resolviendo problemas.",
+      "cta_keyword": "BARRAS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Trial Reel): Primer plano mirando a cámara. Texto: '¿Duermes 8 horas y sigues agotada?'.",
+        "3-16s: Explica la diferencia entre cansancio físico y sobrecarga mental acumulada.",
+        "16-28s: Presenta las Barras de Access como una herramienta gentil para bajar el volumen mental.",
+        "Stories del día: Caja de preguntas '¿Qué pensamiento te roba más energía últimamente?'."
+      ],
+      "caption": "El descanso físico no siempre apaga el ruido mental.\n\nCuando llevas meses sosteniendo decisiones, pendientes y emociones en silencio, el cuerpo pide una pausa distinta.\n\nComenta BARRAS si quieres saber cómo funciona una sesión de Barras de Access.",
+      "hashtags": [
+        "#sobrecargamental",
+        "#barrasdeaccess",
+        "#estresacumulado",
+        "#descansomental",
+        "#bienestarintegral"
+      ]
+    },
+    {
+      "id": "psl-2027-01-05",
+      "date": "2027-01-05",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Objeción #1: ¿Las Barras de Access realmente funcionan o es solo sugestión?",
+      "hook_3s": "\"¿Eso de las Barras de Access funciona de verdad o es pura sugestión?\"",
+      "cta_keyword": "BARRAS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: La duda más honesta que recibo sobre las Barras de Access.",
+        "Lámina 2: Es normal ser escéptica cuando has probado mil cosas para bajar el estrés.",
+        "Lámina 3: Qué pasa en sesión: toques suaves en 32 puntos de la cabeza que invitan al sistema nervioso a soltar alerta.",
+        "Lámina 4: No se trata de 'creer ciegamente', sino de observar cómo cambia tu diálogo interno después.",
+        "Lámina 5 (CTA): Comenta BARRAS y te cuento qué puedes esperar en tu primera sesión."
+      ],
+      "caption": "Si alguna vez pensaste que las Barras de Access son solo sugestión, este carrusel es para ti.\n\nNo necesitas tener fe ciega ni seguir ningún dogma. La experiencia es práctica, gentil y se siente en la ligereza mental al terminar.\n\nComenta BARRAS y resolvemos tus dudas por DM.",
+      "hashtags": [
+        "#barrasdeaccess",
+        "#accessconsciousness",
+        "#calmamnetal",
+        "#gestiondelestres",
+        "#saludmental"
+      ]
+    },
+    {
+      "id": "psl-2027-01-06",
+      "date": "2027-01-06",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "3 señales de que estás tomando decisiones desde el miedo y no desde la claridad",
+      "hook_3s": "Si tu decisión viene acompañada de urgencia en el pecho, espera un momento.",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: 3 señales de que decides desde el miedo (y no desde la claridad).",
+        "Lámina 2: Señal 1 — Buscas validación externa en 5 personas antes de actuar.",
+        "Lámina 3: Señal 2 — Sientes prisa artificial por cerrar algo para dejar de sentir incomodidad.",
+        "Lámina 4: Señal 3 — Ignoras tu intuición por miedo a decepcionar a otros.",
+        "Lámina 5 (CTA): Guarda este post y comenta CLARIDAD si estás frente a una decisión clave."
+      ],
+      "caption": "Decidir desde el miedo suele disfrazarse de 'responsabilidad' o 'prisa'.\n\nAprender a distinguir la voz del temor de tu propia claridad cambia por completo el rumbo de tus proyectos y relaciones.\n\nComenta CLARIDAD si quieres trabajar una decisión importante juntos.",
+      "hashtags": [
+        "#tomadedecisiones",
+        "#claridademocional",
+        "#inteligenciaemocional",
+        "#autoconocimiento",
+        "#coachingdevida"
+      ]
+    },
+    {
+      "id": "psl-2027-01-07",
+      "date": "2027-01-07",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Atracción",
+      "format": "Reel",
+      "topic": "Meme de nicho / Reel: Cuando dices 'este año sí me priorizo' pero contestas correos a las 11 PM",
+      "hook_3s": "Yo: 'Este año mi paz mental es prioridad'. También yo a las 11:15 PM...",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Meme de nicho): Audio en tendencia suave. Texto en pantalla: 'Yo prometiéndome calma este año / Mi mente a las 11 PM repasando todo'.",
+        "3-10s: Transición cálida con sonrisa cómplice.",
+        "10-20s: Mensaje breve: Priorizarte no es un discurso, es poner límites reales a tu energía.",
+        "20-25s: CTA sutil en texto: 'Comenta CLARIDAD si te viste reflejada'."
+      ],
+      "caption": "Nos reímos porque pasa más de lo que admitimos.\n\nCuidar tu energía no significa desaparecer del mundo, sino dejar de exigirte estar disponible para todo menos para ti.\n\n¿Te pasó esta semana? Comenta CLARIDAD.",
+      "hashtags": [
+        "#limitesanos",
+        "#pazmental",
+        "#rutinaconsciente",
+        "#autocuidadoemocional",
+        "#humorespiritual"
+      ]
+    },
+    {
+      "id": "psl-2027-01-08",
+      "date": "2027-01-08",
+      "day_name": "Viernes",
+      "suggested_time": "17:00",
+      "pillar": "Conexión",
+      "format": "Stories",
+      "topic": "Trial Reel + Stories: Ritual de cierre de semana laboral en 5 minutos",
+      "hook_3s": "Antes de cerrar tu viernes, saca esto de tu cabeza.",
+      "cta_keyword": "SESION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Story 1: Foto real de libreta y vela. 'Cierre de viernes sin culpa'.",
+        "Story 2: Ejercicio de 3 líneas: 1) Qué sí logré, 2) Qué suelto hasta el lunes, 3) Qué agradezco.",
+        "Story 3: Encuesta '¿Sueltas el trabajo hoy o te cuesta desconectar?'.",
+        "Trial Reel complementario (18s): 'Cómo desconectar la mente el viernes en 3 pasos simples'."
+      ],
+      "caption": "Cerrar la semana con intención evita que cargues los pendientes del viernes durante todo el fin de semana.\n\nSi sientes que tu mente no se apaga ni en sábado, escríbeme SESION por DM.",
+      "hashtags": [
+        "#viernesconsciente",
+        "#desconexionmental",
+        "#habitossaludables",
+        "#coachingholistico",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-09",
+      "date": "2027-01-09",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Sábado de silencio en Stories para resetear el alcance orgánico.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 24 horas sin subir Stories.",
+        "Propósito: Recuperar visualización en la primera historia del domingo.",
+        "Tip: Interactuar de forma genuina con comentarios de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar).",
+      "hashtags": [
+        "#resetsemanal",
+        "#descansodigital",
+        "#equilibrio",
+        "#mentecalmada",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-10",
+      "date": "2027-01-10",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Feed + Entrega en lote de guiones: Objeción #2 — Miedo a lo que salga en una lectura de Tarot",
+      "hook_3s": "\"Me da miedo hacerme una lectura de Tarot por si me sale algo malo.\"",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: El miedo más común antes de una lectura de Tarot.",
+        "Lámina 2: El Tarot terapéutico no es una sentencia ni una bola de cristal fatalista.",
+        "Lámina 3: Es un espejo simbólico de tu momento actual para ver opciones que hoy no distingues.",
+        "Lámina 4: Aquí no predecimos tragedias: ordenamos preguntas, emociones y próximos pasos.",
+        "Lámina 5 (CTA): Comenta CLARIDAD si quieres vivir una lectura respetuosa y sin dogmas.",
+        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la semana 3 (11 al 17 de enero)."
+      ],
+      "caption": "Es completamente válido sentir respeto o nervios antes de una lectura de Tarot si alguna vez te dijeron que 'adivina el destino'.\n\nEn People Sin Límites usamos el Tarot como herramienta de autoconocimiento y claridad emocional, jamás para asustar ni imponer dogmas.\n\nComenta CLARIDAD si te gustaría probar una sesión.",
+      "hashtags": [
+        "#tarotterapeutico",
+        "#tarotevolutivo",
+        "#autodescubrimiento",
+        "#espiritualidadsindogmas",
+        "#claridademocional"
+      ]
+    },
+    {
+      "id": "psl-2027-01-11",
+      "date": "2027-01-11",
+      "day_name": "Lunes",
+      "suggested_time": "13:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Trial Reel + Stories: No todo pensamiento ansioso es una señal de intuición",
+      "hook_3s": "¿Cómo sabes si es tu intuición o solo ansiedad disfrazada?",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Trial Reel): Texto grande: '¿Intuición o ansiedad? Así las diferencias'.",
+        "3-14s: La ansiedad grita, apura y repite escenarios catastróficos.",
+        "14-24s: La intuición es serena, firme y no necesita convencerte con miedo.",
+        "Stories del día: Sticker deslizante '¿Qué tanto ruido mental sientes hoy?'."
+      ],
+      "caption": "Confundir la ansiedad con la intuición nos hace frenar proyectos hermosos o tomar decisiones apresuradas.\n\nLa intuición nunca te habla desde el pánico.\n\nComenta CLARIDAD si quieres aprender a escuchar tu criterio interno.",
+      "hashtags": [
+        "#intuicion",
+        "#ansiedadmental",
+        "#claridadinterior",
+        "#bienestaremocional",
+        "#coachingconsciente"
+      ]
+    },
+    {
+      "id": "psl-2027-01-12",
+      "date": "2027-01-12",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Qué es el Reiki y cómo acompaña tu descanso emocional (sin dogmas)",
+      "hook_3s": "No necesitas 'saber meditar' para beneficiarte de una sesión de Reiki.",
+      "cta_keyword": "SESION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Reiki explicado simple, cálido y sin misticismo exagerado.",
+        "Lámina 2: Es una práctica de acompañamiento energético suave que invita al cuerpo a salir del modo alerta.",
+        "Lámina 3: Ideal cuando sientes nudo emocional, saturación o dificultad para bajar revoluciones.",
+        "Lámina 4: No reemplaza atención médica; suma serenidad y presencia a tu proceso personal.",
+        "Lámina 5 (CTA): Comenta SESION para consultar disponibilidad presencial u online."
+      ],
+      "caption": "Muchas personas creen que para tomar Reiki tienen que ser 'muy espirituales' o tener la mente en blanco.\n\nEn realidad, basta con darte una hora de pausa real para que tu cuerpo y tu mente suelten tensión.\n\nComenta SESION si quieres más detalles.",
+      "hashtags": [
+        "#reiki",
+        "#armonizacionenergetica",
+        "#calmaemocional",
+        "#autocuidado",
+        "#bienestarholistico"
+      ]
+    },
+    {
+      "id": "psl-2027-01-13",
+      "date": "2027-01-13",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Coaching vs. Tarot vs. Barras de Access: ¿cuál elegir según tu momento?",
+      "hook_3s": "¿No sabes qué sesión necesitas hoy? Esta guía rápida te ayuda a elegir.",
+      "cta_keyword": "SESION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Coaching, Tarot o Barras de Access? Cómo elegir en 1 minuto.",
+        "Lámina 2: Elige Barras de Access si tu mente no para y necesitas silencio y ligereza.",
+        "Lámina 3: Elige Tarot terapéutico si necesitas perspectiva ante una duda o etapa de cambio.",
+        "Lámina 4: Elige Coaching si ya sabes qué quieres pero te cuesta estructurar el paso a paso.",
+        "Lámina 5 (CTA): Comenta SESION y te ayudo a elegir la mejor opción para ti."
+      ],
+      "caption": "No todas las etapas piden la misma herramienta.\n\nA veces necesitas ordenar ideas con Coaching, otras veces mirar una situación desde otro ángulo con el Tarot, y otras simplemente descansar la mente con Barras de Access.\n\nComenta SESION y lo vemos juntos por DM.",
+      "hashtags": [
+        "#coachingpersonal",
+        "#tarot",
+        "#barrasdeaccess",
+        "#desarrollopersonal",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-14",
+      "date": "2027-01-14",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Cómo es una Sesión 1:1 de Barras de Access de principio a fin",
+      "hook_3s": "Esto es exactamente lo que ocurre cuando llegas a tu primera sesión de Barras.",
+      "cta_keyword": "BARRAS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Paso a paso de tu primera sesión de Barras de Access.",
+        "Lámina 2: 1) Conversación breve y cálida para escuchar cómo llegas hoy.",
+        "Lámina 3: 2) Te recuestas cómoda, sin necesidad de hablar ni 'hacer nada'.",
+        "Lámina 4: 3) Toque suave en puntos específicos de la cabeza durante 45-60 min.",
+        "Lámina 5 (CTA): Comenta BARRAS y te envío los horarios de esta semana."
+      ],
+      "caption": "La incertidumbre suele ser lo único que nos frena de probar algo que nos haría bien.\n\nUna sesión de Barras de Access es tranquila, respetuosa y diseñada para que tu mente respire.\n\nComenta BARRAS y te paso toda la info por DM.",
+      "hashtags": [
+        "#barrasdeaccess",
+        "#primerasesion",
+        "#liberacionmental",
+        "#estreslaboral",
+        "#bienestarpersonal"
+      ]
+    },
+    {
+      "id": "psl-2027-01-15",
+      "date": "2027-01-15",
+      "day_name": "Viernes",
+      "suggested_time": "16:30",
+      "pillar": "Conexión",
+      "format": "Stories",
+      "topic": "Trial Reel + Stories: Mitad de enero — qué soltar antes de la segunda quincena",
+      "hook_3s": "Llegamos a mitad de mes: ¿sigues cargando algo que ya no te corresponde?",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Story 1: Check-in de mitad de mes con tono cercano.",
+        "Story 2: Testimonio breve (anónimo) sobre claridad después de una sesión.",
+        "Story 3: Encuesta '¿Qué necesitas más hoy? A) Descanso mental B) Claridad para decidir'.",
+        "Trial Reel (20s): '3 frases para soltar la culpa cuando no llegas a todo'."
+      ],
+      "caption": "No tienes que poder con todo al mismo tiempo.\n\nSi llegaste a mitad de enero sintiendo saturación, date permiso de recalibrar sin juzgarte.\n\nComenta CLARIDAD si necesitas acompañamiento.",
+      "hashtags": [
+        "#mitaddemes",
+        "#autocompasion",
+        "#equilibrioemocional",
+        "#coachingcercano",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-16",
+      "date": "2027-01-16",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa de 24 horas en Stories para reiniciar el algoritmo semanal.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: Sin Stories durante 24 horas.",
+        "Enfoque: Desconexión real y respuesta tranquila a DMs."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar).",
+      "hashtags": [
+        "#resetdestories",
+        "#pausamental",
+        "#sabadoenpausa",
+        "#bienestar",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-17",
+      "date": "2027-01-17",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Conexión",
+      "format": "Carrusel 4:5",
+      "topic": "Feed (Carrusel de historia) + Entrega en lote de guiones: Por qué creé People Sin Límites",
+      "hook_3s": "Durante años creí que pedir ayuda era señal de debilidad.",
+      "cta_keyword": "SESION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Mi historia detrás de People Sin Límites.",
+        "Lámina 2: Vivía en piloto automático, cumpliendo expectativas y con la mente agotada.",
+        "Lámina 3: Descubrí herramientas como el Coaching, el Tarot consciente y las Barras sin tener que encajar en moldes rígidos.",
+        "Lámina 4: Hoy acompaño a personas reales que buscan calma y dirección práctica.",
+        "Lámina 5 (CTA): Gracias por estar aquí. Si quieres conversar, comenta SESION.",
+        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la semana 4 (18 al 24 de enero)."
+      ],
+      "caption": "Detrás de cada sesión hay una historia humana.\n\nCreé People Sin Límites para ofrecer el espacio que a mí me hubiera encantado encontrar: cálido, honesto, espiritual pero con los pies en la tierra.\n\nComenta SESION si quieres conocer cómo trabajamos.",
+      "hashtags": [
+        "#historiademarca",
+        "#propositodevida",
+        "#acompanamiento",
+        "#espiritualidadpractica",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-18",
+      "date": "2027-01-18",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Trial Reel + Stories: El costo invisible de postergar una conversación contigo misma",
+      "hook_3s": "Lo que no resuelves por dentro, lo terminas cargando en tu cuerpo.",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Trial Reel): Toma natural caminando o en escritorio. Texto: 'Lo que postergas por dentro pesa el doble'.",
+        "3-15s: Explica cómo evitar una decisión drena más energía que enfrentarla con calma.",
+        "15-25s: Invitación suave a hacer una pausa reflexiva esta semana.",
+        "Stories del día: Pregunta abierta '¿Qué decisión llevas semanas pateando hacia adelante?'."
+      ],
+      "caption": "A veces no estamos cansadas de trabajar; estamos cansadas de evitar esa conversación honesta con nosotras mismas.\n\nComenta CLARIDAD si quieres ordenar tus ideas en un espacio seguro.",
+      "hashtags": [
+        "#claridadmental",
+        "#decisiones",
+        "#bienestarinterior",
+        "#crecimientopersonal",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-19",
+      "date": "2027-01-19",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "3 preguntas poderosas para hacerle al Tarot cuando estás bloqueada",
+      "hook_3s": "La calidad de tu lectura de Tarot depende de la calidad de tus preguntas.",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Deja de preguntar '¿qué va a pasar?' y prueba estas 3 preguntas.",
+        "Lámina 2: 1) ¿Qué necesito comprender de esta situación que hoy no estoy viendo?",
+        "Lámina 3: 2) ¿Qué actitud mía está sosteniendo este bloqueo?",
+        "Lámina 4: 3) ¿Cuál es el siguiente paso más sano para mi paz mental?",
+        "Lámina 5 (CTA): Guarda este carrusel y comenta CLARIDAD si quieres agendar tu lectura."
+      ],
+      "caption": "Cuando preguntas desde el empoderamiento, el Tarot deja de ser incertidumbre y se convierte en un mapa claro de acción.\n\n¿Cuál de estas 3 preguntas te resuena más hoy? Comenta CLARIDAD.",
+      "hashtags": [
+        "#preguntasdetarot",
+        "#tarotconsciente",
+        "#autoconocimiento",
+        "#claridad",
+        "#guiainterior"
+      ]
+    },
+    {
+      "id": "psl-2027-01-20",
+      "date": "2027-01-20",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Cómo bajar el ruido mental en 10 minutos antes de una reunión o decisión clave",
+      "hook_3s": "Haz esto durante 10 minutos cuando sientas la cabeza a punto de explotar.",
+      "cta_keyword": "BARRAS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Mini protocolo de 10 minutos para recuperar centro.",
+        "Lámina 2: Minuto 1-3: Descarga en papel todo lo que te preocupa sin filtro.",
+        "Lámina 3: Minuto 4-7: Respira lento (inhala 4s, exhala 6s) para avisarle al cuerpo que estás a salvo.",
+        "Lámina 4: Minuto 8-10: Elige UNA sola acción posible hoy y suelta el resto.",
+        "Lámina 5 (CTA): Si necesitas un reseteo más profundo, comenta BARRAS."
+      ],
+      "caption": "No siempre puedes cambiar lo que pasa afuera en 10 minutos, pero sí puedes cambiar desde dónde lo enfrentas.\n\nGuarda esta guía para tu próxima semana intensa. Y si buscas liberar carga acumulada, comenta BARRAS.",
+      "hashtags": [
+        "#rutinadecalma",
+        "#manejodelestres",
+        "#respiracionconsciente",
+        "#productividadsana",
+        "#barrasdeaccess"
+      ]
+    },
+    {
+      "id": "psl-2027-01-21",
+      "date": "2027-01-21",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Atracción",
+      "format": "Reel",
+      "topic": "Reel de opinión cercana: Espiritualidad sin dogmas ni culpa",
+      "hook_3s": "No necesitas levantarte a las 5 AM ni seguir rituales rígidos para conectar contigo.",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s: Hablando directo a cámara en tono cálido.",
+        "3-15s: Desmonta la idea de que el bienestar espiritual tiene que ser perfecto o estético.",
+        "15-26s: Tu proceso es válido incluso en días caóticos o cansados.",
+        "26-30s: CTA: 'Comenta CLARIDAD si conectas con esta forma de ver la vida'."
+      ],
+      "caption": "La espiritualidad que suma es la que te da paz en la vida real, no la que te agrega una lista nueva de exigencias.\n\nSin dogmas, sin culpas, a tu ritmo.\n\nComenta CLARIDAD si piensas igual.",
+      "hashtags": [
+        "#espiritualidadsindogmas",
+        "#bienestarreal",
+        "#vidaconsciente",
+        "#autenticidad",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-22",
+      "date": "2027-01-22",
+      "day_name": "Viernes",
+      "suggested_time": "17:30",
+      "pillar": "Conexión",
+      "format": "Stories",
+      "topic": "Trial Reel + Stories: Preguntas frecuentes reales antes de agendar",
+      "hook_3s": "Las 3 dudas que más me escriben por DM antes de su primera sesión.",
+      "cta_keyword": "SESION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Story 1: 'Hoy respondo dudas sin filtro sobre mis sesiones'.",
+        "Story 2: ¿Puedo hacer sesión online? Sí, Coaching y Tarot 100% online.",
+        "Story 3: ¿Qué pasa si nunca hice Barras o Tarot? Te guío paso a paso.",
+        "Trial Reel (20s): '3 mitos sobre las sesiones de Tarot y Coaching'."
+      ],
+      "caption": "Preguntar antes de agendar también es parte de cuidarte.\n\nSi tienes alguna duda sobre Coaching, Tarot o Barras de Access, comenta SESION y la conversamos por DM.",
+      "hashtags": [
+        "#preguntasfrecuentes",
+        "#coachingonline",
+        "#tarotonline",
+        "#confianza",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-23",
+      "date": "2027-01-23",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Reset semanal de 24 horas sin Stories.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas por 24 horas.",
+        "Objetivo: Mantener fresca la interacción de la comunidad para el cierre de mes."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar).",
+      "hashtags": [
+        "#resetdestories",
+        "#desconexion",
+        "#sabado",
+        "#bienestardigital",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-24",
+      "date": "2027-01-24",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Feed + Entrega en lote de guiones: Agenda abierta última semana de enero",
+      "hook_3s": "Cierra enero con la mente liviana, no arrastrando el cansancio a febrero.",
+      "cta_keyword": "SESION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Última semana de enero: ¿cómo quieres llegar a febrero?",
+        "Lámina 2: Opciones disponibles 1:1 — Coaching, Tarot terapéutico, Reiki y Barras de Access.",
+        "Lámina 3: Para quién es: si sientes saturación, dudas importantes o desgaste emocional.",
+        "Lámina 4: Espacios limitados para garantizar acompañamiento cercano.",
+        "Lámina 5 (CTA): Comenta SESION y te envío los cupos de la semana.",
+        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la semana 5 (25 al 31 de enero)."
+      ],
+      "caption": "No esperes a estar al límite para darte una hora de cuidado mental y emocional.\n\nEsta última semana de enero tengo espacios abiertos para sesiones 1:1.\n\nComenta SESION y te comparto los horarios disponibles por DM.",
+      "hashtags": [
+        "#agendaabierta",
+        "#sesion1a1",
+        "#coachingemocional",
+        "#barrasdeaccess",
+        "#tarotconsciente"
+      ]
+    },
+    {
+      "id": "psl-2027-01-25",
+      "date": "2027-01-25",
+      "day_name": "Lunes",
+      "suggested_time": "12:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Trial Reel + Stories: Señal silenciosa de que necesitas parar 1 hora",
+      "hook_3s": "Si todo te irrita últimamente, probablemente no es tu carácter: es saturación.",
+      "cta_keyword": "BARRAS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Trial Reel): Texto en pantalla: 'Cuando todo te irrita, no es tu carácter'.",
+        "3-15s: Explica cómo la sobrecarga mental se manifiesta como impaciencia.",
+        "15-24s: Invita a observar con compasión en lugar de culparse.",
+        "Stories del día: Encuesta rápida '¿Qué te devuelve la calma más rápido?'."
+      ],
+      "caption": "La irritabilidad constante suele ser la alarma silenciosa de una mente que lleva demasiado tiempo sin soltar tensión.\n\nComenta BARRAS si quieres explorar cómo liberar esa sobrecarga.",
+      "hashtags": [
+        "#saturacionmental",
+        "#autocuidado",
+        "#inteligenciaemocional",
+        "#barrasdeaccess",
+        "#bienestar"
+      ]
+    },
+    {
+      "id": "psl-2027-01-26",
+      "date": "2027-01-26",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "4 mitos sobre el Coaching emocional que te alejan de pedir apoyo",
+      "hook_3s": "El Coaching no es alguien diciéndote qué hacer con tu vida.",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: 4 mitos sobre el Coaching que vale la pena soltar.",
+        "Lámina 2: Mito 1 — 'Te dan consejos genéricos'. Realidad: te hacemos las preguntas correctas.",
+        "Lámina 3: Mito 2 — 'Es solo positivismo tóxico'. Realidad: validamos tus emociones y armamos planes reales.",
+        "Lámina 4: Mito 3 — 'Tienes que estar en crisis'. Realidad: funciona increíble para prevenir desgaste.",
+        "Lámina 5 (CTA): Comenta CLARIDAD si quieres vivir una sesión enfocada en tus metas."
+      ],
+      "caption": "Pedir acompañamiento no significa entregarle tu poder a otra persona.\n\nSignifica contar con un espejo profesional que te ayude a ordenar tus ideas con respeto.\n\nComenta CLARIDAD para conocer más.",
+      "hashtags": [
+        "#coachingdevida",
+        "#mitosdelcoaching",
+        "#claridademocional",
+        "#crecimientopersonal",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-27",
+      "date": "2027-01-27",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Checklist de claridad antes de cerrar enero y planear febrero",
+      "hook_3s": "5 minutos con estas 4 preguntas valen más que 10 listas de pendientes.",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Checklist de cierre de mes (sin exigencias irreales).",
+        "Lámina 2: 1) ¿Qué me dio paz este mes y quiero repetir en febrero?",
+        "Lámina 3: 2) ¿Qué drenó mi energía y necesito ajustar?",
+        "Lámina 4: 3) ¿Cuál es mi única prioridad emocional para las próximas 4 semanas?",
+        "Lámina 5 (CTA): Guarda este post y comenta CLARIDAD si quieres hacer tu mapa de febrero en sesión."
+      ],
+      "caption": "Cerrar el mes con preguntas honestas te da dirección sin caer en la autoexigencia.\n\nGuarda este checklist para hacerlo hoy con un café.\n\nComenta CLARIDAD si quieres trabajar tu enfoque de febrero juntos.",
+      "hashtags": [
+        "#cierredeenero",
+        "#planificacionconsciente",
+        "#claridadmental",
+        "#autodescubrimiento",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-28",
+      "date": "2027-01-28",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Cómo combinar Tarot + Coaching en una sola sesión de claridad",
+      "hook_3s": "¿Y si pudieras unir intuición y estrategia práctica en una sola hora?",
+      "cta_keyword": "SESION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Por qué unir Tarot terapéutico + Coaching funciona tan bien.",
+        "Lámina 2: El Tarot nos muestra el trasfondo emocional y los puntos ciegos.",
+        "Lámina 3: El Coaching traduce esa comprensión en decisiones y pasos concretos.",
+        "Lámina 4: Sales de la sesión con alivio emocional y un plan claro.",
+        "Lámina 5 (CTA): Comenta SESION y reserva tu espacio de febrero."
+      ],
+      "caption": "No tienes que elegir entre tu lado intuitivo y tu lado práctico.\n\nCuando unimos Tarot consciente y Coaching, la comprensión se transforma en acción serena.\n\nComenta SESION para agendar.",
+      "hashtags": [
+        "#tarotycoaching",
+        "#sesion1a1",
+        "#claridademocional",
+        "#estrategiapersonal",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-29",
+      "date": "2027-01-29",
+      "day_name": "Viernes",
+      "suggested_time": "17:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Trial Reel + Stories: Lo que cambia cuando dejas de pelear con tu ritmo",
+      "hook_3s": "Ir a tu ritmo no es ir lento; es llegar con energía.",
+      "cta_keyword": "CLARIDAD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Trial Reel): Texto: 'Ir a tu ritmo no es ir lento'.",
+        "3-16s: Reflexión breve sobre respetar ciclos de energía y descanso.",
+        "16-25s: Invitación a cerrar enero con amabilidad.",
+        "Stories del día: Repost de los 2 posts más guardados del mes."
+      ],
+      "caption": "Comparar tu proceso con el de otros solo añade ruido.\n\nRespetar tu propio ritmo te devuelve la constancia y la paz.\n\nComenta CLARIDAD si te hizo sentido hoy.",
+      "hashtags": [
+        "#turitmo",
+        "#bienestaremocional",
+        "#procesopersonal",
+        "#vidaconsciente",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-30",
+      "date": "2027-01-30",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Último sábado de enero en pausa de Stories (24h).",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 24 horas sin Stories para resetear el alcance antes de febrero."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar).",
+      "hashtags": [
+        "#resetdestories",
+        "#pausaconsciente",
+        "#findemes",
+        "#bienestar",
+        "#peoplesinlimites"
+      ]
+    },
+    {
+      "id": "psl-2027-01-31",
+      "date": "2027-01-31",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Feed + Entrega en lote de guiones: Arranca febrero con mente ligera y dirección",
+      "hook_3s": "Mañana empieza febrero: ¿qué conversación pendiente quieres resolver este mes?",
+      "cta_keyword": "SESION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Bienvenido febrero: arranca con claridad, no con sobrecarga.",
+        "Lámina 2: Durante enero vimos cómo soltar ruido mental, dudas sobre Barras y miedos sobre el Tarot.",
+        "Lámina 3: Febrero es tu oportunidad de vivir una Sesión 1:1 diseñada a tu medida.",
+        "Lámina 4: Coaching, Tarot terapéutico, Reiki o Barras de Access.",
+        "Lámina 5 (CTA): Comenta SESION y te envío los cupos de la primera semana de febrero.",
+        "Nota operativa (Domingo): Entrega en lote de los guiones de video de la primera semana de febrero."
+      ],
+      "caption": "Gracias por acompañarnos todo enero en People Sin Límites.\n\nSi este mes sentiste el llamado de ordenar tus emociones, soltar estrés con Barras de Access o ganar perspectiva con una sesión 1:1, febrero es un gran momento.\n\nComenta SESION y coordinamos por DM.",
+      "hashtags": [
+        "#febreroconsciente",
+        "#sesion1a1",
+        "#claridademocional",
+        "#barrasdeaccess",
+        "#peoplesinlimites"
+      ]
+    }
+  ]
 }
