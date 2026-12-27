@@ -1,0 +1,942 @@
+{
+  "client_id": "openworldcl",
+  "month": "Enero 2027",
+  "updated_at": "2026-12-27T16:46:24.626622Z",
+  "items": [
+    {
+      "id": "ope-2027-01-01",
+      "date": "2027-01-01",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Propósitos de Año Nuevo sin excusas con tu inglés",
+      "hook_3s": "¿Quieres hablar inglés este año pero sientes que no tienes tiempo para un curso largo?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Quieres hablar inglés este año pero sientes que no tienes tiempo para un curso largo?",
+        "3-15s (Problema): Muchas personas postergan sus metas profesionales porque creen que necesitan dedicarle horas infinitas a un aula tradicional.",
+        "15-35s (Solución): Con mis clases personalizadas de inglés adaptadas a tu ritmo y a tu agenda real, nos enfocamos 100% en lo que necesitas para tu carrera, sin relleno innecesario.",
+        "35-45s (CTA): Comenta CLASES y te envío toda la información para empezar este año.",
+        "Idea Story 1: Encuesta rápida: '¿Cuál es tu mayor freno para aprender inglés? A) Falta de tiempo B) Me da vergüenza hablar'.",
+        "Idea Story 2: Caja de preguntas resolviendo la objeción de los horarios flexibles."
+      ],
+      "caption": "Empezar el año con nuevos propósitos es fácil, lo difícil es mantenerlos si el método no se adapta a tu vida. Mis clases de inglés personalizadas están diseñadas para profesionales ocupados que necesitan resultados reales y directos al grano. Comenta CLASES y hablemos de tu meta.",
+      "hashtags": [
+        "#ClasesDeIngles",
+        "#InglesParaProfesionales",
+        "#AprenderIngles",
+        "#InglesNegocios",
+        "#OpenWorldCl"
+      ]
+    },
+    {
+      "id": "ope-2027-01-02",
+      "date": "2027-01-02",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#openworldcl"
+      ]
+    },
+    {
+      "id": "ope-2027-01-03",
+      "date": "2027-01-03",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Evita traducciones mentales: 'Educated' vs 'Polite'",
+      "hook_3s": "Cuidado con decir 'I am educated with customers' en una reunión en inglés.",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Errores comunes en inglés de negocios: Traducir del español de forma literal.",
+        "Lámina 2: ¿Qué pasa cuando dices 'I'm educated with customers'?",
+        "Lámina 3: En inglés, 'educated' se refiere estrictamente a formación académica o nivel de estudios, no a tus modales con el cliente.",
+        "Lámina 4: Si quieres decir que eres educado, cortés y respetuoso, la frase correcta es: 'I'm always polite and respectful with customers.'",
+        "Lámina 5: La traducción literal del español al inglés suele delatarte y generar confusiones en entornos corporativos internacionales.",
+        "Lámina 6: Supera la traducción mental con un entrenamiento enfocado en situaciones reales de negocios y comunicación efectiva.",
+        "Lámina 7 (CTA): Domina el inglés corporativo con confianza. Comenta CLASES para agendar tu programa personalizado."
+      ],
+      "caption": "Muchos profesionales caen en la trampa de traducir literalmente del español al inglés, utilizando palabras como 'educated' cuando en realidad quieren destacar su cortesía corporativa. Eleva tu nivel comunicativo en el trabajo con un enfoque 100% práctico. Comenta CLASES y demos el primer paso.",
+      "hashtags": [
+        "#InglesDeNegocios",
+        "#BusinessEnglish",
+        "#AprenderIngles",
+        "#TraduccionMental",
+        "#OpenWorldCl"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "052c5f89d1835db0f47c6ba8a17e4c48c9f5a30c967768f2c91eb7fa5f090bff",
+      "source_section_title": "Frases literales del español al inglés que delatan traducción mental (Parte 3)"
+    },
+    {
+      "id": "ope-2027-01-04",
+      "date": "2027-01-04",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Destraba tu inglés profesional sin descuidar tu agenda",
+      "hook_3s": "¿Sientes que entiendes inglés pero te bloqueas al hablar en el trabajo?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Sientes que entiendes inglés pero te bloqueas al hablar en el trabajo?",
+        "3-15s (Validación): Es un problema súper común entre profesionales que manejan lectura técnica pero carecen de práctica oral guiada.",
+        "15-35s (Propuesta): En mis clases personalizadas trabajamos simulaciones de reuniones, presentaciones y negociación internacional para que ganes fluidez desde la primera sesión.",
+        "35-45s (CTA): Da el salto profesional que buscas. Comenta CLASES y te explico nuestra metodología.",
+        "Idea Story 1: Testimonio rápido de un alumno que logró liderar reuniones en inglés.",
+        "Idea Story 2: Poll interactivo sobre la confianza al hablar en llamadas internacionales."
+      ],
+      "caption": "El bloqueo al hablar inglés en el entorno laboral frena ascensos y oportunidades internacionales. La buena noticia es que con un entrenamiento personalizado y enfocado en tus necesidades reales, superas el miedo rápidamente. Comenta CLASES y empecemos.",
+      "hashtags": [
+        "#ClasesDeIngles",
+        "#BusinessEnglish",
+        "#ProfesionalesBilingues",
+        "#InglesCorporativo",
+        "#OpenWorldCl"
+      ]
+    },
+    {
+      "id": "ope-2027-01-05",
+      "date": "2027-01-05",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Apostillas, legalización y validez internacional de documentos",
+      "hook_3s": "¿Necesitas firmar contratos internacionales o presentar documentos en el extranjero?",
+      "cta_keyword": "COTIZAR",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Guía rápida: ¿Qué debes saber sobre documentos internacionales y apostillas?",
+        "Lámina 2: La apostilla de la Haya certifica la autenticidad de la firma de documentos públicos emitidos en otro país.",
+        "Lámina 3: ¿Sabías que una apostilla debidamente emitida no tiene fecha de caducidad por sí misma?",
+        "Lámina 4: Sin embargo, las instituciones receptoras (como consulados o servicios de migración) suelen exigir que el documento base sea reciente.",
+        "Lámina 5: Al realizar trámites entre EE. UU. y Latinoamérica, la cadena de validez incluye la legalización correcta y su respectiva traducción certificada.",
+        "Lámina 6: Evita rechazos en tus procesos migratorios o corporativos asegurando que cada paso cumpla con la normativa.",
+        "Lámina 7: ¿Tienes contratos, poderes o certificados que requieren validez legal internacional?",
+        "Lámina 8 (CTA): Cotiza tu traducción oficial con validez garantizada. Comenta COTIZAR."
+      ],
+      "caption": "Manejar contratos y poderes legales entre Estados Unidos y Latinoamérica requiere precisión absoluta, tanto en la legalización o apostilla como en la traducción certificada posterior. No arriesgues tus trámites por errores formales. Comenta COTIZAR y te ayudamos con tus documentos oficiales.",
+      "hashtags": [
+        "#TraduccionCertificada",
+        "#TraduccionOficial",
+        "#Apostilla",
+        "#TrámitesLegales",
+        "#OpenWorldCl"
+      ],
+      "source_chunk_id": "0567349bd92704a94a0ec8a48f06132d34670c6d93f90e1e51c5ad6e9bc9b1ec",
+      "source_section_title": "Caso 4: Empresa que firma contratos o poderes entre EE. UU. y Latinoamérica (Parte 12)"
+    },
+    {
+      "id": "ope-2027-01-06",
+      "date": "2027-01-06",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Inversión inteligente: Cómo elegir clases de inglés adaptadas a ti",
+      "hook_3s": "¿Cuánto deberías invertir realmente en aprender inglés profesional?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Inversión en educación: ¿Cómo elegir el formato ideal para tu inglés de negocios?",
+        "Lámina 2: El mercado ofrece desde plataformas masivas hasta tutorías particulares y programas corporativos especializados.",
+        "Lámina 3: Las tarifas promedio varían según la especialización: el inglés general y básico suele ser más económico que el inglés comercial avanzado.",
+        "Lámina 4: Los modelos de suscripción mensual ofrecen constancia, mientras que los paquetes por clases permiten mayor flexibilidad según tu agenda.",
+        "Lámina 5: Lo más importante no es buscar el precio más bajo, sino el ROI: un profesor especializado acelera tus metas en la mitad del tiempo.",
+        "Lámina 6: Un programa a tu medida elimina el contenido de relleno y se enfoca en tu vocabulario técnico y profesional.",
+        "Lámina 7 (CTA): Invierte en tu futuro con un plan diseñado exclusivamente para tus objetivos. Comenta CLASES."
+      ],
+      "caption": "Elegir dónde aprender inglés de negocios puede ser abrumador al comparar tarifas y formatos de estudio. La clave está en optar por un programa personalizado que optimice tu tiempo y te entregue herramientas aplicables desde el primer día. Comenta CLASES para conocer nuestros planes.",
+      "hashtags": [
+        "#ClasesDeIngles",
+        "#InglesNegocios",
+        "#InversionPersonal",
+        "#EducacionProfesional",
+        "#OpenWorldCl"
+      ],
+      "source_chunk_id": "0865e85670cf3af756ae0bbfa5cc88872826cd331f02d1828e4d7e703cf9ce89",
+      "source_section_title": "Referencias reales de precios y cómo optimizar la inversión (Parte 2)"
+    },
+    {
+      "id": "ope-2027-01-07",
+      "date": "2027-01-07",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Claves para evitar el rechazo de tus traducciones en instituciones",
+      "hook_3s": "¿Temes que rechacen tu traducción oficial en una institución o embajada?",
+      "cta_keyword": "TRADUCCION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Por qué algunas traducciones son rechazadas por embajadas o agencias gubernamentales?",
+        "Lámina 2: Error 1: Presentar traducciones realizadas por uno mismo o por traductores sin certificación oficial.",
+        "Lámina 3: Error 2: Inconsistencias en nombres, fechas o numeraciones respecto al documento original.",
+        "Lámina 4: Error 3: Omitir sellos, firmas o apostillas que forman parte integral del documento legal.",
+        "Lámina 5: Las instituciones exigen rigor absoluto: cada elemento del documento fuente debe reflejarse fielmente en la lengua de destino.",
+        "Lámina 6: Contar con un servicio de traducción certificada profesional garantiza total aceptación legal y evita costosas demoras.",
+        "Lámina 7 (CTA): Asegura el éxito de tus trámites legales y migratorios. Comenta TRADUCCION."
+      ],
+      "caption": "Un error de formato o la falta de certificación oficial puede hacer que una institución rechace tus documentos, retrasando tus proyectos de vida o de negocios. Deja tus trámites en manos expertas y asegura validez oficial. Comenta TRADUCCION para recibir tu presupuesto.",
+      "hashtags": [
+        "#TraduccionCertificada",
+        "#TraduccionOficial",
+        "#DocumentosLegales",
+        "#Emigrar",
+        "#OpenWorldCl"
+      ],
+      "source_chunk_id": "089a2d2fbdac8b2400d5113da2dc181a1e5dd9446665b8e3e70368c167c1df5e",
+      "source_section_title": "Caso 4: Empresa que firma contratos o poderes entre EE. UU. y Latinoamérica (Parte 11)"
+    },
+    {
+      "id": "ope-2027-01-08",
+      "date": "2027-01-08",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Impulsa tu carrera con inglés profesional",
+      "hook_3s": "¿Sientes que estudias inglés hace años pero te bloqueas al hablar en el trabajo?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Sientes que estudias inglés hace años pero te bloqueas al hablar en reuniones de trabajo?",
+        "3-15s (Problema): El problema no eres tú ni tu memoria. El error está en aprender con métodos rígidos enfocados en gramática abstracta que no sirven para el mundo real.",
+        "15-30s (Solución): Mis clases personalizadas de inglés están diseñadas para profesionales ocupados. Vamos directo a lo que necesitas para comunicarte con seguridad y fluidez.",
+        "30-45s (CTA): Deja atrás los bloqueos y lleva tu carrera al siguiente nivel. Comenta CLASES y te envío toda la información.",
+        "Idea de Story 1: Encuesta rápida - ¿Te da nervios hablar inglés en una junta? Opciones: Siempre / A veces.",
+        "Idea de Story 2: Caja de preguntas - ¿Cuál es tu mayor obstáculo al aprender inglés?"
+      ],
+      "caption": "El inglés no debería ser una fuente de estrés en tu carrera profesional. Si necesitas comunicarte con confianza con clientes o colegas internacionales, necesitas un método enfocado en resultados reales y sin perder tiempo. Comenta CLASES y comencemos a trabajar en tus metas.",
+      "hashtags": [
+        "#InglesNegocios",
+        "#ClasesDeIngles",
+        "#InglesProfesional",
+        "#OpenWorldCl",
+        "#AprenderIngles"
+      ]
+    },
+    {
+      "id": "ope-2027-01-09",
+      "date": "2027-01-09",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#openworldcl"
+      ]
+    },
+    {
+      "id": "ope-2027-01-10",
+      "date": "2027-01-10",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Por qué fallan los cursos tradicionales de inglés en adultos",
+      "hook_3s": "¿Por qué los cursos tradicionales de inglés aburren y no funcionan en profesionales?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Por qué los cursos tradicionales de inglés fracasan con profesionales?",
+        "Lámina 2: La teoría de la andragogía demuestra que los adultos aprendemos diferente a los niños.",
+        "Lámina 3: Principio 1: Necesitamos ver la utilidad inmediata de cada contenido antes de invertir tiempo.",
+        "Lámina 4: Principio 2: Traemos experiencia previa y buscamos autonomía, no lecciones rígidas.",
+        "Lámina 5: El error común: abrir lecciones con reglas gramaticales aisladas que rompen toda motivación.",
+        "Lámina 6: A esto se suma la fatiga cognitiva y la dificultad de encajar horarios fijos de academia.",
+        "Lámina 7: La solución: Un formato flexible, práctico y enfocado estrictamente en tus retos laborales.",
+        "Lámina 8: Recupera tu tiempo y gana fluidez real sin compromisos largos innecesarios.",
+        "Lámina 9 (CTA): ¿Listo para aprender inglés a tu ritmo y con enfoque profesional? Comenta CLASES."
+      ],
+      "caption": "Los adultos aprendemos por objetivos y utilidad inmediata, no memorizando reglas abstractas que olvidamos al día siguiente. Si tienes una agenda ocupada y buscas un método que respete tu tiempo y potencie tu carrera, mis clases personalizadas son para ti. Comenta CLASES y conversemos sobre tus metas.",
+      "hashtags": [
+        "#ClasesDeIngles",
+        "#InglesDeNegocios",
+        "#ProfesionalesBilingues",
+        "#OpenWorldCl",
+        "#AprenderInglesOnline"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "0e80151da6fc2f054e204807b32b7ca82abf54aeafba829f15dc4465c7780247",
+      "source_section_title": "Fatiga, gramática sin contexto y rigidez horaria"
+    },
+    {
+      "id": "ope-2027-01-11",
+      "date": "2027-01-11",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Trámites y documentos sin estrés",
+      "hook_3s": "¿Necesitas presentar documentos en el extranjero y temes que rechacen tu traducción?",
+      "cta_keyword": "TRADUCCION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Necesitas presentar documentos legales en el extranjero y temes que rechacen tu traducción?",
+        "3-15s (Problema): Un error en la traducción o la falta de certificación oficial puede retrasar tus trámites migratorios o profesionales por meses.",
+        "15-30s (Solución): Como traductor profesional, te aseguro traducciones con validez oficial, rigurosas y listas para ser presentadas ante cualquier institución.",
+        "30-45s (CTA): Haz tus trámites con tranquilidad y seguridad jurídica. Comenta TRADUCCION para una cotización rápida.",
+        "Idea de Story 1: Testimonio corto de un cliente que aprobó sus documentos sin contratiempos.",
+        "Idea de Story 2: Encuesta interactiva - ¿Tienes trámites pendientes este mes?"
+      ],
+      "caption": "Tus documentos legales y académicos merecen la máxima precisión y respaldo profesional. Evita rechazos y demoras innecesarias con un servicio certificado de alta calidad. Comenta TRADUCCION y te ayudo con tus trámites hoy mismo.",
+      "hashtags": [
+        "#TraduccionCertificada",
+        "#TraduccionesOficiales",
+        "#TraductorProfesional",
+        "#OpenWorldCl",
+        "#TramitesMigratorios"
+      ]
+    },
+    {
+      "id": "ope-2027-01-12",
+      "date": "2027-01-12",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Guía definitiva sobre traducciones oficiales y certificadas",
+      "hook_3s": "¿Sabes qué tipo de traducción exige una institución oficial en el extranjero?",
+      "cta_keyword": "COTIZAR",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Qué tipo de traducción exige una institución oficial en el extranjero?",
+        "Lámina 2: Traducción Automática (IA): Ideal solo para borradores rápidos. Nula validez legal.",
+        "Lámina 3: Traducción Simple: Útil para textos informativos o uso interno, pero insuficiente para trámites formales.",
+        "Lámina 4: Traducción Certificada (EE. UU.): Respaldada por el Certificate of Translation Accuracy (8 CFR 103.2(b)(3)).",
+        "Lámina 5: ¿Dónde se exige? Es indispensable para USCIS, universidades de EE. UU. y evaluadores como WES.",
+        "Lámina 6: En Latinoamérica: Los traductores oficiales emiten documentos firmados y sellados con validez legal.",
+        "Lámina 7: Si van al exterior, muchas veces requieren autenticación notarial o apostilla previa.",
+        "Lámina 8: No pongas en riesgo tus procesos legales con traducciones hechas por software sin validez.",
+        "Lámina 9 (CTA): Asegura la aceptación de tus documentos oficiales. Comenta COTIZAR y te asesoro."
+      ],
+      "caption": "Conocer la diferencia entre una traducción simple, automática y certificada es clave para evitar el rechazo de tus documentos en instituciones extranjeras. Deja tus papeles en manos expertas y con total validez legal. Comenta COTIZAR para recibir una propuesta inmediata.",
+      "hashtags": [
+        "#TraduccionCertificada",
+        "#TraductorOficial",
+        "#DocumentosLegales",
+        "#OpenWorldCl",
+        "#TraduccionesProfesionales"
+      ],
+      "source_chunk_id": "0caada0379b771de139fdd55579d9577bd0836fc719a259034076c3a482c0d80",
+      "source_section_title": "Caso 4: Empresa que firma contratos o poderes entre EE. UU. y Latinoamérica (Parte 4)"
+    },
+    {
+      "id": "ope-2027-01-13",
+      "date": "2027-01-13",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Evita errores de traducción y falsos amigos que dañan tu credibilidad",
+      "hook_3s": "Un mal uso del inglés en tu trabajo puede alterar negocios enteros.",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Errores que restan credibilidad profesional al hablar en inglés.",
+        "Lámina 2: Los fallos más graves no son gramaticales; son confusiones que alteran el sentido comercial.",
+        "Lámina 3: Falsos amigos (False Friends): Palabras que parecen significar algo en español pero cambian totalmente en inglés.",
+        "Lámina 4: Traducciones literales: Traducir frases hechas palabra por palabra confunde a tu contraparte nativa.",
+        "Lámina 5: Pronunciación imprecisa: Dificulta la comprensión al primer intento en llamadas importantes.",
+        "Lámina 6: La precisión en los negocios es clave para proyectar autoridad y confianza corporativa.",
+        "Lámina 7: Un entrenamiento enfocado corrige estos detalles antes de que afecten tus negociaciones.",
+        "Lámina 8: Eleva tu nivel y comunícate con la soltura que tus clientes internacionales esperan.",
+        "Lámina 9 (CTA): Domina el inglés corporativo real. Comenta CLASES y agenda una sesión."
+      ],
+      "caption": "En el mundo corporativo, un malentendido por una traducción literal o un falso amigo puede costar un negocio. Perfecciona tu vocabulario de negocios y comunícate con total precisión. Comenta CLASES para comenzar tu entrenamiento personalizado.",
+      "hashtags": [
+        "#BusinessEnglish",
+        "#InglesDeNegocios",
+        "#ClasesDeIngles",
+        "#OpenWorldCl",
+        "#Profesionales"
+      ],
+      "source_chunk_id": "0e90d09713d90882f52c7c555cfde130e4f0a905b8cd1414d6f950a569706286",
+      "source_section_title": "3. Falsos amigos, errores de pronunciación y frases literales que restan credibilidad"
+    },
+    {
+      "id": "ope-2027-01-14",
+      "date": "2027-01-14",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Validez internacional de traducciones oficiales en Latinoamérica",
+      "hook_3s": "¿Sabes cómo validar tus documentos traducidos para que tengan validez legal?",
+      "cta_keyword": "COTIZAR",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Cómo asegurar la validez legal de tus traducciones oficiales?",
+        "Lámina 2: En Colombia y gran parte de Latinoamérica, los traductores oficiales emiten documentos firmados y sellados.",
+        "Lámina 3: Si la traducción debe surtir efecto en el exterior, la firma suele requerir autenticación notarial previa.",
+        "Lámina 4: Cuidado con las herramientas de IA: aunque sirven para entender textos, tienen validez nula ante autoridades.",
+        "Lámina 5: Las traducciones simples son útiles para uso interno, pero inútiles si te exigen fe pública.",
+        "Lámina 6: En EE. UU., el estándar exige un Certificate of Translation Accuracy bajo la normativa federal vigente.",
+        "Lámina 7: Contar con el respaldo adecuado te ahorra tiempo, dinero y dolores de cabeza en tus trámites.",
+        "Lámina 8: Deja tus documentos importantes en manos de un profesional certificado y confiable.",
+        "Lámina 9 (CTA): ¿Necesitas tus documentos listos y aceptados sin problemas? Comenta COTIZAR."
+      ],
+      "caption": "Presentar documentos traducidos ante entidades oficiales requiere cumplir estrictamente con los estándares legales del país receptor. No te arriesgues a rechazos por detalles formales. Comenta COTIZAR y obtén traducciones profesionales y certificadas.",
+      "hashtags": [
+        "#TraduccionesOficiales",
+        "#TraduccionCertificada",
+        "#TramitesLegales",
+        "#OpenWorldCl",
+        "#Traductor"
+      ],
+      "source_chunk_id": "13738c7a83b152cc51d41ea3db6609d049836b4918a261d479c46bc657ccef50",
+      "source_section_title": "Traducción oficial o pública (Latinoamérica) (Parte 2)"
+    },
+    {
+      "id": "ope-2027-01-15",
+      "date": "2027-01-15",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Desbloquea tu inglés profesional sin frustraciones",
+      "hook_3s": "¿Sientes que estudias inglés hace años pero te bloqueas al hablar en el trabajo?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Sientes que estudias inglés hace años pero te bloqueas al hablar en reuniones de trabajo?",
+        "3-15s: El problema no es tu memoria, sino los métodos tradicionales que priorizan la teoría muerta sobre la práctica real y corporativa.",
+        "15-35s: Con clases 100% personalizadas enfocadas en tus necesidades reales, simulamos situaciones de tu día a día profesional para ganar fluidez y confianza.",
+        "35-50s: No necesitas un curso infinito. Comienza hoy mismo con una sesión adaptada a tus metas.",
+        "50-60s (CTA): Comenta la palabra CLASES para recibir información directa en tu DM y dar el primer paso hoy.",
+        "Idea de Story 1: Encuesta rápida - ¿Qué te cuesta más al hablar inglés? Opciones: Vocabulario técnico / Miedo a equivocarme.",
+        "Idea de Story 2: Testimonial corto de un alumno que logró liderar una presentación en inglés."
+      ],
+      "caption": "El inglés de negocios no se trata de hablar perfecto, sino de comunicar con claridad e impactar positivamente en tu carrera. Deja atrás los bloqueos y entrena con un enfoque real y estratégico. Comenta CLASES y te envío los detalles de los planes personalizados.",
+      "hashtags": [
+        "#ClasesDeIngles",
+        "#InglesDeNegocios",
+        "#InglesProfesional",
+        "#AprenderIngles",
+        "#PabloAlvarezTraductor"
+      ]
+    },
+    {
+      "id": "ope-2027-01-16",
+      "date": "2027-01-16",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#openworldcl"
+      ]
+    },
+    {
+      "id": "ope-2027-01-17",
+      "date": "2027-01-17",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Criterios prácticos para invertir en tu inglés",
+      "hook_3s": "¿Cómo invertir en clases de inglés sin desperdiciar tu dinero?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Cómo invertir de forma inteligente en clases de inglés?",
+        "Lámina 2: Optimizar tu presupuesto no significa buscar lo más barato, sino maximizar tu avance por cada dólar invertido.",
+        "Lámina 3: 1. Usa clases de prueba con criterio: Verifica que incluyan diagnóstico de necesidades y simulaciones de trabajo real, no solo charla libre.",
+        "Lámina 4: 2. Elige paquetes de tamaño manejable (10 a 20 sesiones): Esto reduce el costo unitario y asegura consistencia con reglas claras de reprogramación.",
+        "Lámina 5: 3. Combina estrategia y autonomía: Una sesión semanal con un profesor profesional para corrección estratégica potencia al máximo tu autoestudio diario.",
+        "Lámina 6: No pagues por volumen sin antes conocer la metodología ni el enfoque real del profesor.",
+        "Lámina 7: Un buen programa se adapta a tu agenda laboral y a tus objetivos específicos de carrera.",
+        "Lámina 8 (CTA): Da el salto definitivo hacia tu fluidez profesional. Comenta CLASES y agenda tu próxima sesión con enfoque estratégico."
+      ],
+      "caption": "Invertir en tu educación en inglés debe ser una decisión estratégica. No se trata de acumular horas de teoría, sino de obtener resultados medibles que impulsen tu perfil internacional. Revisa estos criterios y dime en comentarios cuál te cuesta más aplicar. Si quieres avanzar con un plan a tu medida, comenta CLASES.",
+      "hashtags": [
+        "#ClasesDeIngles",
+        "#InglesOnline",
+        "#EstudiarIngles",
+        "#CrecimientoProfesional",
+        "#PabloAlvarezTraductor"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "1589997ea30a3c0160747fb59ab03b36ce00dc4809f81c9dbecac1dd50f6e033",
+      "source_section_title": "Criterios prácticos para invertir en paquetes de clases (Parte 1)"
+    },
+    {
+      "id": "ope-2027-01-18",
+      "date": "2027-01-18",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Traducciones oficiales sin dolores de cabeza",
+      "hook_3s": "¿Necesitas presentar documentos en el extranjero y temes que los rechacen?",
+      "cta_keyword": "TRADUCCION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Necesitas presentar documentos oficiales en el extranjero y temes que los rechacen por un error de formato?",
+        "3-15s: Un título, un certificado de nacimiento o un contrato mal traducido puede paralizar por meses tus trámites migratorios o laborales.",
+        "15-35s: Las instituciones exigen rigurosidad y validez formal. Una traducción certificada profesional garantiza que cada sello, término y formato cumpla con los estándares legales.",
+        "35-50s: Ahorra tiempo, rechazos y costos innecesarios trabajando con un traductor profesional acreditado.",
+        "50-60s (CTA): Comenta TRADUCCION para cotizar tu documento hoy mismo con total seguridad.",
+        "Idea de Story 1: Caja de preguntas - ¿Qué trámite internacional estás realizando este mes?",
+        "Idea de Story 2: Detrás de escena revisando un documento legal para traducción."
+      ],
+      "caption": "Los trámites migratorios y académicos no perdonan errores de traducción. Asegura la aceptación de tus documentos en cualquier institución con un servicio profesional, riguroso y certificado. Comenta TRADUCCION y resolvamos tu requerimiento de inmediato.",
+      "hashtags": [
+        "#TraduccionCertificada",
+        "#TraductorOficial",
+        "#Traducciones",
+        "#TramitesLegales",
+        "#PabloAlvarezTraductor"
+      ]
+    },
+    {
+      "id": "ope-2027-01-19",
+      "date": "2027-01-19",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Mitos peligrosos al traducir tus documentos oficiales",
+      "hook_3s": "¿Crees que puedes imprimir un PDF firmado digitalmente y usarlo en ventanilla?",
+      "cta_keyword": "COTIZAR",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Cuidado con este mito al presentar traducciones juradas electrónicas.",
+        "Lámina 2: Muchas personas creen que pueden imprimir un documento con firma digital y entregarlo tal cual en ventanilla.",
+        "Lámina 3: La realidad técnica: Imprimir un PDF firmado electrónicamente rompe las propiedades que validan su firma criptográfica.",
+        "Lámina 4: Si el trámite institucional exige formato físico tradicional, la validez digital pierde su efecto al pasar por una impresora convencional.",
+        "Lámina 5: ¿Qué debes hacer? Si la entidad exige papel, solicita desde el inicio un original físico con firma manuscrita y sello en tinta.",
+        "Lámina 6: Conocer las normativas específicas de la institución de destino evita rechazos y demoras frustrantes.",
+        "Lámina 7: No pongas en riesgo tus plazos legales confiando en mitos o atajos informales.",
+        "Lámina 8 (CTA): Cotiza tus documentos con asesoría experta y garantía oficial. Comenta COTIZAR."
+      ],
+      "caption": "Un error común al gestionar traducciones juradas digitales es asumir que cualquier impresión sirve para la ventanilla física. Las normativas exigen atención a los detalles técnicos de autenticidad. Evita retrasos en tus trámites internacionales. Comenta COTIZAR y te ayudamos con tus documentos oficiales.",
+      "hashtags": [
+        "#TraduccionJurada",
+        "#DocumentosOficiales",
+        "#TraduccionCertificada",
+        "#TramitesInternacionales",
+        "#PabloAlvarezTraductor"
+      ],
+      "source_chunk_id": "160c4094db83173805fd38f20479984139c9e93ddd32bdb6bea12f7d8b6b9d26",
+      "source_section_title": "3. Mitos frecuentes y errores costosos al traducir por cuenta propia o con apps gratuitas (Parte 3)"
+    },
+    {
+      "id": "ope-2027-01-20",
+      "date": "2027-01-20",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "El verdadero desafío del inglés profesional en Latinoamérica",
+      "hook_3s": "¿Por qué entiendes muy bien el inglés pero te cuesta hablarlo con fluidez?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: El gran cuello de botella del inglés en Latinoamérica.",
+        "Lámina 2: Los datos muestran que las habilidades de lectura y comprensión superan ampliamente a la capacidad de expresión oral.",
+        "Lámina 3: Incluso en sectores altamente especializados como tecnología o atención al cliente, la brecha entre leer y hablar sigue siendo enorme.",
+        "Lámina 4: ¿Por qué ocurre esto? Porque el sistema tradicional nos enseñó a traducir mentalmente en lugar de pensar directamente en inglés.",
+        "Lámina 5: La lectura pasiva no genera reflejos conversacionales para negociar, debatir o liderar reuniones.",
+        "Lámina 6: Para cerrar esta brecha necesitas práctica activa guiada y exposición constante a contextos reales de tu profesión.",
+        "Lámina 7: Tu nivel técnico vale oro, pero sin expresión oral fluida tu potencial internacional queda limitado.",
+        "Lámina 8 (CTA): Supera el bloqueo del habla con un método diseñado para profesionales. Comenta CLASES."
+      ],
+      "caption": "Entender documentos técnicos en inglés es solo la mitad del camino. El verdadero reto para los profesionales latinoamericanos está en la expresión oral y la espontaneidad en reuniones. Eleva tu nivel comunicativo con clases personalizadas. Comenta CLASES y empecemos.",
+      "hashtags": [
+        "#InglesProfesional",
+        "#AprenderIngles",
+        "#ClasesDeIngles",
+        "#FluidezEnIngles",
+        "#PabloAlvarezTraductor"
+      ],
+      "source_chunk_id": "19c9bc7bb7c8493097ade2a13a5f5da05813682ada54b077ec3498e2f2a88397",
+      "source_section_title": "El punto de partida regional en Latinoamérica (EF EPI 2026\\) (Parte 3)"
+    },
+    {
+      "id": "ope-2027-01-21",
+      "date": "2027-01-21",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Traducciones y contratos internacionales sin riesgos",
+      "hook_3s": "¿Firmas contratos o poderes entre EE. UU. y Latinoamérica sin una traducción precisa?",
+      "cta_keyword": "TRADUCCION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Claves para contratos y poderes internacionales seguros.",
+        "Lámina 2: Cuando una empresa expande operaciones entre Estados Unidos y Latinoamérica, cada cláusula legal importa.",
+        "Lámina 3: Una traducción imprecisa de términos jurídicos puede alterar obligaciones contractuales y generar costosos litigios.",
+        "Lámina 4: Los documentos corporativos exigen precisión terminológica absoluta, respetando los marcos legales de ambas jurisdicciones.",
+        "Lámina 5: No uses traductores automáticos ni servicios genéricos para asuntos legales de alto impacto.",
+        "Lámina 6: Contar con un traductor especializado protege la validez y la seguridad jurídica de tus acuerdos comerciales.",
+        "Lámina 7: La formalidad y el rigor en tus traducciones reflejan la seriedad de tu empresa.",
+        "Lámina 8 (CTA): Asegura tus contratos internacionales hoy mismo. Comenta TRADUCCION y hablemos de tu proyecto."
+      ],
+      "caption": "Los acuerdos comerciales internacionales entre EE. UU. y Latinoamérica no admiten ambigüedades. Cada término legal en un contrato o poder debe traducirse con máxima precisión y respaldo profesional. Protege tu negocio con traducciones certificadas. Comenta TRADUCCION para cotizar.",
+      "hashtags": [
+        "#TraduccionDeContratos",
+        "#TraduccionCertificada",
+        "#NegociosInternacionales",
+        "#TraductorProfesional",
+        "#PabloAlvarezTraductor"
+      ],
+      "source_chunk_id": "3a4b466197b8d0724b1b068a9c00ac11d1581f998043f9b3d58777dae607b6ce",
+      "source_section_title": "Caso 4: Empresa que firma contratos o poderes entre EE. UU. y Latinoamérica (Parte 15)"
+    },
+    {
+      "id": "ope-2027-01-22",
+      "date": "2027-01-22",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Impulsa tu carrera con inglés y traducciones",
+      "hook_3s": "¿Cansado de perder oportunidades laborales por no dominar el inglés de negocios?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Cansado de perder oportunidades laborales por no dominar el inglés de negocios?",
+        "3-15s: Muchas personas tienen excelente experiencia, pero se traban al momento de negociar o presentar en inglés por falta de confianza.",
+        "15-30s: Con mis clases personalizadas nos enfocamos 100% en tus metas reales, optimizando tu tiempo sin cursos largos e innecesarios.",
+        "30-45s: Y si necesitas presentar documentos oficiales para trámites, mi servicio de traducción certificada te garantiza validez institucional.",
+        "45-60s (CTA): Comenta la palabra CLASES para recibir información y dar el salto profesional que mereces.",
+        "Idea de Story 1: Encuesta rápida preguntando si el inglés es una barrera actual en su trabajo con opciones 'Sí, mucho' y 'Un poco'.",
+        "Idea de Story 2: Caja de preguntas resolviendo dudas sobre tiempos de entrega de traducciones."
+      ],
+      "caption": "El crecimiento profesional no espera. Domina el inglés corporativo a tu ritmo y asegura tus trámites legales con traducciones profesionales y válidas. Escribe CLASES en los comentarios para empezar.",
+      "hashtags": [
+        "#InglesDeNegocios",
+        "#TraduccionCertificada",
+        "#ClasesDeIngles",
+        "#TraductorInglesEspanol",
+        "#Profesionales"
+      ]
+    },
+    {
+      "id": "ope-2027-01-23",
+      "date": "2027-01-23",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#openworldcl"
+      ]
+    },
+    {
+      "id": "ope-2027-01-24",
+      "date": "2027-01-24",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Frases literales que delatan traducción mental",
+      "hook_3s": "Deja de traducir palabra por palabra en tus reuniones de negocios",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Frases literales del español al inglés que delatan traducción mental",
+        "Lámina 2: Traducir palabra por palabra resta naturalidad ejecutiva, incluso cuando el oyente comprende tu mensaje principal.",
+        "Lámina 3: Error común 1: Decir 'I think that' para todo. Alternativa ejecutiva: Usar bloques directos o verbos de postura como 'I propose...'.",
+        "Lámina 4: Error común 2: Traducir literalmente 'Estoy de acuerdo'. En inglés corporativo, expresiones como 'I'm on board with that' suenan mucho más naturales.",
+        "Lámina 5: Error común 3: Usar 'We need to discuss about'. Recuerda que 'discuss' no lleva 'about' tras de sí.",
+        "Lámina 6: Reemplaza estas estructuras literales por bloques léxicos directos para ganar fluidez inmediata.",
+        "Lámina 7: Un inglés natural transmite liderazgo, seguridad y dominio absoluto frente a clientes y socios extranjeros.",
+        "Lámina 8: No pierdas años en academias tradicionales con contenidos genéricos que no aplican a tu industria.",
+        "Lámina 9 (CTA): ¿Quieres hablar con fluidez ejecutiva? Comenta CLASES y te comparto los detalles de mis mentorías personalizadas."
+      ],
+      "caption": "Traducir literalmente del español al inglés es el error más común que resta autoridad en el entorno corporativo. Reemplaza viejos hábitos y gana fluidez ejecutiva desde la primera sesión. Comenta CLASES para más información.",
+      "hashtags": [
+        "#InglesCorporativo",
+        "#AprenderIngles",
+        "#NegociosInternacionales",
+        "#TraductorEspañolIngles",
+        "#ClasesPersonalizadas"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "1c3c80e05eae07853bdedb36e479a9505eec9c9922d2eda790387f74c6e8602c",
+      "source_section_title": "Frases literales del español al inglés que delatan traducción mental (Parte 1)"
+    },
+    {
+      "id": "ope-2027-01-25",
+      "date": "2027-01-25",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Optimiza tu tiempo aprendiendo inglés",
+      "hook_3s": "¿No tienes tiempo para estudiar inglés? Esto te interesa",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿No tienes tiempo para estudiar inglés? Esto te interesa.",
+        "3-15s: La mayor objeción para no aprender es la falta de tiempo debido a agendas ejecutivas saturadas y compromisos diarios.",
+        "15-30s: Un curso tradicional de años no se adapta a tu realidad laboral; necesitas un enfoque enfocado en resultados directos y flexibilidad absoluta.",
+        "30-45s: Mis clases están diseñadas a tu medida para atacar exactamente los temas que necesitas dominar: presentaciones, correos o negociaciones.",
+        "45-60s (CTA): Comenta la palabra CLASES para agendar una sesión diagnóstica y diseñar un plan a tu medida.",
+        "Idea de Story 1: Compartir captura de un mensaje de alumno agradeciendo la flexibilidad horaria.",
+        "Idea de Story 2: Test interactivo sobre los mayores desafíos al estudiar inglés siendo adulto."
+      ],
+      "caption": "La falta de tiempo ya no es una excusa válida para postergar tu inglés. Diseñamos un plan adaptado a tu agenda para que avances sin fricciones. Escribe CLASES en los comentarios.",
+      "hashtags": [
+        "#InglesEjecutivo",
+        "#ClasesDeInglesOnline",
+        "#CrecimientoLaboral",
+        "#TraductorProfesional",
+        "#EstudiarIngles"
+      ]
+    },
+    {
+      "id": "ope-2027-01-26",
+      "date": "2027-01-26",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Requisitos técnicos para traducciones certificadas",
+      "hook_3s": "¿Sabías que un pequeño error de formato puede hacer que rechacen tu traducción?",
+      "cta_keyword": "TRADUCCION",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Los cinco requisitos técnicos para que no rechacen tu documento (Parte 3)",
+        "Lámina 2: Maquetación espejo (layout): Un oficial migratorio coteja el original y la traducción lado a lado.",
+        "Lámina 3: Si tu documento contiene tablas, notas al margen o sellos en esquinas, la traducción debe replicar exactamente esa estructura.",
+        "Lámina 4: Certificación individual vinculada al archivo: El documento debe identificar claramente los idiomas de origen y destino.",
+        "Lámina 5: Debe incluir declaraciones explícitas de integridad, exactitud y la debida competencia profesional del traductor.",
+        "Lámina 6: Es obligatorio mostrar el nombre impreso del traductor responsable, su firma autógrafa y la fecha de emisión.",
+        "Lámina 7: La traducción oficial siempre debe entregarse junto con la copia fiel del documento fuente original.",
+        "Lámina 8: Evita retrasos innecesarios en tus trámites migratorios o académicos asegurando que cumpla con cada estándar legal.",
+        "Lámina 9 (CTA): ¿Necesitas un documento listo y sin riesgo de rechazo? Comenta TRADUCCION y te cotizo de inmediato."
+      ],
+      "caption": "Un documento mal formateado puede invalidar todo tu trámite legal o migratorio. Conoce los detalles técnicos indispensables para asegurar una traducción certificada impecable. Comenta TRADUCCION para asesorarte.",
+      "hashtags": [
+        "#TraduccionCertificada",
+        "#TramitesMigratorios",
+        "#TraductorOficial",
+        "#DocumentosLegales",
+        "#Traducciones"
+      ],
+      "source_chunk_id": "3f04ac2ec515c01c0ce4dee80e7c737a802f03d4cc3e578a0862efef4556f0cd",
+      "source_section_title": "Los cinco requisitos técnicos para que no rechacen tu documento (Parte 3)"
+    },
+    {
+      "id": "ope-2027-01-27",
+      "date": "2027-01-27",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Inversión inteligente en inglés de negocios",
+      "hook_3s": "¿Cuánto cuesta realmente aprender inglés de negocios de forma efectiva?",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Referencias de inversión y cómo optimizar tu presupuesto en inglés corporativo",
+        "Lámina 2: No existe un índice único regional de tarifas, pero el mercado global sitúa las tutorías 1:1 como la opción más eficiente.",
+        "Lámina 3: ¿Por qué elegir clases personalizadas frente a plataformas masivas? El retorno de inversión es exponencialmente mayor.",
+        "Lámina 4: En un formato grupal pierdes tiempo valioso repasando contenidos que ya dominas o que no aplican a tu rubro.",
+        "Lámina 5: Las clases 1:1 abordan tus reportes, tus correos electrónicos y tus reuniones reales de la semana.",
+        "Lámina 6: Optimizas cada dólar y hora invertida al enfocarte puramente en las habilidades que impactan tu desempeño laboral.",
+        "Lámina 7: La verdadera inversión no es el costo de la hora de clase, sino lo que dejas de ganar por no comunicarte con soltura.",
+        "Lámina 8: Toma el control de tu desarrollo profesional con un programa hecho a tu medida y sin ataduras a contratos largos.",
+        "Lámina 9 (CTA): Comenta CLASES y conversemos sobre un plan adaptado a tus objetivos corporativos."
+      ],
+      "caption": "Invertir en tu inglés de negocios es la decisión con mayor retorno para tu carrera. Descubre cómo optimizar tu presupuesto con un formato 1:1 enfocado en tus metas reales. Comenta CLASES.",
+      "hashtags": [
+        "#InglesParaNegocios",
+        "#InversionPersonal",
+        "#DesarrolloProfesional",
+        "#ClasesPersonalizadas",
+        "#TraductorInglesEspanol"
+      ],
+      "source_chunk_id": "23e9171753764e2249d9837bcbfda149e3855f1bd99a0bd816b07377131aa9cf",
+      "source_section_title": "Referencias reales de precios y cómo optimizar la inversión (Parte 1)"
+    },
+    {
+      "id": "ope-2027-01-28",
+      "date": "2027-01-28",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Traducción de contratos internacionales y poderes",
+      "hook_3s": "Cuidado al traducir contratos o poderes internacionales: evita este grave error legal",
+      "cta_keyword": "COTIZAR",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Empresa que firma contratos o poderes internacionales (Parte 1)",
+        "Lámina 2: Al gestionar poderes notariales o contratos entre filiales extranjeras, convergen dos riesgos críticos para tu negocio.",
+        "Lámina 3: Riesgo 1: Fuga de información confidencial al utilizar herramientas gratuitas de IA que almacenan y reutilizan datos.",
+        "Lámina 4: Riesgo 2: Falsos cognados jurídicos donde traducir términos como 'execute' literalmente puede alterar obligaciones contractuales.",
+        "Lámina 5: En muchos países, la traducción de contratos para uso judicial exige obligatoriamente un perito o traductor autorizado.",
+        "Lámina 6: Además, considera los pasos adicionales de autenticación de firma ante notaría y apostilla electrónica si el documento cruza fronteras.",
+        "Lámina 7: Planificar con tiempo y confirmar los requerimientos exactos de la institución receptora ahorra semanas de dolores de cabeza.",
+        "Lámina 8: Protege tus datos sensibles y asegura la validez jurídica de tus operaciones con un servicio profesional certificado.",
+        "Lámina 9 (CTA): ¿Tienes contratos o documentos legales pendientes? Comenta COTIZAR y te ayudamos de forma segura y confidencial."
+      ],
+      "caption": "La traducción de documentos legales corporativos no tolera errores ni herramientas automáticas que pongan en riesgo tu confidencialidad. Protege tus contratos con un servicio experto. Comenta COTIZAR.",
+      "hashtags": [
+        "#ContratosInternacionales",
+        "#TraduccionLegal",
+        "#TraductorCertificado",
+        "#NegociosGlobales",
+        "#TraduccionesOficiales"
+      ],
+      "source_chunk_id": "4432ed23825d45e66678a6a724e278dd38c6427114dcb7248576f3ab5484370c",
+      "source_section_title": "Caso 4: Empresa que firma contratos o poderes entre EE. UU. y Latinoamérica (Parte 1)"
+    },
+    {
+      "id": "ope-2027-01-29",
+      "date": "2027-01-29",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Conexión",
+      "format": "Stories",
+      "topic": "Preparación para el fin de semana y metas profesionales",
+      "hook_3s": "¿Cómo vas con tus metas de inglés y trámites para este mes?",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Frame 1: ¡Hola! Pasando a saludar y a preguntar cómo cerraron la semana con sus objetivos profesionales.",
+        "Frame 2: Encuesta interactiva: ¿Pudiste avanzar con tus documentos o práctica de inglés esta semana? (Opciones: ¡Sí, con todo! / Más o menos / El lunes retomo)",
+        "Frame 3: Caja de preguntas: ¿Qué trámite legal o meta de inglés tienes pendiente para febrero? Escríbemela aquí y te asesoro.",
+        "Frame 4: Reflexión final: Recuerda que la constancia le gana al talento cuando el talento no es constante. ¡Buen fin de semana!"
+      ],
+      "caption": "El éxito profesional se construye con pequeños pasos diarios. Cuéntame por aquí cómo te fue esta semana y qué metas tienes para el próximo mes. ¡Estoy para ayudarte a cumplirlas! #TraducciónOficial #ClasesDeInglés #CrecimientoProfesional #TrámitesLegales #InglésDeNegocios",
+      "hashtags": [
+        "#TraducciónOficial",
+        "#ClasesDeInglés",
+        "#CrecimientoProfesional",
+        "#TrámitesLegales",
+        "#InglésDeNegocios"
+      ]
+    },
+    {
+      "id": "ope-2027-01-30",
+      "date": "2027-01-30",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#openworldcl"
+      ]
+    },
+    {
+      "id": "ope-2027-01-31",
+      "date": "2027-01-31",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Errores comunes de traducción literal en inglés de negocios",
+      "hook_3s": "Deja de traducir esto literalmente en tus reuniones de negocios o darás un mensaje completamente erróneo.",
+      "cta_keyword": "CLASES",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Errores comunes: Falsos amigos del inglés al español en el mundo corporativo que delatan traducción mental.",
+        "Lámina 2: 1. No digas 'I will assist the meeting'. 'Assist' es ayudar. Di mejor: 'I will attend the meeting' (asistiré).",
+        "Lámina 3: 2. Cuidado con 'We have a big compromise'. 'Compromise' es una concesión. Di: 'We have a strong commitment' (compromiso/lealtad).",
+        "Lámina 4: 3. Evita 'Actually, we are growing'. 'Actually' es en realidad. Di: 'Currently, we are growing' (actualmente).",
+        "Lámina 5: 4. No uses 'We realized an audit'. 'Realize' es darse cuenta. Di: 'We carried out / conducted a full audit' (realizamos).",
+        "Lámina 6: 5. ¡Cuidado máximo! Nunca digas 'Sorry to molest you'. Suena a acoso. Di siempre: 'Sorry to bother you' (molestar/incomodar).",
+        "Lámina 7: 6. Evita 'Management doesn't support late arrivals' si quieres decir tolerar. Di: 'Management doesn't tolerate / put up with'.",
+        "Lámina 8: 7. No digas 'Introduce the data into the system'. 'Introduce' es presentar personas. Di: 'Enter the data' (ingresar).",
+        "Lámina 9: Hablar un inglés de negocios natural abre puertas y proyecta la seguridad que tu carrera merece.",
+        "Lámina 10 (CTA): ¿Quieres dominar el inglés corporativo sin traducir mentalmente? Comenta CLASES y agenda tu programa personalizado hoy."
+      ],
+      "caption": "Traducir palabra por palabra del español al inglés puede cambiar totalmente el sentido de lo que quieres comunicar en el trabajo. Evita estos errores comunes y proyecta una imagen profesional impecable. Si quieres llevar tu inglés al siguiente nivel con clases adaptadas a tus metas, comenta CLASES y te envío toda la información. #InglésDeNegocios #ClasesDeInglés #AprenderInglés #Profesionales #InglésFluido",
+      "hashtags": [
+        "#InglésDeNegocios",
+        "#ClasesDeInglés",
+        "#AprenderInglés",
+        "#Profesionales",
+        "#InglésFluido"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "2a3d158a5cf22950ffbb75a9af4b7d30f518105d210a3baca205d2bf68bf9684",
+      "source_section_title": "Frases literales del español al inglés que delatan traducción mental (Parte 2)"
+    }
+  ]
+}

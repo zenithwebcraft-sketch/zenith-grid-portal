@@ -1,0 +1,106 @@
+{
+  "client_id": "openworldcl",
+  "updated_at": "2026-12-27T15:05:33.964Z",
+  "identity": {
+    "ig_handle": "@openworldcl",
+    "display_name": "Pablo Alvarez - Traductor Ingles Español",
+    "niche": "marca_personal",
+    "account_size": "0_to_10k",
+    "timezone": "America/Santiago",
+    "telegram_chat_id": "642876505"
+  },
+  "brand_context": {
+    "bio_promise": "Traducciones profesionales y clases de inglés personalizadas para impulsar tu carrera y trámites legales.",
+    "tone_of_voice": [
+      "profesional",
+      "cercano",
+      "educativo",
+      "confiable"
+    ],
+    "forbidden_claims": [],
+    "jobs_to_be_done": [
+      "Necesito traducir documentos legales y académicos con validez oficial.",
+      "Quiero aprender inglés de negocios para mejorar mis oportunidades laborales.",
+      "Busco clases de inglés personalizadas adaptadas a mis necesidades y horarios."
+    ],
+    "main_objections": [
+      "¿Las traducciones son aceptadas oficialmente en instituciones?",
+      "No tengo tiempo suficiente para comprometerme a un curso largo de inglés."
+    ],
+    "main_offer": "Clases de inglés de negocios y general, junto con servicio de traducción certificada.",
+    "cta_mechanism": "comment_to_dm",
+    "dm_keywords": [
+      "COTIZAR",
+      "CLASES",
+      "TRADUCCION"
+    ]
+  },
+  "cadence_and_pillars": {
+    "weekly_feed_frequency": 4,
+    "preferred_days": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Sunday"
+    ],
+    "trial_reels_per_week": 2,
+    "stories_reset_day": "Saturday",
+    "batch_video_scripts_day": "Sunday",
+    "pillars": [
+      {
+        "id": "educacion",
+        "name": "Educación",
+        "percentage": 40,
+        "default_format": "Carrusel 4:5",
+        "objective": "Posicionar autoridad y educar con frameworks accionables",
+        "color": "#6366F1"
+      },
+      {
+        "id": "atraccion",
+        "name": "Atracción",
+        "percentage": 25,
+        "default_format": "Reel",
+        "objective": "Alcanzar nuevas audiencias con ganchos de alto impacto",
+        "color": "#3B82F6"
+      },
+      {
+        "id": "conexion",
+        "name": "Conexión",
+        "percentage": 20,
+        "default_format": "Stories",
+        "objective": "Construir confianza, cercanía y prueba social",
+        "color": "#A855F7"
+      },
+      {
+        "id": "oferta",
+        "name": "Oferta",
+        "percentage": 15,
+        "default_format": "Reel",
+        "objective": "Convertir audiencia en leads y clientes mediante DM",
+        "color": "#10B981"
+      }
+    ]
+  },
+  "visual_brand_kit": {
+    "colors": {
+      "primary": "#0B2545",
+      "secondary": "#134074",
+      "accent": "#f55b7c",
+      "background": "#EEF4F8",
+      "text": "#0B2545"
+    },
+    "typography": {
+      "headings": "Inter",
+      "body": "Inter"
+    }
+  },
+  "knowledge_base": {
+    "key_topics": [
+      "Traducciones certificadas (legales, académicas y migratorias)",
+      "Inglés de negocios para reuniones y presentaciones",
+      "Clases personalizadas 1:1 para adultos ocupados",
+      "Costos, paquetes y tipos de traducción"
+    ],
+    "raw_knowledge_notes": "Costos del curso de inglés\nHay descuento en el curso de inglés por cantidad de clases o estudiantes \nCostos de traducción \nTipo de traducción \n"
+  }
+}
