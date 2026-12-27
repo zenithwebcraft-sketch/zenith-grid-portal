@@ -5,12 +5,16 @@ import Link from 'next/link';
 import {
   CalendarDays,
   Clock,
+  ExternalLink,
   Eye,
+  Globe,
   LayoutGrid,
   List,
   MessageSquareText,
+  Send,
   SlidersHorizontal,
   Sparkles,
+  Video,
 } from 'lucide-react';
 import { GridItemModal } from '@/components/GridItemModal';
 import type {
@@ -19,6 +23,26 @@ import type {
   GridItem,
   MonthlyGrid,
 } from '@/types/portal';
+
+const DAY_EN_TO_ES: Record<string, string> = {
+  Monday: 'Lunes',
+  Tuesday: 'Martes',
+  Wednesday: 'Miércoles',
+  Thursday: 'Jueves',
+  Friday: 'Viernes',
+  Saturday: 'Sábado',
+  Sunday: 'Domingo',
+};
+
+const DAY_EVERY_ES: Record<string, string> = {
+  Monday: 'Todos los lunes',
+  Tuesday: 'Todos los martes',
+  Wednesday: 'Todos los miércoles',
+  Thursday: 'Todos los jueves',
+  Friday: 'Todos los viernes',
+  Saturday: 'Todos los sábados',
+  Sunday: 'Todos los domingos',
+};
 
 interface DashboardClientProps {
   clientId: string;
@@ -283,6 +307,106 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
           )}
         </div>
       </section>
+
+      {/* Telegram Automatic Deliveries Card */}
+      {brandConfig && (
+        <section className="rounded-2xl border border-white/[0.08] bg-[#111622] p-5 sm:p-6">
+          <div className="flex flex-col justify-between gap-4 border-b border-white/[0.06] pb-4 sm:flex-row sm:items-center">
+            <div className="flex items-start gap-3">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-indigo-500/30 bg-indigo-500/15 text-indigo-300">
+                <Send className="h-4 w-4" />
+              </div>
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <h2 className="text-base font-semibold text-white">
+                    Tus entregas automáticas por Telegram
+                  </h2>
+                  {brandConfig.identity?.telegram_chat_id?.trim() ? (
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-medium text-emerald-300">
+                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                      Telegram conectado
+                    </span>
+                  ) : (
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-medium text-amber-300">
+                      <span className="h-1.5 w-1.5 rounded-full bg-amber-400" />
+                      Pendiente de vincular
+                    </span>
+                  )}
+                </div>
+                <p className="mt-0.5 flex items-center gap-1.5 text-xs text-slate-400">
+                  <Globe className="h-3.5 w-3.5 text-slate-500" />
+                  <span>Zona horaria activa:</span>
+                  <code className="rounded bg-white/[0.05] px-1.5 py-0.5 font-mono text-[11px] text-slate-200">
+                    {brandConfig.identity?.timezone || 'UTC'}
+                  </code>
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="https://t.me/zwc_radar_bot"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl border border-indigo-500/30 bg-indigo-500/15 px-3.5 py-2 text-xs font-medium text-indigo-200 transition hover:bg-indigo-500/25"
+            >
+              <Send className="h-3.5 w-3.5" />
+              <span>Abrir bot @zwc_radar_bot</span>
+              <ExternalLink className="h-3 w-3 opacity-75" />
+            </a>
+          </div>
+
+          <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-3">
+            <div className="rounded-xl border border-white/[0.06] bg-[#0B0E14]/80 p-3.5">
+              <div className="flex items-center gap-2 text-xs font-medium text-indigo-300">
+                <CalendarDays className="h-3.5 w-3.5" />
+                <span>Publicaciones en Feed</span>
+              </div>
+              <p className="mt-1.5 text-sm font-semibold text-white">
+                {(brandConfig.cadence_and_pillars?.preferred_days || [])
+                  .map((d) => DAY_EN_TO_ES[d] || d)
+                  .join(', ') || 'Sin definir'}
+              </p>
+              <p className="mt-1 text-[11px] text-slate-400">
+                Recibes el álbum PNG listo + copy y hashtags ese mismo día.
+              </p>
+            </div>
+
+            <div className="rounded-xl border border-white/[0.06] bg-[#0B0E14]/80 p-3.5">
+              <div className="flex items-center gap-2 text-xs font-medium text-blue-300">
+                <Video className="h-3.5 w-3.5" />
+                <span>Lote semanal de guiones (Reels)</span>
+              </div>
+              <p className="mt-1.5 text-sm font-semibold text-white">
+                {DAY_EVERY_ES[
+                  brandConfig.cadence_and_pillars?.batch_video_scripts_day || ''
+                ] ||
+                  brandConfig.cadence_and_pillars?.batch_video_scripts_day ||
+                  'Todos los domingos'}
+              </p>
+              <p className="mt-1 text-[11px] text-slate-400">
+                Resumen con los hooks y guiones para grabar la semana siguiente.
+              </p>
+            </div>
+
+            <div className="rounded-xl border border-white/[0.06] bg-[#0B0E14]/80 p-3.5">
+              <div className="flex items-center gap-2 text-xs font-medium text-purple-300">
+                <Clock className="h-3.5 w-3.5" />
+                <span>Recordatorio de Stories</span>
+              </div>
+              <p className="mt-1.5 text-sm font-semibold text-white">
+                {DAY_EVERY_ES[
+                  brandConfig.cadence_and_pillars?.stories_reset_day || ''
+                ] ||
+                  brandConfig.cadence_and_pillars?.stories_reset_day ||
+                  'Todos los sábados'}
+              </p>
+              <p className="mt-1 text-[11px] text-slate-400">
+                Pausa de 24h en Stories para reiniciar el alcance algorítmico.
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Empty State */}
       {isEmpty ? (
