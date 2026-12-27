@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
+  AlertTriangle,
   ArrowLeft,
   ArrowRight,
   BookOpen,
@@ -286,44 +287,87 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
       }
 
       const analysis = data.analysis as ProfileAnalysisResult;
-      setConfig((prev) => ({
-        ...prev,
-        identity: {
-          ...prev.identity,
-          ig_handle: analysis.ig_handle || prev.identity.ig_handle,
-          display_name: analysis.display_name || prev.identity.display_name,
-          niche: analysis.niche || prev.identity.niche,
-          account_size: analysis.account_size || prev.identity.account_size,
-        },
-        brand_context: {
-          ...prev.brand_context,
-          bio_promise: analysis.bio_promise || prev.brand_context.bio_promise,
-          tone_of_voice:
-            analysis.tone_of_voice?.length > 0
-              ? analysis.tone_of_voice
-              : prev.brand_context.tone_of_voice,
-          jobs_to_be_done:
-            analysis.jobs_to_be_done?.length === 3
-              ? analysis.jobs_to_be_done
-              : prev.brand_context.jobs_to_be_done,
-          main_objections:
-            analysis.main_objections?.length === 2
-              ? analysis.main_objections
-              : prev.brand_context.main_objections,
-          main_offer: analysis.main_offer || prev.brand_context.main_offer,
-          dm_keywords:
-            analysis.dm_keywords?.length > 0
-              ? analysis.dm_keywords
-              : prev.brand_context.dm_keywords,
-        },
-        visual_brand_kit: {
-          ...prev.visual_brand_kit,
-          colors: {
-            ...prev.visual_brand_kit.colors,
-            ...analysis.colors,
+      setConfig((prev) => {
+        const nextTone = (analysis.tone_of_voice ?? [])
+          .map((t) => t.trim())
+          .filter(Boolean);
+        const nextKeywords = (analysis.dm_keywords ?? [])
+          .map((k) => k.trim())
+          .filter(Boolean);
+
+        return {
+          ...prev,
+          identity: {
+            ...prev.identity,
+            ig_handle: analysis.ig_handle?.trim() || prev.identity.ig_handle,
+            display_name:
+              analysis.display_name?.trim() || prev.identity.display_name,
+            niche: analysis.niche || prev.identity.niche,
+            account_size: analysis.account_size || prev.identity.account_size,
+            // Nunca sobreescribir telegram_chat_id ni timezone
+            timezone: prev.identity.timezone,
+            telegram_chat_id: prev.identity.telegram_chat_id,
           },
-        },
-      }));
+          brand_context: {
+            ...prev.brand_context,
+            bio_promise:
+              analysis.bio_promise?.trim() || prev.brand_context.bio_promise,
+            tone_of_voice:
+              nextTone.length > 0 ? nextTone : prev.brand_context.tone_of_voice,
+            jobs_to_be_done: [
+              analysis.jobs_to_be_done?.[0]?.trim() ||
+                prev.brand_context.jobs_to_be_done[0] ||
+                '',
+              analysis.jobs_to_be_done?.[1]?.trim() ||
+                prev.brand_context.jobs_to_be_done[1] ||
+                '',
+              analysis.jobs_to_be_done?.[2]?.trim() ||
+                prev.brand_context.jobs_to_be_done[2] ||
+                '',
+            ],
+            main_objections: [
+              analysis.main_objections?.[0]?.trim() ||
+                prev.brand_context.main_objections[0] ||
+                '',
+              analysis.main_objections?.[1]?.trim() ||
+                prev.brand_context.main_objections[1] ||
+                '',
+            ],
+            main_offer:
+              analysis.main_offer?.trim() || prev.brand_context.main_offer,
+            dm_keywords:
+              nextKeywords.length > 0
+                ? nextKeywords
+                : prev.brand_context.dm_keywords,
+          },
+          visual_brand_kit: {
+            ...prev.visual_brand_kit,
+            colors: {
+              primary:
+                analysis.colors?.primary?.trim() ||
+                prev.visual_brand_kit.colors.primary,
+              secondary:
+                analysis.colors?.secondary?.trim() ||
+                prev.visual_brand_kit.colors.secondary,
+              accent:
+                analysis.colors?.accent?.trim() ||
+                prev.visual_brand_kit.colors.accent,
+              background:
+                analysis.colors?.background?.trim() ||
+                prev.visual_brand_kit.colors.background,
+              text:
+                analysis.colors?.text?.trim() ||
+                prev.visual_brand_kit.colors.text,
+            },
+          },
+          // Preservar siempre key_topics y raw_knowledge_notes
+          knowledge_base: {
+            key_topics: prev.knowledge_base?.key_topics ?? [],
+            raw_knowledge_notes:
+              prev.knowledge_base?.raw_knowledge_notes ?? '',
+          },
+        };
+      });
       setAnalyzeSuccess(true);
     } catch (err) {
       setAnalyzeError(
@@ -532,9 +576,8 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
                 <div className="mt-3 flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-300">
                   <Check className="h-4 w-4 shrink-0" />
                   <span>
-                    ¡Perfil analizado! Pre-llenamos tu identidad, contexto de
-                    marca y colores. Revisa y ajusta lo que necesites en los
-                    siguientes pasos.
+                    ¡Listo! Completamos los datos sugeridos desde tu perfil. Tus
+                    datos de Telegram, zona horaria y notas no se modificaron.
                   </span>
                 </div>
               )}
@@ -1350,6 +1393,29 @@ export function OnboardingWizard({ clientId }: OnboardingWizardProps) {
             </div>
           </div>
         )}
+
+        {(step === 1 || step === STEPS.length) &&
+          !config.identity.telegram_chat_id.trim() && (
+            <div className="mt-5 flex flex-col justify-between gap-2 rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-xs text-amber-200 sm:flex-row sm:items-center">
+              <div className="flex items-start gap-2">
+                <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
+                <span>
+                  {step === 1
+                    ? 'Aún no has ingresado tu Chat ID de Telegram. Sin este dato no podremos enviarte tus piezas diarias.'
+                    : 'Recordatorio: tu Chat ID de Telegram sigue vacío. Agrégalo en el Paso 1 para recibir tu contenido diario.'}
+                </span>
+              </div>
+              {step === STEPS.length && (
+                <button
+                  type="button"
+                  onClick={() => setStep(1)}
+                  className="shrink-0 self-start rounded-lg border border-amber-400/40 bg-amber-500/15 px-2.5 py-1 text-[11px] font-semibold text-amber-200 transition hover:bg-amber-500/25 sm:self-auto"
+                >
+                  Ir al Paso 1
+                </button>
+              )}
+            </div>
+          )}
 
         {submitError && (
           <div className="mt-5 rounded-xl border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-xs text-rose-300">
