@@ -1,0 +1,927 @@
+{
+  "client_id": "vital",
+  "month": "Enero 2027",
+  "updated_at": "2026-12-29T16:45:08.362643Z",
+  "items": [
+    {
+      "id": "vit-2027-01-01",
+      "date": "2027-01-01",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Comienza el año con un ritual sin cafeína",
+      "hook_3s": "Tu primer propósito de año nuevo no debería ser restrictivo, sino más relajante.",
+      "cta_keyword": "RITUAL",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): Tu primer propósito de año nuevo no debería ser restrictivo, sino más relajante.",
+        "3-15s: Deja atrás el estrés del año pasado con una taza caliente de nuestra infusión de Gordolobo orgánica y libre de cafeína. El inicio perfecto para cuidar tus vías respiratorias de forma natural.",
+        "15-30s: Regálate una pausa consciente cada día. Comenta la palabra RITUAL para descubrir cómo llevar tu bienestar al siguiente nivel este enero.",
+        "Ideas de Stories del día 1: Encuesta interactiva preguntando '¿Cómo inicias tu año: con café o con té?' y un video corto preparando la primera infusión de la mañana."
+      ],
+      "caption": "Empezar el año no tiene por qué significar presión. Regálate una pausa natural con FloraVital. Nuestras infusiones orgánicas sin cafeína acompañan tus mañanas y noches con suavidad y bienestar sencillo. Comenta RITUAL y recibe más información en tu DM.",
+      "hashtags": [
+        "#FloraVital",
+        "#TeOrganico",
+        "#BienestarNatural",
+        "#SinCafeina",
+        "#RitualMatutino"
+      ]
+    },
+    {
+      "id": "vit-2027-01-02",
+      "date": "2027-01-02",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#vital"
+      ]
+    },
+    {
+      "id": "vit-2027-01-03",
+      "date": "2027-01-03",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Infusión de Gordolobo: Consumo responsable y bienestar diario",
+      "hook_3s": "¿Tomas tu infusión favorita de la manera correcta? Descúbrelo aquí.",
+      "cta_keyword": "SALUD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Disfruta tu infusión de Gordolobo con total confianza y bienestar.",
+        "Lámina 2: La moderación es clave. Las guías herbales recomiendan de 1 a 3 tazas diarias en adultos sanos.",
+        "Lámina 3: Precaución importante: Evítalo durante el embarazo, la lactancia y en menores de 12 años.",
+        "Lámina 4: ¿Tomas medicamentos diarios o tienes alguna condición respiratoria crónica? Consulta siempre con tu médico.",
+        "Lámina 5: Cuidado con las confusiones botánicas. Asegúrate de adquirir siempre marcas confiables con certificación orgánica.",
+        "Lámina 6: Por su contenido de mucílagos, es ideal separar la toma de tu infusión de tus medicamentos orales.",
+        "Lámina 7: Escucha siempre a tu cuerpo y ajusta la frecuencia según cómo te sientas.",
+        "Lámina 8 (CTA): ¿Quieres incorporar el poder de la naturaleza a tu día a día sin riesgos? Comenta SALUD y te asesoramos."
+      ],
+      "caption": "El bienestar natural requiere información clara y consumo responsable. Aquí te compartimos pautas esenciales para disfrutar de las propiedades de nuestras infusiones de Gordolobo de forma segura. Comenta SALUD para conocer más sobre nuestra línea orgánica.",
+      "hashtags": [
+        "#Gordolobo",
+        "#FloraVital",
+        "#SaludNatural",
+        "#InfusionesHerbales",
+        "#BienestarDiario"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "08ae314b48c3eba9063583dc89dd1b8e0e5e5a1a24085f6a00a675805169cb7a",
+      "source_section_title": "5. Precauciones básicas y buenas prácticas de consumo responsable (Parte 2)"
+    },
+    {
+      "id": "vit-2027-01-04",
+      "date": "2027-01-04",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Una pausa natural para tu tarde",
+      "hook_3s": "Si el cansancio de la tarde te persigue, tal vez no necesites más café.",
+      "cta_keyword": "TE",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): Si el cansancio de la tarde te persigue, tal vez no necesites más café.",
+        "3-15s: La cafeína a altas horas de la tarde interfiere silenciosamente con tu descanso nocturno y fragmenta tu sueño profundo.",
+        "15-30s: Cambia el jitteriness por una infusión orgánica FloraVital. Sabor reconfortante, libre de cafeína y 100% natural. Comenta TE y recibe nuestro catálogo.",
+        "Ideas de Stories del día 4: Caja de preguntas con el texto '¿A qué hora tomas tu última taza de café?' y un sticker interactivo mostrando la preparación nocturna."
+      ],
+      "caption": "Dale a tu cuerpo el descanso que merece al atardecer. Nuestras mezclas herbales te acompañan sin alterar tus ciclos de sueño. Comenta TE para conocer nuestras opciones orgánicas.",
+      "hashtags": [
+        "#FloraVital",
+        "#SinCafeina",
+        "#DescansoNatural",
+        "#TeHerbal",
+        "#Bienestar"
+      ]
+    },
+    {
+      "id": "vit-2027-01-05",
+      "date": "2027-01-05",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "El verdadero costo de cuidar tu bienestar diario",
+      "hook_3s": "¿Pensabas que los tés orgánicos de alta calidad son inaccesibles para el día a día?",
+      "cta_keyword": "SALUD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Rompamos el mito: ¿Lo orgánico es demasiado caro para tu consumo diario?",
+        "Lámina 2: Muchas personas creen que cuidar de su salud con ingredientes limpios requiere gastar una fortuna.",
+        "Lámina 3: Sin embargo, al analizar el costo por taza frente a alternativas comerciales procesadas, la balanza cambia.",
+        "Lámina 4: Una infusión orgánica de calidad te aporta ingredientes puros, sin aditivos artificiales ni pesticidas ocultos.",
+        "Lámina 5: Invertir en tu taza diaria es invertir en tu bienestar a largo plazo, protegiendo tu cuerpo de químicos innecesarios.",
+        "Lámina 6: En FloraVital diseñamos mezclas rendidoras que se adaptan a tu presupuesto y estilo de vida sencillo.",
+        "Lámina 7: No necesitas lujos extravagantes para disfrutar de un ritual diario de autocuidado y conexión natural.",
+        "Lámina 8 (CTA): ¿Lista para transformar tus hábitos sin descuidar tu bolsillo? Comenta SALUD para conocer nuestros kits."
+      ],
+      "caption": "Cuidar de ti de forma natural no debería ser un lujo inalcanzable. Descubre cómo nuestras infusiones orgánicas se integran perfectamente en tu rutina y economía diaria. Comenta SALUD.",
+      "hashtags": [
+        "#FloraVital",
+        "#TeOrganico",
+        "#AhorroInteligente",
+        "#VidaSaludable",
+        "#Autocuidado"
+      ],
+      "source_chunk_id": "1726813783e6da6d9419f0a42844cf7e19b207adefd1e53d06b66b15d964d05c",
+      "source_section_title": "5. Ideas de bebidas frías y calientes para disfrutar tus mezclas todo el año (Parte 9)"
+    },
+    {
+      "id": "vit-2027-01-06",
+      "date": "2027-01-06",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "La fascinante historia detrás del Gordolobo",
+      "hook_3s": "Esta planta era usada como antorcha en la antigua Roma, y hoy cuida de ti en tu taza.",
+      "cta_keyword": "TE",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: El secreto milenario detrás de nuestra infusión estrella: el Gordolobo.",
+        "Lámina 2: Su nombre científico y su historia se remontan a la antigüedad grecolatina.",
+        "Lámina 3: En la antigua Roma se le conocía como candela regia o 'vela real' por sus altos tallos florales.",
+        "Lámina 4: Plinio el Viejo ya describía las propiedades y usos de esta maravillosa planta en sus crónicas.",
+        "Lámina 5: Tradicionalmente en Europa, sus hojas y flores se han valorado para acompañar la garganta y la tos seca.",
+        "Lámina 6: Es fundamental verificar el nombre botánico en latín en el envase para asegurar que disfrutas del verdadero gordolobo.",
+        "Lámina 7: Hoy en FloraVital traemos esta tradición milenaria en una infusión orgánica, pura y libre de cafeína.",
+        "Lámina 8 (CTA): ¿Quieres experimentar los beneficios de la historia en tu taza? Comenta TE."
+      ],
+      "caption": "El gordolobo ha acompañado a la humanidad durante siglos, desde antorchas ceremoniales hasta tazas de bienestar en la actualidad. Descubre su legado en cada infusión FloraVital. Comenta TE.",
+      "hashtags": [
+        "#Gordolobo",
+        "#FloraVital",
+        "#HerbolariaTradicional",
+        "#TeOrganico",
+        "#PlantasMedicinales"
+      ],
+      "source_chunk_id": "24ea2068798e38e9d912ba541e68eff8c542946ca23e2b2a5d99c3200bebdf22",
+      "source_section_title": "1. Qué es el gordolobo, su historia tradicional y por qué es tan popular sin cafeína (Parte 2)"
+    },
+    {
+      "id": "vit-2027-01-07",
+      "date": "2027-01-07",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Por qué la cafeína oculta el cansancio de medianoche",
+      "hook_3s": "¿Te cuesta dormir profundamente? La taza de café de la tarde podría ser la culpable.",
+      "cta_keyword": "RITUAL",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: El efecto oculto de la cafeína en tus noches de descanso.",
+        "Lámina 2: La cafeína no fabrica energía; simplemente bloquea los receptores de adenosina en tu cerebro.",
+        "Lámina 3: Su vida media en adultos ronda las 5 horas, pudiendo mantenerse activa en tu organismo hasta medianoche.",
+        "Lámina 4: Un estudio reciente en Sleep Medicine Reviews muestra que la cafeína reduce el sueño profundo y reparador.",
+        "Lámina 5: Incluso si logras dormirte rápido, la arquitectura de tu sueño se fragmenta sin que lo notes.",
+        "Lámina 6: Sustituir las bebidas con cafeína por alternativas herbales mejora notablemente tu descanso.",
+        "Lámina 7: Las infusiones de FloraVital te ofrecen calidez y relajación profunda sin interferir con tu ciclo natural de sueño.",
+        "Lámina 8 (CTA): Crea tu nuevo hábito nocturno saludable. Comenta RITUAL para conocer nuestras mezclas."
+      ],
+      "caption": "Dormir bien es la base de todo bienestar. Entiende cómo actúa la cafeína en tu cuerpo y elige alternativas naturales para tus tardes y noches. Comenta RITUAL.",
+      "hashtags": [
+        "#FloraVital",
+        "#SuenoSaludable",
+        "#SinCafeina",
+        "#RitualNocturno",
+        "#BienestarDiario"
+      ],
+      "source_chunk_id": "172c773f5973b33858aaebf078acadf34f63dc1ea44dcd03d8fab544211a9692",
+      "source_section_title": "1. Por qué cada vez más personas eligen alternativas sin cafeína para la tarde y la noche (Parte 2)"
+    },
+    {
+      "id": "vit-2027-01-08",
+      "date": "2027-01-08",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Tu pausa natural sin cafeína",
+      "hook_3s": "¿Sientes que la tarde te pide un respiro pero el café ya no te sienta bien?",
+      "cta_keyword": "TE",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Sientes que la tarde te pide un respiro pero el café ya no te sienta bien?",
+        "3-15s: Muestra cómo el ritmo diario nos agota y cómo una infusión herbal limpia cambia por completo la energía de la tarde sin alterar el sistema nervioso.",
+        "15-30s: Primer plano a nuestra infusión de gordolobo orgánico humeante, mostrando su color dorado y su aroma puramente natural y relajante.",
+        "30-45s (CTA): Comenta la palabra TE aquí abajo y te enviamos una guía rápida para armar tu ritual diario libre de cafeína.",
+        "Idea de Story 1: Encuesta interactiva preguntando: '¿A qué hora sueles tomar tu última taza de café?' (Opciones: 3:00 PM / Ya no tomo de noche)",
+        "Idea de Story 2: Video corto preparando agua caliente con nuestra hoja orgánica y el mensaje: 'Regálate un momento de calma genuina hoy'."
+      ],
+      "caption": "A veces la solución más simple es la más poderosa. Desconéctate del ruido de la rutina y reconéctate contigo con una infusión 100% natural, orgánica y libre de cafeína. Comenta la palabra TE y descubre cómo transformar tus tardes en un santuario de paz. #FloraVital #InfusionesNaturales #BienestarDiario #SinCafeína #RitualNatural",
+      "hashtags": [
+        "#FloraVital",
+        "#InfusionesNaturales",
+        "#BienestarDiario",
+        "#SinCafeína",
+        "#RitualNatural"
+      ]
+    },
+    {
+      "id": "vit-2027-01-09",
+      "date": "2027-01-09",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#vital"
+      ]
+    },
+    {
+      "id": "vit-2027-01-10",
+      "date": "2027-01-10",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Tres recetas deliciosas con Gordolobo Orgánico",
+      "hook_3s": "¿Crees que las infusiones herbales no tienen buen sabor? Tienes que probar esto.",
+      "cta_keyword": "SALUD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Descubre cómo disfrutar al máximo tu Gordolobo Orgánico (Perfiles de sabor y recetas)",
+        "Lámina 2: El secreto está en las combinaciones naturales que realzan la suavidad de la hoja.",
+        "Lámina 3: Opción 1 - Taza clásica reconfortante: 1.5 cdta. de gordolobo + 2 rodajas de jengibre fresco en agua hirviendo por 12-15 minutos tapado. Filtra, añade miel cruda y limón.",
+        "Lámina 4: Opción 2 - Refrescante de menta y naranja: 1 cdta. de gordolobo + 1 cdta. de menta en agua caliente por 7 min. Enfría, sirve con hielo y una rodaja de naranja.",
+        "Lámina 5: Opción 3 - Infusión nocturna especiada: 2 cdta. de gordolobo + 1 rama pequeña de canela o manzanilla en agua caliente por 8-10 min. Cuela fino y endulza al gusto.",
+        "Lámina 6: ¿Te preocupa el sabor? Al combinarlo correctamente obtienes una bebida reconfortante, aromática y deliciosa para cualquier momento del día.",
+        "Lámina 7: Y lo mejor: 100% orgánico, sin aditivos artificiales y completamente libre de cafeína para cuidar tus noches.",
+        "Lámina 8 (CTA): Comenta la palabra SALUD y recibe en tu DM nuestro recetario botánico exclusivo para consentir a tu cuerpo."
+      ],
+      "caption": "El bienestar diario debe ser un placer, no una obligación. Por eso diseñamos combinaciones deliciosas que hacen que cada taza de gordolobo orgánico sea una experiencia única para tus sentidos. Olvídate de los sabores aburridos y dale a tu cuerpo la nutrición natural que merece. Comenta la palabra SALUD y te compartimos las mejores recetas. #GordoloboOrgánico #InfusionesSaludables #BienestarNatural #TeHerbal #FloraVital",
+      "hashtags": [
+        "#GordoloboOrgánico",
+        "#InfusionesSaludables",
+        "#BienestarNatural",
+        "#TeHerbal",
+        "#FloraVital"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "31044f2ff9953b3dde565e5619694dc2fa253667d92601011fb536524984faab",
+      "source_section_title": "3. Perfil de sabor real del gordolobo y combinaciones naturales para hacerlo delicioso (Parte 3)"
+    },
+    {
+      "id": "vit-2027-01-11",
+      "date": "2027-01-11",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Adiós al estrés de la tarde",
+      "hook_3s": "¿Qué pasaría si cambiaras tu última taza de café por un ritual que realmente relaje tu cuerpo?",
+      "cta_keyword": "RITUAL",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Qué pasaría si cambiaras tu última taza de café por un ritual que realmente relaje tu cuerpo?",
+        "3-15s: Transición visual: de una tarde acelerada frente a la pantalla a una mesa iluminada con una taza de té humeante.",
+        "15-30s: Demostración rápida de cómo se vierte el agua caliente sobre nuestra hoja de gordolobo suelta, creando un momento de pausa absoluta.",
+        "30-45s (CTA): Escribe la palabra RITUAL en los comentarios para empezar tu transición hacia un estilo de vida más calmado y natural.",
+        "Idea de Story 1: Caja de preguntas: '¿Qué haces para desconectarte al finalizar tu jornada laboral?'",
+        "Idea de Story 2: Foto estética de la infusión con una frase sobre la importancia de cuidar el descanso."
+      ],
+      "caption": "El descanso comienza mucho antes de ir a la cama. Crear un espacio de desconexión por la tarde le avisa a tu organismo que es momento de soltar las tensiones del día. Comenta la palabra RITUAL y descubre nuestra selección de infusiones diseñadas para tu bienestar. #FloraVital #RitualDeTarde #VidaSana #InfusionesOrgánicas #CalmaNatural",
+      "hashtags": [
+        "#FloraVital",
+        "#RitualDeTarde",
+        "#VidaSana",
+        "#InfusionesOrgánicas",
+        "#CalmaNatural"
+      ]
+    },
+    {
+      "id": "vit-2027-01-12",
+      "date": "2027-01-12",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Cómo hacer la transición sin café",
+      "hook_3s": "¿Quieres reducir el café por las tardes pero temes sufrir dolores de cabeza o ansiedad?",
+      "cta_keyword": "TE",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Transición sin cafeína: Cómo cuidar tu energía sin sufrir en el intento.",
+        "Lámina 2: El cuerpo se desacostumbra paso a paso. No necesitas eliminarlo todo de golpe para sentirte mejor.",
+        "Lámina 3: Paso 1 - Adelanta la última taza: Pasa el café de la tarde a una infusión herbal antes de modificar tu café matutino.",
+        "Lámina 4: Paso 2 - Apóyate en sustitutos tostados: Raíz de achicoria o diente de león imitan las notas amargas del café aportando fibra prebiótica.",
+        "Lámina 5: Paso 3 - Reduce en escalones del 25%: Baja tu consumo gradualmente cada pocos días para evitar la fatiga y el dolor de cabeza.",
+        "Lámina 6: Paso 4 - Mantén el ritual de la taza caliente: Lo que muchas veces extrañamos no es solo la cafeína, sino el hábito reconfortante de sostener algo cálido.",
+        "Lámina 7: Con alternativas herbales y libres de cafeína como las de FloraVital, nutres tu cuerpo sin sobrecargar tu sistema.",
+        "Lámina 8 (CTA): Comenta TE y descubre nuestra guía para transicionar hacia un estilo de vida más relajado."
+      ],
+      "caption": "Dejar el exceso de cafeína no tiene por qué ser un proceso difícil. Con pequeños pasos y manteniendo el placer de una taza caliente, tu cuerpo se adapta de forma amable y natural. Comenta la palabra TE para recibir más consejos de bienestar. #FloraVital #SinCafeína #HábitosSaludables #BienestarHolístico #InfusionesNaturales",
+      "hashtags": [
+        "#FloraVital",
+        "#SinCafeína",
+        "#HábitosSaludables",
+        "#BienestarHolístico",
+        "#InfusionesNaturales"
+      ],
+      "source_chunk_id": "17e1d0fa6036b320c8780aadd34c30445d5a74e148bc1c66da22217ec8f09d5d",
+      "source_section_title": "1. Por qué cada vez más personas eligen alternativas sin cafeína para la tarde y la noche (Parte 7)"
+    },
+    {
+      "id": "vit-2027-01-13",
+      "date": "2027-01-13",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Hoja entera vs bolsitas comerciales",
+      "hook_3s": "¿Sabías que algunas bolsitas de té comerciales pueden liberar millones de micropartículas en tu infusión?",
+      "cta_keyword": "SALUD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Lo que tu infusión diaria no te dice sobre las bolsitas comerciales.",
+        "Lámina 2: Estudios recientes (como los de la UAB en 2024) han analizado cómo materiales como nailon, PET y polipropileno se descomponen al contacto con agua caliente.",
+        "Lámina 3: Estas diminutas partículas pueden ser absorbidas por el organismo, alejándose del concepto de bienestar puro que buscas.",
+        "Lámina 4: La solución es simple y tradicional: volver a la hoja suelta orgánica.",
+        "Lámina 5: Al usar gordolobo orgánico en hoja entera con un infusor de acero inoxidable o vidrio, garantizas una infusión 100% limpia.",
+        "Lámina 6: Sin plásticos ocultos, sin sellos térmicos artificiales y conservando todas las propiedades botánicas originales de la planta.",
+        "Lámina 7: Cuidar de ti también significa cuidar lo que pones en tu taza cada día.",
+        "Lámina 8 (CTA): Comenta SALUD y conoce más sobre nuestra filosofía de infusiones orgánicas puras."
+      ],
+      "caption": "Lo natural debe ser realmente puro. Elegir hoja suelta orgánica en lugar de bolsitas ultraprocesadas protege tu cuerpo y respeta el medio ambiente. Disfruta de la verdadera esencia de la naturaleza en cada sorbo. Comenta SALUD para conocer nuestros productos. #FloraVital #TeOrgánico #VidaPura #Gordolobo #SaludNatural",
+      "hashtags": [
+        "#FloraVital",
+        "#TeOrgánico",
+        "#VidaPura",
+        "#Gordolobo",
+        "#SaludNatural"
+      ],
+      "source_chunk_id": "3dc42e1b96a078403dd8ed5db7b8a02f49a40107738901784869047325ce283b",
+      "source_section_title": "4. Hoja orgánica entera frente a bolsas comerciales ultra-procesadas (Parte 5)"
+    },
+    {
+      "id": "vit-2027-01-14",
+      "date": "2027-01-14",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Disfruta un ritual diario accesible",
+      "hook_3s": "¿Piensas que lo orgánico y natural siempre es demasiado caro para el consumo diario?",
+      "cta_keyword": "RITUAL",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Bienestar diario de calidad: ¿Es posible cuidar tu salud sin descuidar tu economía?",
+        "Lámina 2: Muchas personas creen que consumir productos orgánicos es un lujo inalcanzable para todos los días.",
+        "Lámina 3: Sin embargo, al elegir hoja suelta en lugar de presentaciones comerciales fraccionadas, obtienes más porciones reales por envase.",
+        "Lámina 4: Cada taza de nuestra infusión orgánica de gordolobo representa una inversión accesible en tu tranquilidad y bienestar cotidiano.",
+        "Lámina 5: Un estilo de vida saludable no tiene por qué ser complicado ni costoso; se trata de elegir lo esencial y duradero.",
+        "Lámina 6: Libres de cafeína, rendidoras y con el balance perfecto para acompañarte cada tarde sin preocupaciones.",
+        "Lámina 7: Tu salud diaria merece ingredientes limpios y honestos que se adapten a tu presupuesto.",
+        "Lámina 8 (CTA): Comenta RITUAL y descubre nuestras opciones de infusiones orgánicas accesibles para tu día a día."
+      ],
+      "caption": "El bienestar real debe estar al alcance de todos. Demostramos que lo orgánico y de alta calidad puede formar parte de tu rutina diaria de forma sencilla y accesible. Comenta RITUAL y comienza a disfrutar de tu taza perfecta hoy mismo. #FloraVital #BienestarAccesible #InfusionesOrgánicas #RutinaSaludable #TeNatural",
+      "hashtags": [
+        "#FloraVital",
+        "#BienestarAccesible",
+        "#InfusionesOrgánicas",
+        "#RutinaSaludable",
+        "#TeNatural"
+      ],
+      "source_chunk_id": "25eddc2103edc2132e02aa2be10d06b8f460e93bfa50c2e880ebc5f0386ce633",
+      "source_section_title": "1. Por qué cada vez más personas eligen alternativas sin cafeína para la tarde y la noche (Parte 6)"
+    },
+    {
+      "id": "vit-2027-01-15",
+      "date": "2027-01-15",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Mi rutina nocturna sin cafeína",
+      "hook_3s": "Tres hábitos sencillos que transformaron mis noches y eliminaron el insomnio por cafeína.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): Tres hábitos sencillos que transformaron mis noches y eliminaron el insomnio por cafeína.",
+        "3-15s: Cambiar el café de la tarde por una infusión herbal orgánica libre de cafeína. El cuerpo lo agradece instantáneamente.",
+        "15-30s: Crear un ambiente con luz cálida y apagar pantallas 30 minutos antes de dormir.",
+        "30-45s: Disfrutar cada sorbo de tu mezcla favorita sintiendo el calor reconfortante en las manos.",
+        "Story 1 del día: Encuesta interactiva. ¿Tomas café después de las 4 PM? Sí / Ya no.",
+        "Story 2 del día: Caja de preguntas. ¿Cuál es tu mayor reto para dormir bien?"
+      ],
+      "caption": "Las noches tranquilas no necesitan fórmulas mágicas, solo pequeños rituales que le avisan a tu mente que es momento de descansar. Con nuestras infusiones orgánicas libres de cafeína, el bienestar se vuelve parte de tu día a día de forma muy natural. Descubre el placer de una taza caliente antes de dormir.",
+      "hashtags": [
+        "#bienestar",
+        "#infusiones",
+        "#sinoficina",
+        "#ritualnocturno",
+        "#vidanatural"
+      ]
+    },
+    {
+      "id": "vit-2027-01-16",
+      "date": "2027-01-16",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#vital"
+      ]
+    },
+    {
+      "id": "vit-2027-01-17",
+      "date": "2027-01-17",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Hojas enteras orgánicas vs. bolsitas comerciales",
+      "hook_3s": "Lo que nadie te dice sobre las bolsitas de té comunes que usas todos los días.",
+      "cta_keyword": "TE",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Sabes qué hay realmente dentro de tu taza de té?",
+        "Lámina 2: Muchas bolsitas comerciales y piramidales utilizan plásticos o mallas sintéticas que liberan partículas al entrar en contacto con el agua hirviendo.",
+        "Lámina 3: Además, las hojas convencionales sin lavar pueden acumular residuos superficiales de cultivo y almacenamiento.",
+        "Lámina 4: El verdadero té de hoja orgánica entera garantiza que disfrutes la planta pura, sin pesticidas sintéticos ni fertilizantes químicos.",
+        "Lámina 5: Preparar hoja suelta en vidrio o acero inoxidable y filtrar con malla natural protege tu salud y el planeta.",
+        "Lámina 6: Menos empaques plásticos individuales y la ventaja de poder compostar las hojas usadas fácilmente.",
+        "Lámina 7: Elige calidad certificada: inspecciones anuales que aseguran un producto limpio desde el origen hasta tu taza.",
+        "Lámina 8 (CTA): Cuida tu cuerpo y tu día a día con nuestras infusiones de Gordolobo orgánico. Comenta TE y recibe nuestro catálogo exclusivo."
+      ],
+      "caption": "Elegir salud y bienestar también implica revisar los detalles más pequeños de nuestra rutina. Las hojas orgánicas enteras de FloraVital te ofrecen una experiencia pura, libre de microplásticos y aditivos innecesarios. Siente la diferencia natural en cada sorbo. Comenta TE para conocer más.",
+      "hashtags": [
+        "#gordolobo",
+        "#teaorganic",
+        "#vidanatural",
+        "#bienestarysalud",
+        "#infusionesherbales"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "40ebac592fa8f8adeadde985dd269843a6f94db315a640e998ede3880c371368",
+      "source_section_title": "4. Hoja orgánica entera frente a bolsas comerciales ultra-procesadas (Parte 2)"
+    },
+    {
+      "id": "vit-2027-01-18",
+      "date": "2027-01-18",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Mi ritual mañanero con hierbas",
+      "hook_3s": "Mi secreto para empezar las mañanas con calma y energía limpia sin una sola gota de cafeína.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): Mi secreto para empezar las mañanas con calma y energía limpia sin una sola gota de cafeína.",
+        "3-15s: Preparar agua caliente y dejar infusionar hierbas naturales que despiertan los sentidos con aromas suaves.",
+        "15-30s: Dedicar cinco minutos en silencio antes de mirar el teléfono o revisar pendientes.",
+        "30-45s: El bienestar diario no tiene por qué ser complicado, solo requiere intención y una buena taza de té.",
+        "Story 1 del día: Foto de la taza humeante con texto \"¿Con qué inicias tu mañana?\"",
+        "Story 2 del día: Encuesta. ¿Prefieres mañanas silenciosas o con música?"
+      ],
+      "caption": "Las mañanas determinan el ritmo de todo nuestro día. Regalarte unos minutos de pausa con una infusión herbal cambia por completo tu enfoque. Simple, natural y profundamente relajante.",
+      "hashtags": [
+        "#mañanastranquilas",
+        "#ritualmatutino",
+        "#bienestardiario",
+        "#herbaltea",
+        "#vidasimple"
+      ]
+    },
+    {
+      "id": "vit-2027-01-19",
+      "date": "2027-01-19",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Desmontando el mito del precio en el té orgánico",
+      "hook_3s": "¿Crees que el té orgánico es demasiado caro para tomarlo todos los días?",
+      "cta_keyword": "SALUD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Crees que el té orgánico es un lujo caro para tu consumo diario?",
+        "Lámina 2: El mito nace de comparar el precio de una bolsa de hoja suelta frente al gasto hormiga de un café o una lata funcional.",
+        "Lámina 3: Consejo 1: Compra a granel tus básicos (como manzanilla, menta o rooibos) y en formato pequeño las mezclas especiales.",
+        "Lámina 4: Consejo 2: Practica la reinfusión selectiva. Las hojas densas, raíces y especias resisten perfectamente una segunda taza el mismo día.",
+        "Lámina 5: Consejo 3: Usa un infusor amplio de cesta en lugar de bolsitas pequeñas; permite que la planta se expanda y libere más sabor.",
+        "Lámina 6: Una libra de infusión orgánica rinde hasta 200 tazas, reduciendo drásticamente el costo real por porción.",
+        "Lámina 7: Cuidar tu salud y tu bolsillo de forma sostenible es totalmente posible.",
+        "Lámina 8 (CTA): Disfruta de bienestar accesible todos los días. Comenta SALUD para enviarte nuestra guía de ahorro y mezclas herbales."
+      ],
+      "caption": "Invertir en tu salud diaria no tiene que desequilibrar tus finanzas. Con pequeños ajustes como comprar a granel y usar infusores de cesta, el té orgánico se convierte en la opción más inteligente y económica a largo plazo. Comenta SALUD para descubrir más consejos.",
+      "hashtags": [
+        "#ahorrointeligente",
+        "#teorganico",
+        "#bienestaraccesible",
+        "#infusiones",
+        "#estilodevidasaudable"
+      ],
+      "source_chunk_id": "264b9d172cb80603ad8b254bb81d1bc7f56be99fc349d3c40070bff4fde6dac2",
+      "source_section_title": "3. Desmontando el mito del precio: análisis realista del costo por taza (Parte 3)"
+    },
+    {
+      "id": "vit-2027-01-20",
+      "date": "2027-01-20",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Guía práctica para preparar tu infusión perfecta",
+      "hook_3s": "Tres errores comunes que arruinan el sabor de tu té herbal y cómo evitarlos.",
+      "cta_keyword": "TE",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Tres errores comunes que arruinan el sabor de tu infusión herbal.",
+        "Lámina 2: Error 1: Usar agua hirviendo en exceso para flores delicadas. Deja reposar el agua un minuto tras hervir.",
+        "Lámina 3: Error 2: Usar recipientes demasiado pequeños. Las hojas necesitan espacio para abrirse y liberar sus propiedades.",
+        "Lámina 4: Error 3: Retirar la infusión demasiado pronto. Las hierbas y raíces necesitan su tiempo de extracción ideal.",
+        "Lámina 5: Elige accesorios de vidrio o acero inoxidable para mantener la pureza del sabor intacta.",
+        "Lámina 6: Disfruta de una bebida completamente libre de cafeína y aditivos artificiales.",
+        "Lámina 7: Un ritual sencillo hace que cada taza sea un momento único de conexión personal.",
+        "Lámina 8 (CTA): Eleva tu experiencia diaria con nuestras mezclas naturales. Comenta TE y recibe nuestro recetario herbal."
+      ],
+      "caption": "Preparar la infusión perfecta es un arte sencillo que todos podemos dominar. Evita estos pequeños detalles y descubre cómo el verdadero sabor de la naturaleza se despliega en cada taza. Comenta TE para empezar tu camino hacia un bienestar más simple.",
+      "hashtags": [
+        "#recetasnaturales",
+        "#infusiones",
+        "#bienestarysalud",
+        "#rituales",
+        "#floravital"
+      ],
+      "source_chunk_id": "48f3a35df64c9c0d002f9e205a0be52a2a1f60de41d77fa1fabcc8906d9d8cf7",
+      "source_section_title": "5. Precauciones básicas y buenas prácticas de consumo responsable (Parte 9)"
+    },
+    {
+      "id": "vit-2027-01-21",
+      "date": "2027-01-21",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Análisis real del costo por taza en infusiones orgánicas",
+      "hook_3s": "¿Cuánto gastas realmente al mes en tus bebidas de bienestar?",
+      "cta_keyword": "RITUAL",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Cuánto gastas realmente al mes en tus bebidas de bienestar?",
+        "Lámina 2: Analicemos los números reales por taza entre opciones comerciales, suplementos y tés orgánicos a granel.",
+        "Lámina 3: Una infusión orgánica a granel puede costarte tan solo unos centavos por porción, muy por debajo de latas funcionales o cafés de cafetería.",
+        "Lámina 4: Además, al reutilizar de forma inteligente las hojas densas en una segunda infusión, el costo anual disminuye aún más.",
+        "Lámina 5: Olvídate de los gastos hormiga innecesarios en productos ultraprocesados.",
+        "Lámina 6: El bienestar auténtico no es un lujo costoso, es una elección diaria al alcance de tu mano.",
+        "Lámina 7: Nutre tu cuerpo con ingredientes puros y simples cada día del año.",
+        "Lámina 8 (CTA): Comienza tu transición hacia un estilo de vida más natural y económico. Comenta RITUAL para conocer nuestros paquetes de inicio."
+      ],
+      "caption": "Hacer cuentas claras demuestra que cuidar de ti y de tu familia con productos orgánicos es mucho más accesible de lo que imaginas. Cambia los gastos innecesarios por un ritual diario lleno de calma y sabor. Comenta RITUAL para dar el primer paso.",
+      "hashtags": [
+        "#vidasaudable",
+        "#ahorro",
+        "#teorganico",
+        "#bienestar",
+        "#sinoficina"
+      ],
+      "source_chunk_id": "2bd1737d30ffe5ffa62e9a3d8d69591bc812baa57cfde1425ca303512d7698bb",
+      "source_section_title": "3. Desmontando el mito del precio: análisis realista del costo por taza (Parte 1)"
+    },
+    {
+      "id": "vit-2027-01-22",
+      "date": "2027-01-22",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Tu ritual libre de cafeína para empezar el día",
+      "hook_3s": "0-3s (Hook): ¿Sientes que el café te acelera demasiado pero no sabes qué tomar por la mañana?",
+      "cta_keyword": "RITUAL",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Sientes que el café te acelera demasiado pero no sabes qué tomar por la mañana?",
+        "3-15s: Muestra cómo preparas una taza humeante de tu infusión favorita de FloraVital, explicando visualmente que es 100% libre de cafeína.",
+        "15-30s: Explica los beneficios de regalarle a tu cuerpo un momento de calma matutina sin estimulantes artificiales, sintiendo el aroma natural.",
+        "30-45s (CTA): Comenta la palabra RITUAL abajo y te enviamos nuestra guía de mezclas herbales directo a tu DM.",
+        "Idea Stories 1: Encuesta interactiva preguntando: '¿Cuántas tazas de café tomas al día?' con opciones como 'Demasiadas' y 'Busco alternativas'.",
+        "Idea Stories 2: Sticker de pregunta: '¿Qué sabor te gustaría probar en tu infusión diaria?'"
+      ],
+      "caption": "Disfrutar de tus mañanas sin la ansiedad del exceso de cafeína es posible. En FloraVital creamos mezclas herbales orgánicas pensadas para acompañar tu bienestar cotidiano de forma sencilla y natural. Comenta RITUAL y descubre cómo transformar tu rutina diaria.",
+      "hashtags": [
+        "#infusiones",
+        "#bienestar",
+        "#sincafeina",
+        "#teorganico",
+        "#floravital"
+      ]
+    },
+    {
+      "id": "vit-2027-01-23",
+      "date": "2027-01-23",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#vital"
+      ]
+    },
+    {
+      "id": "vit-2027-01-24",
+      "date": "2027-01-24",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Consumo responsable y preparación de tu té de gordolobo",
+      "hook_3s": "¿Sabías que preparar correctamente tu té de gordolobo marca la diferencia en tu experiencia diaria?",
+      "cta_keyword": "TE",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Guía esencial para disfrutar tu infusión de Gordolobo orgánico de FloraVital",
+        "Lámina 2: El valor de la tradición botánica. Disfrutar de una planta con respeto implica conocer sus pautas básicas de seguridad y bienestar.",
+        "Lámina 3: Filtra siempre cada taza con cuidado. Utiliza siempre un filtro de papel fino o tela tupida para retener los tricomas microscópicos de la hoja.",
+        "Lámina 4: ¿Por qué es tan importante el filtrado? Evitas cualquier pequeña irritación en la boca o garganta, garantizando un sorbo suave y reconfortante.",
+        "Lámina 5: Consume únicamente la parte correcta. En FloraVital seleccionamos estrictamente hoja y flor seca debidamente identificada (Verbascum thapsus).",
+        "Lámina 6: Desconfía de semillas o plantas sin etiquetar. Nunca consumas semillas silvestres; asegúrate de adquirir siempre productos puros y garantizados.",
+        "Lámina 7: Un ritual sencillo para tu día. Preparar tu infusión de manera consciente transforma un hábito cotidiano en un momento de autocuidado profundo.",
+        "Lámina 8 (CTA): ¿Listo para integrar lo mejor de la naturaleza en tu taza? Comenta TE y recibe toda la información sobre nuestro Gordolobo orgánico."
+      ],
+      "caption": "El bienestar natural empieza por conocer lo que consumimos. Al preparar nuestro té de gordolobo orgánico de FloraVital, seguir buenas prácticas como un filtrado cuidadoso asegura una experiencia sumamente placentera y relajante en cada sorbo. Comenta TE para conocer más sobre nuestras mezclas.",
+      "hashtags": [
+        "#gordolobo",
+        "#infusionesnaturales",
+        "#bienestarcotidiando",
+        "#plantasmedicinales",
+        "#floravital"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "52a68333ddf9c221ed2b2f2b35be61283ccfd96a30a46fa964976144ccd3bac0",
+      "source_section_title": "5. Precauciones básicas y buenas prácticas de consumo responsable (Parte 1)"
+    },
+    {
+      "id": "vit-2027-01-25",
+      "date": "2027-01-25",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Desmintiendo mitos sobre el sabor y costo de los tés orgánicos",
+      "hook_3s": "0-3s (Hook): ¿Crees que los tés orgánicos saben a pasto o que son demasiado caros para tomarlos todos los días?",
+      "cta_keyword": "SALUD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Crees que los tés orgánicos saben a pasto o que son demasiado caros para tomarlos todos los días?",
+        "3-15s: Rompe el mito del sabor amargo mostrando lo deliciosas y reconfortantes que son las infusiones de calidad con un toque natural.",
+        "15-30s: Explica cómo una sola bolsa o porción a granel rinde de forma excelente, resultando muy accesible para tu presupuesto diario.",
+        "30-45s (CTA): Comenta SALUD y te compartimos los detalles de nuestra oferta para consentir a tu organismo sin gastar de más.",
+        "Idea Stories 1: Caja de preguntas: '¿Qué es lo que más te frena a probar tés herbales?'",
+        "Idea Stories 2: Foto del empaque de FloraVital con un texto flotante: 'Menos de lo que imaginas por taza de bienestar'."
+      ],
+      "caption": "Cuidar de ti no debería ser costoso ni saber mal. En FloraVital diseñamos infusiones deliciosas, accesibles y libres de cafeína ideales para tu economía y tu paladar. Comenta SALUD para conocer nuestras opciones.",
+      "hashtags": [
+        "#vidanatural",
+        "#bienestar",
+        "#teorganico",
+        "#saludable",
+        "#floravital"
+      ]
+    },
+    {
+      "id": "vit-2027-01-26",
+      "date": "2027-01-26",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Rituales sin cafeína y el verdadero valor de la infusión",
+      "hook_3s": "¿La manzanilla o la melisa realmente hacen milagros o son solo un abrazo cálido para el alma?",
+      "cta_keyword": "TE",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Tradición vs. Evidencia: ¿Qué hacen realmente las infusiones herbales en tu cuerpo?",
+        "Lámina 2: La ciencia detrás de la taza. Mientras la cafeína o la respiración tienen respaldo clínico sólido, muchas hierbas ofrecen un apoyo suave y natural.",
+        "Lámina 3: Un empujón hacia la calma. Hierbas como la manzanilla, la melisa o la tila actúan como un bálsamo reconfortante, no como un medicamento.",
+        "Lámina 4: El poder de la hidratación cálida. Complementar tu estilo de vida con bebidas botánicas potencia tu bienestar diario de forma sencilla.",
+        "Lámina 5: Libres de cafeína por naturaleza. Disfruta de momentos de pausa sin alterar tu sistema nervioso ni interrumpir tu descanso nocturno.",
+        "Lámina 6: Rituales que suman salud. Cada taza es una invitación a detener el ritmo acelerado del día y reconectar contigo mismo.",
+        "Lámina 7: Sencillez y honestidad. En FloraVital te ofrecemos ingredientes puros, orgánicos y sin pretensiones exageradas.",
+        "Lámina 8 (CTA): Escribe la palabra TE en los comentarios y descubre nuestra línea de infusiones orgánicas para tu día a día."
+      ],
+      "caption": "Entender el rol de las hierbas en nuestra rutina nos ayuda a valorarlas mejor. Las infusiones son un apoyo perfecto para la calma y la hidratación diaria, acompañándote sin falsas promesas. Comenta TE para explorar nuestro catálogo.",
+      "hashtags": [
+        "#infusiones",
+        "#ritualdiario",
+        "#bienestar",
+        "#sincafeina",
+        "#floravital"
+      ],
+      "source_chunk_id": "2efe988f0632d53cff227503804b5fd57ddff0d15937c94fcc6a82d1b4a8aad3",
+      "source_section_title": "Infusiones herbales sin cafeína, rituales de calma y consumo inteligente de té orgánico (Parte 2)"
+    },
+    {
+      "id": "vit-2027-01-27",
+      "date": "2027-01-27",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "La verdad sobre el té de gordolobo y el bienestar respiratorio",
+      "hook_3s": "¿El té de gordolobo limpia los pulmones o cura enfermedades? Despejemos mitos juntos",
+      "cta_keyword": "SALUD",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Hablemos claro: ¿Qué dice la ciencia sobre el té de gordolobo?",
+        "Lámina 2: Respaldo tradicional europeo. La Agencia Europea de Medicamentos reconoce su uso tradicional por más de 30 años para el confort de la garganta.",
+        "Lámina 3: Alivio temporal y natural. Es ideal para acompañar días de irritación leve o resfriados comunes en adultos y adolescentes.",
+        "Lámina 4: Desmitificando grandes promesas. No existe evidencia clínica de que \"limpie los pulmones\", revierta el daño del tabaco ni cure el asma.",
+        "Lámina 5: Su verdadero valor cotidiano. Funciona como una bebida botánica noble que aporta hidratación cálida y confort absoluto.",
+        "Lámina 6: El placer de lo simple. Un ritual diario que cuida de ti de forma honesta, transparente y totalmente libre de cafeína.",
+        "Lámina 7: Confía en lo orgánico. Seleccionamos cuidadosamente cada hoja para garantizarte una experiencia pura en cada taza.",
+        "Lámina 8 (CTA): ¿Quieres incorporar esta tradición a tu rutina? Comenta SALUD y te enviamos toda la info."
+      ],
+      "caption": "La honestidad es parte fundamental del bienestar. El té de gordolobo es un gran aliado tradicional para el confort de la garganta, acompañando tu hidratación sin milagros exagerados. Comenta SALUD para conocer más.",
+      "hashtags": [
+        "#gordolobo",
+        "#bienestar",
+        "#infusiones",
+        "#plantas",
+        "#floravital"
+      ],
+      "source_chunk_id": "52c03c3840380b637cdbca0322a03d6cb2f347ad8301bc9f2db03e23e9432aad",
+      "source_section_title": "1. Qué es el gordolobo, su historia tradicional y por qué es tan popular sin cafeína (Parte 4)"
+    },
+    {
+      "id": "vit-2027-01-28",
+      "date": "2027-01-28",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Lattes herbales y bebidas creativas con tus tés FloraVital",
+      "hook_3s": "¿Y si transformas tu infusión favorita en un latte cremoso y reconfortante para cualquier época del año?",
+      "cta_keyword": "RITUAL",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Dale un giro creativo a tus infusiones: Lattes herbales y bebidas cremosas de bienestar",
+        "Lámina 2: Versatilidad todo el año. Disfruta tus mezclas favoritas de FloraVital tanto calientes en invierno como heladas en verano.",
+        "Lámina 3: Rooibos Vainilla Latte. Infusiona rooibos orgánico, añade bebida vegetal espumada con un toque de vainilla y canela. ¡Una delicia!",
+        "Lámina 4: Golden Milk de Manzanilla. Calienta leche vegetal con flores de manzanilla y cúrcuma para una bebida dorada llena de calma.",
+        "Lámina 5: La proporción perfecta. Usa una parte de infusión concentrada por dos partes de tu bebida vegetal favorita para lograr la textura ideal.",
+        "Lámina 6: Sin cafeína y sin culpas. Disfruta de estas creaciones cremosas a cualquier hora del día sin afectar tu descanso nocturno.",
+        "Lámina 7: Sabor excepcional al alcance de todos. Demuestra que lo saludable también puede ser sumamente rico y reconfortante.",
+        "Lámina 8 (CTA): Comenta RITUAL y recibe nuestra guía exclusiva de recetas con infusiones orgánicas en tu DM."
+      ],
+      "caption": "Eleva tus momentos de descanso preparando deliciosos lattes herbales con nuestras mezclas orgánicas FloraVital. Sencillas, cremosas y libres de cafeína. Comenta RITUAL para obtener la guía de recetas.",
+      "hashtags": [
+        "#latteherbal",
+        "#recetas",
+        "#bienestar",
+        "#infusiones",
+        "#floravital"
+      ],
+      "source_chunk_id": "3e001fcd2146d29c64afa6cb182b65d63832c9500c39a86189b121372c0d7c00",
+      "source_section_title": "5. Ideas de bebidas frías y calientes para disfrutar tus mezclas todo el año (Parte 4)"
+    },
+    {
+      "id": "vit-2027-01-29",
+      "date": "2027-01-29",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Conexión",
+      "format": "Stories",
+      "topic": "Ritual de desconexión del viernes por la noche",
+      "hook_3s": "¿Cómo preparas tu cuerpo para soltar el estrés de la semana?",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Frame 1: Fondo cálido y relajante. Texto: ¿Qué tan pesado fue tu día hoy? Deslicemos para empezar a soltar.",
+        "Frame 2: Encuesta interactiva. Pregunta: ¿Ya apagaste las pantallas del trabajo? Opciones: Sí, por fin | Todavía no",
+        "Frame 3: Imagen de una taza humeante de infusión FloraVital. Texto: Mi ritual de viernes es simple: una taza sin cafeína, un espacio silencioso y respirar profundo.",
+        "Frame 4: Caja de preguntas. Texto: Cuéntame, ¿cuál es tu infusión favorita para consentirte esta noche?"
+      ],
+      "caption": "El viernes por la noche no necesita grandes planes. A veces, el mayor lujo es una taza caliente, silencio y dejar ir las tensiones acumuladas en la semana. ¿Qué te estás tomando hoy?",
+      "hashtags": [
+        "#BienestarNatural",
+        "#InfusionesOrganicas",
+        "#RitualNocturno",
+        "#FloraVital",
+        "#PazMental"
+      ]
+    },
+    {
+      "id": "vit-2027-01-30",
+      "date": "2027-01-30",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#vital"
+      ]
+    },
+    {
+      "id": "vit-2027-01-31",
+      "date": "2027-01-31",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Descubre el poder del Gordolobo orgánico sin gastar de más",
+      "hook_3s": "¿Crees que los tés orgánicos de alta calidad son demasiado caros para tomarlos todos los días?",
+      "cta_keyword": "TE",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: ¿Crees que lo orgánico y natural es inaccesible para tu bolsillo? Te contamos la verdad sobre el té de Gordolobo.",
+        "Lámina 2: El mito: \"Los tés herbales puros saben amargos o medicinales y cuestan una fortuna para el consumo diario\".",
+        "Lámina 3: La realidad: En FloraVital seleccionamos hojas de Gordolobo (Mullein) 100% orgánicas, cultivadas con prácticas responsables y accesibles.",
+        "Lámina 4: Una infusión limpia y reconfortante no tiene por qué ser un lujo ocasional; puede ser parte de tu rutina diaria sin descuidar tu economía.",
+        "Lámina 5: Sabor suave, floral y completamente libre de cafeína. Ideal para cualquier hora del día sin alterar tu descanso.",
+        "Lámina 6: Preparación sencilla: una cucharada, agua caliente, deja reposar unos minutos y disfruta de un momento de bienestar genuino.",
+        "Lámina 7: Cuidamos cada detalle para ofrecerte la máxima pureza respaldada por prácticas tradicionales de herbolaria consciente.",
+        "Lámina 8 (CTA): ¿Quieres incorporar bienestar sencillo a tu día a día? Comenta la palabra TE y te enviamos los detalles para ordenar tu Gordolobo orgánico hoy mismo."
+      ],
+      "caption": "Cuidar de ti no debería ser complicado ni costoso. Nuestro té orgánico de Gordolobo está pensado para acompañarte todos los días, brindándote una experiencia natural, libre de cafeína y con un sabor reconfortante que te sorprenderá. Comenta TE y descubre cómo llevarlo a casa.",
+      "hashtags": [
+        "#Gordolobo",
+        "#MulleinTea",
+        "#InfusionesNaturales",
+        "#FloraVital",
+        "#BienestarDiario"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "556cb7a4b42c3a93aaa67cecd4cb71a0777fdb3eceefc4b30136253521e7ad6a",
+      "source_section_title": "5. Precauciones básicas y buenas prácticas de consumo responsable (Parte 6)"
+    }
+  ]
+}

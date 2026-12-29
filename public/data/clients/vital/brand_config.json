@@ -1,0 +1,108 @@
+{
+  "client_id": "vital",
+  "updated_at": "2026-12-29T16:30:18.410Z",
+  "identity": {
+    "ig_handle": "@floravitalteas",
+    "display_name": "FloraVital | Organic Herbal Teas",
+    "niche": "ecommerce_producto",
+    "account_size": "0_to_10k",
+    "timezone": "America/Mexico_City",
+    "telegram_chat_id": "7207562774"
+  },
+  "brand_context": {
+    "bio_promise": "Bienestar natural y sencillo para tu día a día con infusiones orgánicas y libres de cafeína.",
+    "tone_of_voice": [
+      "cercano",
+      "saludable",
+      "relajante",
+      "natural"
+    ],
+    "forbidden_claims": [
+      "Afirmaciones médicas de que cura, trata o previene enfermedades"
+    ],
+    "jobs_to_be_done": [
+      "Mejorar el bienestar diario de forma natural",
+      "Encontrar alternativas de bebidas libres de cafeína",
+      "Crear un ritual de relajación en casa"
+    ],
+    "main_objections": [
+      "No sé si el sabor de las infusiones herbales me gustará",
+      "Los tés orgánicos suelen ser muy caros para el consumo diario"
+    ],
+    "main_offer": "Té orgánico de Gordolobo (Mullein Tea) y mezclas herbales naturales sin cafeína",
+    "cta_mechanism": "comment_to_dm",
+    "dm_keywords": [
+      "TE",
+      "SALUD",
+      "RITUAL"
+    ]
+  },
+  "cadence_and_pillars": {
+    "weekly_feed_frequency": 4,
+    "preferred_days": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Sunday"
+    ],
+    "trial_reels_per_week": 2,
+    "stories_reset_day": "Saturday",
+    "batch_video_scripts_day": "Sunday",
+    "pillars": [
+      {
+        "id": "educacion",
+        "name": "Educación",
+        "percentage": 40,
+        "default_format": "Carrusel 4:5",
+        "objective": "Posicionar autoridad y educar con frameworks accionables",
+        "color": "#6366F1"
+      },
+      {
+        "id": "atraccion",
+        "name": "Atracción",
+        "percentage": 25,
+        "default_format": "Reel",
+        "objective": "Alcanzar nuevas audiencias con ganchos de alto impacto",
+        "color": "#3B82F6"
+      },
+      {
+        "id": "conexion",
+        "name": "Conexión",
+        "percentage": 20,
+        "default_format": "Stories",
+        "objective": "Construir confianza, cercanía y prueba social",
+        "color": "#A855F7"
+      },
+      {
+        "id": "oferta",
+        "name": "Oferta",
+        "percentage": 15,
+        "default_format": "Reel",
+        "objective": "Convertir audiencia en leads y clientes mediante DM",
+        "color": "#10B981"
+      }
+    ]
+  },
+  "visual_brand_kit": {
+    "colors": {
+      "primary": "#4A6B3D",
+      "secondary": "#A3B899",
+      "accent": "#D4AF37",
+      "background": "#F4F7F2",
+      "text": "#2C3E25"
+    },
+    "typography": {
+      "headings": "Inter",
+      "body": "Inter"
+    }
+  },
+  "knowledge_base": {
+    "key_topics": [
+      "Beneficios y usos del té de gordolobo (Mullein Tea)",
+      "Rituales diarios y alternativas sin cafeína",
+      "Cómo mejorar el sabor de las infusiones herbales",
+      "Calidad orgánica vs. tés comerciales (costo por taza)"
+    ],
+    "raw_knowledge_notes": ""
+  }
+}
