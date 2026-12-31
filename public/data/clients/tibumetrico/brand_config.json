@@ -1,0 +1,111 @@
+{
+  "client_id": "tibumetrico",
+  "updated_at": "2026-12-31T11:36:57.041Z",
+  "identity": {
+    "ig_handle": "@tibumetrico",
+    "display_name": "Tibumétrico",
+    "niche": "marca_personal",
+    "account_size": "0_to_10k",
+    "timezone": "America/New_York",
+    "telegram_chat_id": "641824365"
+  },
+  "brand_context": {
+    "bio_promise": "Ciencias de la computación e IA aplicadas a la sabermetría del béisbol invernal (LVBP y Caribe): datos en vivo, modelos con Python/DuckDB y análisis narrados por nuestro agente humanoide.",
+    "tone_of_voice": [
+      "analítico",
+      "ingenioso",
+      "directo",
+      "ligeramente geek"
+    ],
+    "forbidden_claims": [
+      "No garantizar resultados ni ganancias en apuestas deportivas.",
+      "No hablar en primera persona como un humano (siempre desde la voz del agente de IA que procesa los datos).",
+      "No inventar estadísticas ni citar métricas sin respaldo de datos/fuente",
+      "No hacer afirmaciones de que una métrica por sí sola predice el futuro al 100%"
+    ],
+    "jobs_to_be_done": [
+      "Comprender métricas complejas de béisbol (WPA, oWAR, fWAR, RE24) de forma sencilla y visual.",
+      "Descubrir cómo se construyen pipelines reales de analítica, automatización y agentes de IA (Python, DuckDB, SQL, APIs, Telegram) usando el béisbol como caso práctico.",
+      "Acceder a auditorías, simulaciones y análisis del rendimiento en la LVBP y el Caribe más allá de los números tradicionales."
+    ],
+    "main_objections": [
+      "No entiendo de sabermetría ni de estadística avanzada",
+      "La analítica de datos y la programación son demasiado técnicas y aburridas para seguirlas."
+    ],
+    "main_offer": "Reportes y auditorías automatizadas de analítica avanzada del béisbol invernal (vía tibumetrico.com y Telegram), además de desarrollo de pipelines de datos, integraciones y agentes de IA a medida.",
+    "cta_mechanism": "comment_to_dm",
+    "dm_keywords": [
+      "DATOS",
+      "AUDITORIA",
+      "SISTEMA"
+    ]
+  },
+  "cadence_and_pillars": {
+    "weekly_feed_frequency": 4,
+    "preferred_days": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Sunday"
+    ],
+    "trial_reels_per_week": 2,
+    "stories_reset_day": "Saturday",
+    "batch_video_scripts_day": "Sunday",
+    "pillars": [
+      {
+        "id": "educacion",
+        "name": "Educación",
+        "percentage": 40,
+        "default_format": "Carrusel 4:5",
+        "objective": "Posicionar autoridad y educar con frameworks accionables",
+        "color": "#6366F1"
+      },
+      {
+        "id": "atraccion",
+        "name": "Atracción",
+        "percentage": 25,
+        "default_format": "Reel",
+        "objective": "Alcanzar nuevas audiencias con ganchos de alto impacto",
+        "color": "#3B82F6"
+      },
+      {
+        "id": "conexion",
+        "name": "Conexión",
+        "percentage": 20,
+        "default_format": "Stories",
+        "objective": "Construir confianza, cercanía y prueba social",
+        "color": "#A855F7"
+      },
+      {
+        "id": "oferta",
+        "name": "Oferta",
+        "percentage": 15,
+        "default_format": "Reel",
+        "objective": "Convertir audiencia en leads y clientes mediante DM",
+        "color": "#10B981"
+      }
+    ]
+  },
+  "visual_brand_kit": {
+    "colors": {
+      "primary": "#1b263b",
+      "secondary": "#1B263B",
+      "accent": "#00A8E8",
+      "background": "#0B0F19",
+      "text": "#FFFFFF"
+    },
+    "typography": {
+      "headings": "JetBrains Mono",
+      "body": "Inter"
+    }
+  },
+  "knowledge_base": {
+    "key_topics": [
+      "Sabermetría moderna explicada (WPA, oWAR, fWAR, RE24, wRC+, FIP)",
+      "Pipelines de datos deportivos con Python, DuckDB y SQL",
+      "Agentes de IA, automatizaciones y entrega vía Telegram",
+      "Auditorías, simulaciones Monte Carlo y béisbol invernal (LVBP y Caribe)"
+    ],
+    "raw_knowledge_notes": ""
+  }
+}

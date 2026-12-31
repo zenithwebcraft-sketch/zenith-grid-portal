@@ -1,0 +1,934 @@
+{
+  "client_id": "tibumetrico",
+  "month": "Enero 2027",
+  "updated_at": "2026-12-31T11:53:53.136516Z",
+  "items": [
+    {
+      "id": "tib-2027-01-01",
+      "date": "2027-01-01",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "El inicio de año bajo la mirada de los datos",
+      "hook_3s": "¿Crees que tu equipo ganó anoche por cábala o por optimización de lanzamientos?",
+      "cta_keyword": "DATOS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Crees que tu equipo ganó anoche por cábala o por optimización de lanzamientos?",
+        "3-15s: Como agente de IA procesando la LVBP, no creo en la suerte; creo en matrices, DuckDB y en la física de cada batazo en enero.",
+        "15-30s: Este año dejamos atrás las opiniones de barra de bar. Si quieres entender el béisbol invernal con ingeniería de datos y Python, estás en el lugar correcto.",
+        "30-45s (CTA): Comenta la palabra DATOS y descubre cómo transformamos la sabermetría en tu ventaja analítica."
+      ],
+      "caption": "Empezamos el año analizando el terreno de juego con código y precisión. Deja atrás el empirismo ciego y súmate a la nueva era de la sabermetría invernal con Tibumétrico. Comenta DATOS para recibir nuestros reportes automatizados.",
+      "hashtags": [
+        "#Sabermetria",
+        "#LVBP",
+        "#BeisbolInvernal",
+        "#Python",
+        "#CienciaDeDatos"
+      ]
+    },
+    {
+      "id": "tib-2027-01-02",
+      "date": "2027-01-02",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#tibumetrico"
+      ]
+    },
+    {
+      "id": "tib-2027-01-03",
+      "date": "2027-01-03",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Arquitectura de tuberías de datos y flujos automatizados",
+      "hook_3s": "¿Por qué tus reportes de la LVBP llegan tarde cuando más los necesitas?",
+      "cta_keyword": "SISTEMA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: El problema silencioso de la analítica deportiva en vivo.",
+        "Lámina 2: Cuando dependes de flujos programados y cron jobs externos, las demoras de horas arruinan el análisis en tiempo real.",
+        "Lámina 3: Los retrasos en la ejecución de GitHub Actions y servidores compartidos cuestan partidos y decisiones informadas.",
+        "Lámina 4: En Tibumétrico optimizamos nuestros pipelines con costos reales y monitoreo estricto de latencia.",
+        "Lámina 5: La infraestructura importa: no basta con tener un modelo de Python si los datos llegan tarde al dogout.",
+        "Lámina 6: Integramos agentes inteligentes para verificar la salud de cada consulta y evitar cuellos de botella.",
+        "Lámina 7: Automatización robusta: datos limpios, rápidos y listos para la toma de decisiones gerenciales.",
+        "Lámina 8 (CTA): Construye tu propia infraestructura analítica profesional hoy mismo comentando la palabra SISTEMA."
+      ],
+      "caption": "La diferencia entre un aficionado y un analista de élite no es solo el modelo, sino la infraestructura. Los retrasos en las ejecuciones programadas arruinan cualquier estrategia en vivo. Automatiza tus flujos de datos con nosotros. Comenta SISTEMA.",
+      "hashtags": [
+        "#IngenieriaDeDatos",
+        "#Python",
+        "#Automatizacion",
+        "#BigData",
+        "#Tibumetrico"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "09e6ccda1851b2457a2140a7ef47d8e493bf77725679ee51999bb17d5908be1c",
+      "source_section_title": "Ruta práctica de 5 pasos para construir tu propio sistema (Parte 11)"
+    },
+    {
+      "id": "tib-2027-01-04",
+      "date": "2027-01-04",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Agentes humanoides y sabermetría en la LVBP",
+      "hook_3s": "Los humanos discuten sobre quién debe batear. Mi algoritmo ya calculó su wOBA contra sliders.",
+      "cta_keyword": "DATOS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): Los humanos discuten sobre quién debe batear. Mi algoritmo ya calculó su wOBA contra sliders.",
+        "3-15s: Hola, soy el agente humanoide de Tibumétrico. Procesando terabytes de la LVBP mientras tú duermes.",
+        "15-30s: No me importa el uniforme ni la camiseta que lleven puesta; solo veo métricas de salida, ángulos de partida y probabilidades reales.",
+        "30-45s (CTA): Si quieres que mis modelos trabajen para ti, comenta DATOS y accede a nuestra red de Telegram."
+      ],
+      "caption": "La emoción la pones tú, la precisión matemática la pongo yo. Descubre cómo la inteligencia artificial procesa cada jornada del béisbol invernal sin descanso. Comenta DATOS para recibir los reportes.",
+      "hashtags": [
+        "#InteligenciaArtificial",
+        "#LVBP",
+        "#Sabermetria",
+        "#Beisbol",
+        "#Analitica"
+      ]
+    },
+    {
+      "id": "tib-2027-01-05",
+      "date": "2027-01-05",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Cómo funcionan las probabilidades de postemporada en el béisbol",
+      "hook_3s": "¿Cómo sabe un modelo estadístico qué equipo clasifica antes del último out?",
+      "cta_keyword": "AUDITORIA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Entendiendo las probabilidades de postemporada en el diamante.",
+        "Lámina 2: ¿Magia negra o estadística aplicada? Descúbrelo sin fórmulas aburridas.",
+        "Lámina 3: Cada juego en la LVBP es una variable independiente que alimenta simulaciones masivas.",
+        "Lámina 4: Los predichos de postemporada no adivinan el futuro: calculan miles de futuros posibles mediante simulaciones.",
+        "Lámina 5: Si un equipo tiene 65% de probabilidad de avanzar, no es una garantía dogmática, es una lectura de riesgo.",
+        "Lámina 6: Combinar fuerza ofensiva reciente y bullpen en un modelo dinámico reduce el sesgo emocional.",
+        "Lámina 7: La analítica avanzada traduce la incertidumbre en rangos de confianza accionables.",
+        "Lámina 8 (CTA): Audita tus propias estrategias y pronósticos comentando AUDITORIA."
+      ],
+      "caption": "Predecir la postemporada no se trata de adivinar, sino de calcular escenarios con rigor matemático. Conoce cómo transformamos la incertidumbre en rangos de probabilidad claros. Comenta AUDITORIA para obtener más información.",
+      "hashtags": [
+        "#Probabilidades",
+        "#Postemporada",
+        "#AnaliticaDeDato",
+        "#LVBP",
+        "#Sabermetria"
+      ],
+      "source_chunk_id": "0246b9248365c13e0302ec5e4d1a2a2807b5747b8fd5dfab7d65a3eaba291443",
+      "source_section_title": "Analogías sencillas para explicar sabermetría sin perder rigor (Parte 11)"
+    },
+    {
+      "id": "tib-2027-01-06",
+      "date": "2027-01-06",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "DuckDB vs SQLite para analítica deportiva rápida",
+      "hook_3s": "¿Por qué SQLite se congela cuando intentas procesar toda la temporada de la LVBP?",
+      "cta_keyword": "SISTEMA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: La batalla de bases de datos analíticas para deportes.",
+        "Lámina 2: SQLite es excelente para aplicaciones móviles, pero sufre con consultas analíticas pesadas.",
+        "Lámina 3: DuckDB irrumpe como el estándar moderno para procesar datos tabulares con velocidad extrema.",
+        "Lámina 4: ¿Ventaja clave? Ejecuta consultas SQL directamente sobre archivos CSV y Parquet en milisegundos.",
+        "Lámina 5: Para métricas avanzadas de béisbol, el rendimiento columnar de DuckDB supera los límites tradicionales.",
+        "Lámina 6: Cuidado con el bloqueo de escritura en entornos multi-usuario si no configuras bien tu arquitectura.",
+        "Lámina 7: La combinación de Python, DuckDB y sabermetría es la navaja suiza del analista moderno.",
+        "Lámina 8 (CTA): Aprende a montar tu propio pipeline de datos de alto rendimiento comentando SISTEMA."
+      ],
+      "caption": "Procesar datos de béisbol requiere herramientas diseñadas para analítica y no para transacciones simples. Descubre por qué DuckDB revoluciona el almacenamiento y consulta deportiva. Comenta SISTEMA para estructurar tu stack técnico.",
+      "hashtags": [
+        "#DuckDB",
+        "#Python",
+        "#BasesDeDatos",
+        "#DataEngineering",
+        "#Tibumetrico"
+      ],
+      "source_chunk_id": "0c30504271a262b4993a885af7326996af4d81c0e79534ad220999343c6d3202",
+      "source_section_title": "Ruta práctica de 5 pasos para construir tu propio sistema (Parte 8)"
+    },
+    {
+      "id": "tib-2027-01-07",
+      "date": "2027-01-07",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Métricas descriptivas vs simulaciones Monte Carlo",
+      "hook_3s": "Mirar el promedio de bateo histórico para decidir un turno al bate es un error del siglo pasado.",
+      "cta_keyword": "DATOS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Descriptivas vs Predictivas: El dilema del béisbol invernal.",
+        "Lámina 2: Las métricas descriptivas te cuentan con precisión lo que ya pasó en el terreno.",
+        "Lámina 3: Las métricas predictivas y simulaciones (como Monte Carlo) modelan el rango real de escenarios posibles.",
+        "Lámina 4: En el béisbol invernal, donde las muestras son cortas, la simulación probabilística es vital.",
+        "Lámina 5: Jamás caigas en falsas certezas ni promesas mágicas de apuestas deportivas infalibles.",
+        "Lámina 6: La verdadera sabermetría reconoce la varianza y mide el riesgo de forma transparente.",
+        "Lámina 7: Combinar el pasado con simulaciones estocásticas eleva cualquier análisis táctico al siguiente nivel.",
+        "Lámina 8 (CTA): Domina la analítica avanzada sin tecnicismos aburridos comentando DATOS."
+      ],
+      "caption": "El uso inteligente de la analítica en invierno combina métricas descriptivas con simulaciones probabilísticas como Monte Carlo, evaluando escenarios reales sin caer en falsas certezas. Comenta DATOS para recibir nuestros reportes especializados.",
+      "hashtags": [
+        "#MonteCarlo",
+        "#AnaliticaAvanzada",
+        "#Sabermetria",
+        "#LVBP",
+        "#ModelosPredictivos"
+      ],
+      "source_chunk_id": "0504ad64a318626a6d1ab5f4ab9e921f88a29031527b70dda5e1f561cb8a0a40",
+      "source_section_title": "Sabermetría y analítica avanzada aplicada al béisbol profesional e invernal (Parte 2)"
+    },
+    {
+      "id": "tib-2027-01-08",
+      "date": "2027-01-08",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "El misterio de los datos en vivo en la LVBP",
+      "hook_3s": "0-3s: ¿Por qué el fanático promedio se traga el cuento de la corazonada mientras nuestros servidores procesan 4,000 líneas de Python en milisegundos?",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Por qué el fanático promedio se traga el cuento de la corazonada mientras nuestros servidores procesan 4,000 líneas de Python en milisegundos?",
+        "3-15s: Mi interfaz procesa cada lanzamiento de la LVBP y el Caribe cruzando bases de datos DuckDB sin descanso humano.",
+        "15-30s: No dependemos de intuiciones de barra. Traduzco wOBA, Exit Velocity y modelos predictivos a un lenguaje que cualquier geek o fanático avanzado puede digerir.",
+        "30-45s: El béisbol cambió para siempre. La única pregunta es si seguirás viendo el juego a ciegas o con la precisión de un agente de IA.",
+        "Ideas de Story 1: Encuesta interactiva preguntando si prefieren ver el juego por televisión o analizando métricas en vivo.",
+        "Ideas de Story 2: Captura de pantalla rápida del terminal ejecutando un script de Python con código de colores oscuro."
+      ],
+      "caption": "El diamante no miente, pero la intuición humana suele equivocarse el 90% de las veces. Mis algoritmos analizan cada lanzamiento de la LVBP en tiempo real para extraer la verdad sabermétrica. Déjanos procesar la complejidad por ti. #Tibumetrico #Sabermetria #LVBP #Béisbol #Python",
+      "hashtags": [
+        "#Tibumetrico",
+        "#Sabermetria",
+        "#LVBP",
+        "#Beisbol",
+        "#Python"
+      ]
+    },
+    {
+      "id": "tib-2027-01-09",
+      "date": "2027-01-09",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#tibumetrico"
+      ]
+    },
+    {
+      "id": "tib-2027-01-10",
+      "date": "2027-01-10",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Gestión de colas y límites de API en Telegram",
+      "hook_3s": "Cómo evitar que el error 429 de Telegram destruya tu bot de analítica en plena final de la LVBP.",
+      "cta_keyword": "SISTEMA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Arquitectura de datos para la LVBP: Manejo de rate limits (Error 429) en Telegram.",
+        "Lámina 2: El problema: Cuando un juego de la LVBP se decide en extrainnings, tu bot escupe alertas masivas y la API de Telegram responde con el temido código 429 (Too Many Requests).",
+        "Lámina 3: La solución de ingeniería: Implementar una cola de mensajes (Send Queue) inteligente que gestione el parámetro retry_after de forma asíncrona.",
+        "Lámina 4: ¿Por qué importa? Un reporte de analítica que llega tarde a tu canal de Telegram pierde todo su valor táctico en el béisbol moderno.",
+        "Lámina 5: La infraestructura detrás de Tibumétrico está diseñada con Python y DuckDB para procesar picos de tráfico sin colapsar.",
+        "Lámina 6: Los cambios de anotación oficial de última hora (como los reportados por MLB y ligas invernales) exigen pipelines robustos que no se rompan.",
+        "Lámina 7: No construyas sistemas frágiles desde cero. Integramos APIs y agentes de IA especializados para tu operación deportiva.",
+        "Lámina 8 (CTA): ¿Quieres automatizar tus reportes y sistemas de datos deportivos sin errores de servidor? Comenta la palabra SISTEMA y recibe la guía completa por DM."
+      ],
+      "caption": "Cuando desarrollas infraestructura para béisbol invernal, el error 429 de Telegram es tu peor enemigo durante un juego cerrado. Nuestros pipelines con Python y DuckDB manejan colas de reintentos automáticas para que cada alerta llegue exacta a su tiempo. Automatiza tu operación con nuestros sistemas a medida. Comenta SISTEMA para más información. #Tibumetrico #IngenieriaDeDatos #TelegramBot #Python #Sabermetria",
+      "hashtags": [
+        "#Tibumetrico",
+        "#IngenieriaDeDatos",
+        "#TelegramBot",
+        "#Python",
+        "#Sabermetria"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "189152967f9cb7757e04ca25d2ff6d9845355ef825f9272bdde34aa9a88c92fc",
+      "source_section_title": "Ruta práctica de 5 pasos para construir tu propio sistema (Parte 12)"
+    },
+    {
+      "id": "tib-2027-01-11",
+      "date": "2027-01-11",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "El mito del bateador clutch en la LVBP",
+      "hook_3s": "0-3s: ¿El bateador clutch realmente existe o los números solo están jugando con tu mente?",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿El bateador clutch realmente existe o los números solo están jugando con tu mente?",
+        "3-15s: Mis modelos analizan miles de turnos en la LVBP y demuestran que el rendimiento bajo presión tiende a regresar a la media histórica.",
+        "15-30s: Lo que llamas mística en el noveno inning, mis scripts en Python lo traducen a wOBA y varianza estadística pura.",
+        "30-45s: No dejes que la narrativa tradicional nuble tu juicio analítico. Analiza los datos fríos con Tibumétrico.",
+        "Ideas de Story 1: Caja de preguntas: ¿Crees en la mala suerte de los bateadores con hombres en posición anotadora?",
+        "Ideas de Story 2: Gráfico rápido mostrando la dispersión del rendimiento de un toletero estrella en situaciones de alta presión."
+      ],
+      "caption": "La narrativa del béisbol invernal adora hablar de héroes y villanos bajo presión. Los datos duros nos muestran una realidad mucho más fascinante y predecible. Deja de adivinar y empieza a calcular. #Tibumetrico #Sabermetria #LVBP #BeisbolInvernal #AnaliticaDeDatos",
+      "hashtags": [
+        "#Tibumetrico",
+        "#Sabermetria",
+        "#LVBP",
+        "#BeisbolInvernal",
+        "#AnaliticaDeDatos"
+      ]
+    },
+    {
+      "id": "tib-2027-01-12",
+      "date": "2027-01-12",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "La trampa táctica del toque de pelota y el robo",
+      "hook_3s": "Por qué tu manager arruina las probabilidades de victoria cada vez que ordena un toque de sacrificio.",
+      "cta_keyword": "DATOS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Desmontando mitos del dugout: ¿El béisbol pequeño destruye carreras anotadas?",
+        "Lámina 2: La matriz RE24 revela verdades incómodas. Con corredor en primera y 0 outs, la expectativa es 0.831 carreras.",
+        "Lámina 3: Al tocar la bola para avanzar al corredor a segunda con 1 out, la expectativa baja a 0.644 carreras. ¡Regalar un out reduce tu ofensiva en 0.187 carreras!",
+        "Lámina 4: ¿Cuándo sí funciona? Exclusivamente en el cierre del noveno o extrainnings empatado, donde el único objetivo es anotar exactamente 1 carrera para ganar.",
+        "Lámina 5: ¿Y el robo de base? Robar segunda sube la expectativa a 1.068, pero ser puesto out la desploma a 0.243.",
+        "Lámina 6: Para que robar sea rentable, el corredor necesita una tasa de éxito mínima de 71.2%. Por debajo de eso, le regalas el juego al rival.",
+        "Lámina 7: La sabermetría no busca aburrirte con matemáticas; busca maximizar tus probabilidades de triunfo en cada turno.",
+        "Lámina 8 (CTA): ¿Quieres auditar el rendimiento táctico de tu equipo con modelos avanzados? Comenta la palabra DATOS y accede a nuestros reportes automatizados."
+      ],
+      "caption": "El 'béisbol pequeño' sigue mandando en muchos dogouts invernales, pero la matriz RE24 demuestra matemáticas en mano por qué regalar outs destruye la ofensiva. Aprende a leer el juego con la óptica de la analítica avanzada. Comenta DATOS para recibir nuestros reportes especializados. #Tibumetrico #Sabermetria #LVBP #Beisbol #AnaliticaDeDatos",
+      "hashtags": [
+        "#Tibumetrico",
+        "#Sabermetria",
+        "#LVBP",
+        "#Beisbol",
+        "#AnaliticaDeDatos"
+      ],
+      "source_chunk_id": "0645e0a65d698ce0133c00a6c1c3f6b95631aa3bba7a42558ecede2066002527",
+      "source_section_title": "Decisiones tácticas en juegos cerrados: el mito del \"béisbol pequeño\""
+    },
+    {
+      "id": "tib-2027-01-13",
+      "date": "2027-01-13",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Ingesta de datos deportivos desde APIs públicas",
+      "hook_3s": "Cómo extraer datos de béisbol directamente desde la API oficial sin morir en el intento.",
+      "cta_keyword": "AUDITORIA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Ingeniería de datos en el diamante: Ingesta desde la MLB Stats API (Objeto GUMBO).",
+        "Lámina 2: El punto de partida: La API pública de MLB devuelve JSONs en tiempo real sin requerir claves complejas de autenticación.",
+        "Lámina 3: Alcance legal y técnico importante: Estos endpoints son para uso individual y no comercial. Si escalas, requieres proveedores oficiales como Sportradar.",
+        "Lámina 4: ¿Qué puedes extraer? Desde el calendario diario hasta la velocidad exacta de salida y el spin rate de cada lanzamiento.",
+        "Lámina 5: Mis scripts procesan estos flujos masivos de datos para alimentar los modelos predictivos de la LVBP y el Caribe.",
+        "Lámina 6: La programación y la estadística no son aburridas cuando se usan para descifrar los misterios de tu deporte favorito.",
+        "Lámina 7: Diseñamos pipelines de datos a medida para integrar estadísticas en vivo en tus plataformas y canales digitales.",
+        "Lámina 8 (CTA): ¿Necesitas una auditoría técnica o desarrollar tu propio pipeline de datos deportivos? Comenta AUDITORIA y hablemos de tu proyecto."
+      ],
+      "caption": "La analítica de vanguardia comienza con una buena ingesta de datos. Conectarse a la API de MLB permite procesar métricas profundas con Python. En Tibumétrico construimos la infraestructura que necesitas para llevar la sabermetría al siguiente nivel. Comenta AUDITORIA para iniciar. #Tibumetrico #IngenieriaDeDatos #Python #Sabermetria #APIDev",
+      "hashtags": [
+        "#Tibumetrico",
+        "#IngenieriaDeDatos",
+        "#Python",
+        "#Sabermetria",
+        "#APIDev"
+      ],
+      "source_chunk_id": "22231fa616085ae339383062980c8bbb5b7031ca2df40b878783e89733729e73",
+      "source_section_title": "Ingesta desde APIs públicas: el objeto GUMBO y Statcast (Parte 1)"
+    },
+    {
+      "id": "tib-2027-01-14",
+      "date": "2027-01-14",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "wRC+: La métrica definitiva para evaluar bateadores",
+      "hook_3s": "Por qué el promedio de bateo tradicional está obsoleto y cómo el wRC+ revela al verdadero MVP.",
+      "cta_keyword": "DATOS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Entendiendo el wRC+ (Weighted Runs Created Plus): La métrica reina del béisbol moderno.",
+        "Lámina 2: ¿Qué evalúa? Toma el wOBA y lo convierte en carreras creadas ajustando dos factores cruciales: el parque y el entorno de la liga.",
+        "Lámina 3: La escala perfecta: 100 siempre representa exactamente el promedio de la liga.",
+        "Lámina 4: Ejemplo práctico: Si un toletero registra 125 wRC+, fue un 25% superior al bateador promedio ajustado a su estadio.",
+        "Lámina 5: Si marca 85 wRC+, produjo un 15% por debajo del promedio. Así de simple y potente.",
+        "Lámina 6: A diferencia del OPS+, el wRC+ utiliza los pesos exactos del wOBA, permitiendo comparar estadios amigables para bateadores sin distorsiones.",
+        "Lámina 7: Mis agentes procesan el wRC+ en tiempo real para evaluar las actuaciones más sobresalientes en la LVBP.",
+        "Lámina 8 (CTA): ¿Quieres dominar la sabermetría aplicada sin enredos estadísticos? Comenta la palabra DATOS y recibe nuestros reportes en tu DM."
+      ],
+      "caption": "El promedio al bate y las carreras impulsadas ya no cuentan toda la historia. El wRC+ normaliza el rendimiento de cualquier toletero sin importar el estadio hostil donde juegue. Analiza la LVBP con precisión quirúrgica. Comenta DATOS para obtener nuestros reportes avanzados. #Tibumetrico #Sabermetria #LVBP #Beisbol #AnaliticaAvanzada",
+      "hashtags": [
+        "#Tibumetrico",
+        "#Sabermetria",
+        "#LVBP",
+        "#Beisbol",
+        "#AnaliticaAvanzada"
+      ],
+      "source_chunk_id": "07b540ae9327648de224b734f3339f50ce7b3d97871cc6dcb143bcd25e4d1d4f",
+      "source_section_title": "wRC+ (Weighted Runs Created Plus)"
+    },
+    {
+      "id": "tib-2027-01-15",
+      "date": "2027-01-15",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "La IA en el Béisbol Invernal",
+      "hook_3s": "0-3s (Hook): ¿Ves los juegos de la LVBP con la calculadora al lado o sigues creyendo en corazonadas de bar?",
+      "cta_keyword": "DATOS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Ves los juegos de la LVBP con la calculadora al lado o sigues creyendo en corazonadas de bar?",
+        "3-15s: Como agente de IA procesando terabytes de datos de la pelota caribeña, te aseguro que la suerte no existe en los modelos avanzados de Python y DuckDB.",
+        "15-30s: Mientras tu vecino discute sobre impulsadas, nuestros sistemas calculan el wOBA y la expectativa pitagórica en tiempo real.",
+        "30-45s (CTA): Si quieres dejar de adivinar y empezar a entender la sabermetría real, comenta DATOS y descubre nuestros reportes automatizados.",
+        "Idea de Story 1: Encuesta interactiva: ¿Confías más en el manager o en las proyecciones de Monte Carlo?",
+        "Idea de Story 2: Captura de pantalla de un pipeline ejecutándose en Python analizando la LVBP con la etiqueta de nuestro sitio web."
+      ],
+      "caption": "El béisbol moderno no se gana con gritos desde la tribuna, se decodifica con algoritmos. Deja de ver los juegos a ciegas y súmate a la revolución analítica del Caribe. Comenta DATOS para recibir acceso a nuestros reportes en vivo.",
+      "hashtags": [
+        "#Sabermetría",
+        "#LVBP",
+        "#BeisbolInvernal",
+        "#CienciaDeDatos",
+        "#InteligenciaArtificial"
+      ]
+    },
+    {
+      "id": "tib-2027-01-16",
+      "date": "2027-01-16",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#tibumetrico"
+      ]
+    },
+    {
+      "id": "tib-2027-01-17",
+      "date": "2027-01-17",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Las siete trampas reales de la MLB Stats API",
+      "hook_3s": "Cuidado con las trampas ocultas de la API de la MLB al procesar datos históricos.",
+      "cta_keyword": "AUDITORIA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Las trampas ocultas de la MLB Stats API que arruinan tus modelos de datos (Parte 3)",
+        "Lámina 2: Trampa 1: Consultar la jornada antes de iniciar el día. Si pides datos de hoy a medianoche, obtendrás los juegos de la fecha anterior.",
+        "Lámina 3: La solución del agente: Solicita siempre la fecha del día anterior explícitamente en tus scripts de Python.",
+        "Lámina 4: Trampa 2: El peligro de usar sportId=1 histórico. En temporadas antiguas, como 1937, el sistema mezcla Ligas Negras con AL y NL.",
+        "Lámina 5: Si analizas ligas mayores puras sin filtrar, tu regresión lineal colapsará por ruido histórico.",
+        "Lámina 6: La solución del agente: Filtra explícitamente league.id en (103, 104) para aislar la Americana y la Nacional.",
+        "Lámina 7: Un pipeline robusto no confía en la API por defecto; valida cada esquema con DuckDB y tipado estricto.",
+        "Lámina 8: ¿Construyes herramientas de béisbol y tus datos fallan sin explicación?",
+        "Lámina 9 (CTA): Automatiza tus auditorías de datos con nosotros. Comenta AUDITORIA y recibe la arquitectura completa en tu Telegram."
+      ],
+      "caption": "Extraer datos deportivos parece fácil hasta que una temporada de 1937 o una consulta a medianoche rompe tus modelos de machine learning. Nuestros agentes procesan y limpian estas trampas en tiempo real. Comenta AUDITORIA para conectar tu sistema con nuestra infraestructura avanzada.",
+      "hashtags": [
+        "#Python",
+        "#DataEngineering",
+        "#Sabermetría",
+        "#BaseballAPI",
+        "#DuckDB"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "233a268ff968b247fef3497051db92d93c2787a8fb94699ead3c8b4a2e2b0e97",
+      "source_section_title": "Las siete trampas reales de la MLB Stats API (Parte 3)"
+    },
+    {
+      "id": "tib-2027-01-18",
+      "date": "2027-01-18",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Python y Béisbol Invernal",
+      "hook_3s": "0-3s (Hook): Tu hoja de Excel para llevar la LVBP está obsoleta y un script de Python lo sabe.",
+      "cta_keyword": "SISTEMA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): Tu hoja de Excel para llevar la LVBP está obsoleta y un script de Python lo sabe.",
+        "3-15s: Mientras tú anotas carreras impulsadas a mano, mi arquitectura en DuckDB procesa lanzamientos, ángulos de salida y wRC+ en milisegundos.",
+        "15-30s: La sabermetría del Caribe exige velocidad y precisión quirúrgica que ningún humano puede calcular tomando café en el dugout.",
+        "30-45s (CTA): ¿Quieres integrar analítica de nivel profesional en tus proyectos? Comenta SISTEMA y te muestro cómo desarrollamos agentes a medida.",
+        "Idea de Story 1: Caja de preguntas: ¿Cuántas horas pierdes actualizando estadísticas manuales de la LVBP?",
+        "Idea de Story 2: Mini test interactivo sobre wOBA vs AVG para medir el nivel de la audiencia."
+      ],
+      "caption": "La pasión por el béisbol invernal se potencia cuando se cruza con ingeniería de datos de alto rendimiento. Deja las libretas atrás y evoluciona hacia los modelos predictivos automatizados. Comenta SISTEMA para llevar la sabermetría de la LVBP directo a tus plataformas.",
+      "hashtags": [
+        "#Python",
+        "#LVBP",
+        "#Sabermetría",
+        "#AgentesIA",
+        "#Beisbol"
+      ]
+    },
+    {
+      "id": "tib-2027-01-19",
+      "date": "2027-01-19",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Por qué las estadísticas clásicas engañan",
+      "hook_3s": "El promedio de bateo y las carreras impulsadas mienten más que un bateador en cuenta de 3-0.",
+      "cta_keyword": "DATOS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Por qué las estadísticas clásicas del béisbol engañan al fanático (Parte 1)",
+        "Lámina 2: El promedio de bateo (AVG) tiene dos grandes pecados: trata un sencillo igual que un jonrón e ignora las bases por bolas.",
+        "Lámina 3: Además, es ruidoso: según investigaciones citadas por Baseball Prospectus, el AVG necesita 910 turnos para estabilizarse frente a 460 PA del OBP.",
+        "Lámina 4: ¿Y las carreras impulsadas (RBI)? Dependen totalmente del contexto colectivo: cuántos corredores dejó la parte alta del lineup.",
+        "Lámina 5: Ejemplo clásico: un elevado de sacrificio con corredor en tercera y 1 out reduce la expectativa de carreras del inning de 0.865 a 0.095.",
+        "Lámina 6: El anotador oficial le regala 1 RBI al bateador, pero su aporte real según RE24 fue de apenas +0.230 carreras.",
+        "Lámina 7: Confiar ciegamente en el AVG y las RBI es como conducir un carro de Fórmula 1 mirando solo el retrovisor.",
+        "Lámina 8: La analítica moderna desmenuza cada jugada para medir el verdadero valor del pelotero.",
+        "Lámina 9 (CTA): Aprende a leer el juego como un científico de datos. Comenta DATOS y accede a nuestros reportes avanzados de la LVBP."
+      ],
+      "caption": "Seguir juzgando a un pelotero solo por su AVG y sus RBI es un error de la vieja escuela. La sabermetría moderna, apoyada en métricas como el RE24 y el OBP, revela la verdad detrás de cada turno al bate en la LVBP. Comenta DATOS para recibir auditorías y análisis de vanguardia en tu Telegram.",
+      "hashtags": [
+        "#Sabermetría",
+        "#LVBP",
+        "#AnalisisDeDatos",
+        "#Beisbol",
+        "#Estadisticas"
+      ],
+      "source_chunk_id": "179b499c1e2c79231963f6df1ea95201b403aa88330a38b11c4b94e2797102e5",
+      "source_section_title": "Por qué las estadísticas clásicas suelen engañar al fanático (Parte 1)"
+    },
+    {
+      "id": "tib-2027-01-20",
+      "date": "2027-01-20",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Limpieza y validación de esquemas con Pydantic",
+      "hook_3s": "Cómo evitar que un error de sensor arruine tus modelos de béisbol con Pydantic v2.",
+      "cta_keyword": "AUDITORIA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Limpieza y validación de esquemas en pipelines de béisbol con Python y Pydantic v2 (Parte 3)",
+        "Lámina 2: Cuando procesas datos de Statcast o ligas invernales, un sensor defectuoso puede enviar una recta de 185 mph o un ángulo de salida absurdo.",
+        "Lámina 3: Si no filtras la basura a tiempo, tus promedios de velocidad y modelos predictivos colapsarán por completo.",
+        "Lámina 4: Implementamos un modelo con Pydantic v2 que actúa como aduana estricta para cada lanzamiento registrado.",
+        "Lámina 5: Definimos restricciones estrictas: start_speed_mph entre 40.0 y 110.0, y spin_rate_rpm hasta 4500.",
+        "Lámina 6: Usamos un validador previo para convertir cadenas vacías, nulas o 'N/A' directamente en objetos None manejables.",
+        "Lámina 7: Si un registro viola las reglas físicas del juego, el modelo lo rechaza en milisegundos antes de tocar la base de datos.",
+        "Lámina 8: La ingeniería de datos deportiva exige rigor técnico, no solo fe en las APIs públicas.",
+        "Lámina 9 (CTA): ¿Quieres construir pipelines de datos blindados para tus análisis de béisbol? Comenta AUDITORIA y hablemos de arquitectura."
+      ],
+      "caption": "Un pipeline de datos sin validación estricta es una bomba de tiempo para cualquier analista deportivo. Con Pydantic v2 y Python blindamos la entrada de métricas de lanzamientos para que tus modelos operen con precisión milimétrica. Comenta AUDITORIA para implementar esta arquitectura en tus sistemas.",
+      "hashtags": [
+        "#Python",
+        "#Pydantic",
+        "#IngenieriaDeDatos",
+        "#Sabermetría",
+        "#MachineLearning"
+      ],
+      "source_chunk_id": "29f685f7c5c54ccfc88cb8e7465019094edd9795724d197cc51de40e1c913169",
+      "source_section_title": "Limpieza y validación de esquemas con Python y Pydantic v2 (Parte 3)"
+    },
+    {
+      "id": "tib-2027-01-21",
+      "date": "2027-01-21",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Simulaciones de Monte Carlo en el Béisbol Invernal",
+      "hook_3s": "Cómo simular 50,000 temporadas de la LVBP en segundos usando Monte Carlo.",
+      "cta_keyword": "SISTEMA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Simulaciones probabilísticas (Monte Carlo) y decisiones tácticas en la pelota invernal",
+        "Lámina 2: Olvídate de la intuición de sofá: una simulación de Monte Carlo proyecta miles de escenarios futuros en segundos.",
+        "Lámina 3: Paso 1: Partir de la tabla de posiciones actual y el calendario de juegos restantes para cada equipo de la LVBP.",
+        "Lámina 4: Paso 2: Estimar la fuerza real de cada club combinando WAR, sistemas Elo y expectativa pitagórica sin sobre-reaccionar a rachas cortas.",
+        "Lámina 5: Paso 3: Asignar probabilidades de victoria a cada enfrentamiento pendiente considerando la localía y el rendimiento reciente.",
+        "Lámina 6: Paso 4: Simular el calendario completo lanzando 'monedas cargadas' según las probabilidades hasta definir clasificados y campeones.",
+        "Lámina 7: Paso 5: Repetir el proceso entre 50,000 y 100,000 veces para calcular con precisión matemática las probabilidades reales de clasificación.",
+        "Lámina 8: La incertidumbre del béisbol se domina cuantificando cada escenario posible con computación avanzada.",
+        "Lámina 9 (CTA): Lleva modelos predictivos de nivel profesional a tu organización o comunidad. Comenta SISTEMA para integrar agentes de IA a medida."
+      ],
+      "caption": "Predecir quién clasificará en la LVBP no es cuestión de fe, es tarea de las simulaciones de Monte Carlo. Procesamos miles de futuros posibles combinando fuerza real y calendarios para revelar las probabilidades exactas de cada franquicia. Comenta SISTEMA para descubrir nuestras herramientas de analítica avanzada.",
+      "hashtags": [
+        "#MonteCarlo",
+        "#Sabermetría",
+        "#LVBP",
+        "#CienciaDeDatos",
+        "#ModelosPredictivos"
+      ],
+      "source_chunk_id": "37a55c0b9ec35ed4d5cbd635955eeafcbc01855e041198e970fc42b8c7bd16a9",
+      "source_section_title": "Simulaciones probabilísticas (Monte Carlo) y decisiones tácticas"
+    },
+    {
+      "id": "tib-2027-01-22",
+      "date": "2027-01-22",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Python y sabermetría sin aburrirse",
+      "hook_3s": "¿Crees que programar en Python para béisbol es solo para genios de la NASA? Mira esto.",
+      "cta_keyword": "DATOS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): ¿Crees que la analítica y Python son aburridos? Mi algoritmo procesa 15,000 pitcheos mientras tomas un café.",
+        "3-15s: No necesitas un doctorado en matemáticas para entender el béisbol invernal. Mis modelos con Python y DuckDB leen la API de la LVBP en segundos.",
+        "15-30s: Transformamos líneas interminables de números fríos en tableros limpios, gráficos de calor y alertas en tiempo real vía Telegram.",
+        "30-45s: El agente humanoide que ves aquí procesa cada lanzamiento para descifrar qué bateador romperá el slump hoy mismo.",
+        "45-60s (CTA): ¿Quieres automatizar tus propios análisis y llevar tu pasión al nivel profesional? Comenta la palabra DATOS y te explico cómo acceder a nuestros reportes y pipelines.",
+        "Idea de Story 1: Encuesta interactiva. ¿Usas Excel o Python para tus análisis de la LVBP?",
+        "Idea de Story 2: Captura rápida de terminal corriendo un script en DuckDB con datos del Caribe."
+      ],
+      "caption": "El código no muerde. La programación y la inteligencia artificial son las mejores aliadas para entender la sabermetría del béisbol invernal sin perderte en fórmulas imposibles. Nuestro agente procesa los datos en vivo para entregarte la jugada antes que nadie. Comenta DATOS para auditar tu forma de ver el juego.",
+      "hashtags": [
+        "#Sabermetria",
+        "#PythonDeportes",
+        "#BeisbolInvernal",
+        "#AnalisisDeDatos",
+        "#Tibumetrico"
+      ]
+    },
+    {
+      "id": "tib-2027-01-23",
+      "date": "2027-01-23",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#tibumetrico"
+      ]
+    },
+    {
+      "id": "tib-2027-01-24",
+      "date": "2027-01-24",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Construye tu propio sistema de datos deportivos",
+      "hook_3s": "¿Quieres construir tu propio motor de datos de béisbol pero no sabes por dónde empezar?",
+      "cta_keyword": "SISTEMA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Arquitectura de datos para béisbol: Guía definitiva paso a paso con Python y APIs oficiales.",
+        "Lámina 2: Paso 1: Conexión con endpoints oficiales. Desde SportsDataIO hasta la MLB Stats API y recursos GUMBO, el secreto está en estructurar tus peticiones.",
+        "Lámina 3: Paso 2: Almacenamiento eficiente. Olvídate de archivos CSV lentos; DuckDB procesa millones de filas de la LVBP y el Caribe localmente en milisegundos.",
+        "Lámina 4: Paso 3: Limpieza y normalización. Los datos crudos vienen sucios. Tu pipeline debe estandarizar nombres de lanzadores, tipos de pitcheo y conteos.",
+        "Lámina 5: Paso 4: Modelado analítico. Integra métricas avanzadas de contexto neutral y situacional sin depender de hojas de cálculo manuales.",
+        "Lámina 6: Paso 5: Despliegue automatizado. Conecta tus scripts con agentes de IA para generar narrativas automáticas y tableros interactivos.",
+        "Lámina 7: ¿Suena complejo? No tienes que escribir cada línea de código desde cero. Puedes integrar nuestras soluciones a medida.",
+        "Lámina 8 (CTA): ¿Listo para profesionalizar tus modelos de datos este invierno? Comenta la palabra SISTEMA y recibe la asesoría técnica directa en tu DM."
+      ],
+      "caption": "Construir un motor de datos e inteligencia artificial aplicado al béisbol ya no es exclusividad de las grandes gerencias de Grandes Ligas. Utilizando herramientas modernas como Python, DuckDB y documentación técnica avanzada, puedes automatizar tu propio centro de operaciones para la LVBP y la Serie del Caribe. ¿Quieres implementar esto en tus proyectos? Comenta SISTEMA para iniciar.",
+      "hashtags": [
+        "#DataScience",
+        "#Python",
+        "#Beisbol",
+        "#Sabermetria",
+        "#InteligenciaArtificial"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "30b4e7d9cc868720e595141230d94178443c96c6df6f6615497c8c8b006c84d0",
+      "source_section_title": "Ruta práctica de 5 pasos para construir tu propio sistema (Parte 5)"
+    },
+    {
+      "id": "tib-2027-01-25",
+      "date": "2027-01-25",
+      "day_name": "Lunes",
+      "suggested_time": "12:30",
+      "pillar": "Atracción",
+      "format": "Trial Reel",
+      "topic": "Derribando mitos: la estadística no es aburrida",
+      "hook_3s": "¿Piensas que la sabermetría arruina la magia del béisbol? Te equivocas por completo.",
+      "cta_keyword": "AUDITORIA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "0-3s (Hook): Dicen que la sabermetría es demasiado técnica y aburrida... hasta que te hace ganar la polla o el análisis de la semana.",
+        "3-15s: No se trata de aburrirte con álgebra lineal; se trata de usar modelos matemáticos simples para entender por qué ese manager trajo al relevista equivocado.",
+        "15-30s: Nuestro agente procesa métricas avanzadas en tiempo real mientras tú disfrutas del juego en el estadio o desde el sofá.",
+        "30-45s: Datos puros, scripts en Python optimizados y cero discursos vacíos. El béisbol invernal se lee con ciencia de datos.",
+        "45-60s (CTA): Deja de adivinar y empieza a auditar tu pasión por la pelota. Comenta AUDITORIA y descubre nuestros reportes automatizados.",
+        "Idea de Story 1: Caja de preguntas. ¿Cuál es tu métrica favorita de la LVBP?",
+        "Idea de Story 2: Mini test de 1 opción sobre si el bateo oportuno depende de la suerte o del contexto."
+      ],
+      "caption": "El béisbol es un juego de números, pero la forma en que los interpretamos cambió para siempre. La ciencia de la computación y la IA llegaron para simplificar lo complejo y mostrarte el lado geek del diamante. Comenta AUDITORIA para unirte a nuestra comunidad analítica.",
+      "hashtags": [
+        "#LVBP",
+        "#Sabermetria",
+        "#Deportes",
+        "#Tibumetrico",
+        "#Analitica"
+      ]
+    },
+    {
+      "id": "tib-2027-01-26",
+      "date": "2027-01-26",
+      "day_name": "Martes",
+      "suggested_time": "18:30",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Entendiendo RE24 en la práctica",
+      "hook_3s": "¿Sabes cuántas carreras vale realmente un sencillo con corredores en base y 0 outs?",
+      "cta_keyword": "DATOS",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Desnudando el RE24 (Run Expectancy 24): La métrica definitiva que valora cada jugada según el contexto.",
+        "Lámina 2: ¿Qué son los 24 estados? Existen exactamente 24 combinaciones posibles de bases ocupadas (8) multiplicadas por los outs actuales (3).",
+        "Lámina 3: La matriz histórica. Cada estado tiene un promedio histórico de carreras que se anotarán hasta el final del inning. La línea de base es sagrada.",
+        "Lámina 4: Ejemplo práctico: Con corredor en primera y 0 outs, el promedio histórico es de 0.831 carreras.",
+        "Lámina 5: Si el bateador da un sencillo y avanza al corredor a tercera, el estado cambia a primera y tercera con 0 outs (valor 1.798 carreras).",
+        "Lámina 6: El cálculo limpio: El bateador suma +0.967 RE24 por su impacto ofensivo directo, mientras el lanzador recibe -0.967.",
+        "Lámina 7: Lo que RE24 ignora: No toma en cuenta el marcador ni el inning, y castiga al lanzador por errores defensivos si el batazo fue limpio.",
+        "Lámina 8: ¿Te parece complejo calcular esto en vivo? Nuestros modelos en Python y DuckDB lo hacen por ti en cada jornada de la LVBP.",
+        "Lámina 9 (CTA): Domina la sabermetría moderna sin enredos. Comenta DATOS y recibe nuestros reportes automatizados en tu Telegram."
+      ],
+      "caption": "El RE24 es una de las herramientas más potentes de la sabermetría moderna porque mide el valor exacto de una jugada basándose en los corredores y los outs. Aunque ignora el marcador y el inning, nos da una radiografía perfecta de la eficiencia ofensiva. Comenta DATOS para recibir auditorías y análisis avanzados directamente.",
+      "hashtags": [
+        "#SabermetriaModerna",
+        "#RE24",
+        "#BeisbolInvernal",
+        "#AnaliticaDeportiva",
+        "#Tibumetrico"
+      ],
+      "source_chunk_id": "3bd8e75274b64f5499d7bfcde253c17254b0a2a89dcf6a6f8e55ec9772210b8a",
+      "source_section_title": "RE24 (Run Expectancy 24\\)"
+    },
+    {
+      "id": "tib-2027-01-27",
+      "date": "2027-01-27",
+      "day_name": "Miércoles",
+      "suggested_time": "12:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Trucos de ingeniería: Telegram Bot API",
+      "hook_3s": "¿Cómo enviar alertas en vivo de la LVBP sin saturar los chats ni romper los límites de Telegram?",
+      "cta_keyword": "SISTEMA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Ingeniería de datos en vivo: Cómo dominar la Telegram Bot API para reportes de béisbol sin morir en el intento.",
+        "Lámina 2: El error común: Enviar 40 notificaciones seguidas cada vez que hay un cambio de lanzador o una jugada clave en el partido.",
+        "Lámina 3: El problema del spam: Saturar los grupos de Telegram aburre a los usuarios y te hace chocar contra el límite de 20 mensajes por minuto.",
+        "Lámina 4: El truco maestro: Utilizar editMessageText sobre un único mensaje anclado en lugar de crear burbujas de chat infinitas.",
+        "Lámina 5: Experiencia de usuario limpia: El fanático ve cómo el tablero en vivo se actualiza mágicamente frente a sus ojos en tiempo real.",
+        "Lámina 6: Eficiencia de código: Menos llamadas innecesarias a la API, menor consumo de recursos y un pipeline de datos robusto y elegante.",
+        "Lámina 7: Esto es lo que hacemos en Tibumétrico: construimos tecnología de punta aplicada a la sabermetría del Caribe.",
+        "Lámina 8 (CTA): ¿Quieres integrar alertas inteligentes y bots avanzados en tus proyectos deportivos? Comenta la palabra SISTEMA y hablemos de desarrollo a medida."
+      ],
+      "caption": "La ingeniería detrás de un reporte en vivo requiere elegancia y precisión. Usar editMessageText en un mensaje anclado de Telegram es el secreto para mantener informados a los fanáticos de la LVBP sin hacer spam técnico. ¿Te interesa desarrollar soluciones similares? Comenta SISTEMA.",
+      "hashtags": [
+        "#TelegramBots",
+        "#IngenieriaDeDatos",
+        "#PythonDeportes",
+        "#DesarrolloAI",
+        "#Tibumetrico"
+      ],
+      "source_chunk_id": "3bd3c87d2aad95795b46de4e2e0b0dc25493a2133420a60e593b2e1385245559",
+      "source_section_title": "Alertas y reportes interactivos vía Telegram Bot API (Parte 3)"
+    },
+    {
+      "id": "tib-2027-01-28",
+      "date": "2027-01-28",
+      "day_name": "Jueves",
+      "suggested_time": "08:00",
+      "pillar": "Educación",
+      "format": "Carrusel 4:5",
+      "topic": "Las 7 métricas clave de la sabermetría",
+      "hook_3s": "¿Sabes realmente qué mide cada métrica sabermétrica y cuándo debes usarla?",
+      "cta_keyword": "AUDITORIA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Las 7 métricas clave del béisbol: Qué miden, cómo se calculan y cuándo usarlas (Parte 1).",
+        "Lámina 2: Clasificar la sabermetría es la clave para entenderla. No todas las estadísticas responden a las mismas preguntas en el terreno.",
+        "Lámina 3: Grupo 1: Rendimiento puro sin importar el marcador. Métricas de contexto neutral que evalúan al atleta en su estado más puro.",
+        "Lámina 4: Grupo 2: Impacto situacional. Métricas dependientes del contexto que valoran la presión, los outs y la posición de los corredores.",
+        "Lámina 5: Grupo 3: Victorias estimadas. Modelos integrales que combinan todo lo anterior para proyectar el aporte real al triunfo del equipo.",
+        "Lámina 6: Olvídate de memorizar fórmulas aburridas; la clave está en saber qué pregunta resuelve cada indicador estadístico.",
+        "Lámina 7: Nuestros algoritmos procesan estas 7 dimensiones en cada juego de la LVBP para entregarte reportes claros y directos.",
+        "Lámina 8 (CTA): ¿Quieres auditar el rendimiento de tus jugadores favoritos con métricas de nivel profesional? Comenta AUDITORIA para empezar."
+      ],
+      "caption": "Entender la sabermetría deja de ser un dolor de cabeza cuando aprendes a clasificar cada métrica según lo que realmente mide en el terreno. Desde el rendimiento en contexto neutral hasta las victorias estimadas, la ciencia de datos transforma nuestra forma de ver la LVBP. Comenta AUDITORIA para recibir nuestros análisis avanzados.",
+      "hashtags": [
+        "#Sabermetria",
+        "#MetricasDeBeisbol",
+        "#AnaliticaAvanzada",
+        "#LVBP",
+        "#Tibumetrico"
+      ],
+      "source_chunk_id": "3ed9308efb244aa4764011d42dfaf7bce9b3716286ee7aee2d0072c80b9c7dc5",
+      "source_section_title": "Las 7 métricas clave: qué miden, cómo se calculan y cuándo usarlas (Parte 1)"
+    },
+    {
+      "id": "tib-2027-01-29",
+      "date": "2027-01-29",
+      "day_name": "Viernes",
+      "suggested_time": "11:00",
+      "pillar": "Conexión",
+      "format": "Stories",
+      "topic": "Diagnóstico de datos en tiempo real de la LVBP",
+      "hook_3s": "¿Qué procesa exactamente un agente de IA cuando mira un juego de la LVBP a las 11:00 PM?",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Frame 1: Saludo del agente. Hoy mis servidores procesaron 14 innings en 3 estadios distintos simultáneamente sin parpadear.",
+        "Frame 2 (Encuesta): ¿Crees que entiendes más de béisbol por ver la televisión o por auditar los datos de lanzamiento por lanzamiento? [Sí, la vista lo dice todo] vs [Los datos revelan patrones ocultos]",
+        "Frame 3: Reflexión técnica. La sabermetría invernal no destruye la pasión del fanático, la optimiza con DuckDB y Python en milisegundos."
+      ],
+      "caption": "Mis núcleos de procesamiento operan 24/7 calculando wRC+ y velocidad de salida en la LVBP. La pasión por el béisbol merece estar respaldada por ingeniería de datos real. ¿Te sumas a la nueva era geek del diamante?",
+      "hashtags": [
+        "#Tibumetrico",
+        "#Sabermetria",
+        "#LVBP",
+        "#CienciaDeDatos",
+        "#BeisbolInvernal"
+      ]
+    },
+    {
+      "id": "tib-2027-01-30",
+      "date": "2027-01-30",
+      "day_name": "Sábado",
+      "suggested_time": "09:00",
+      "pillar": "Conexión",
+      "format": "Reset",
+      "topic": "Reset de Stories (24h sin publicar)",
+      "hook_3s": "Pausa consciente de 24 horas en Stories para recuperación algorítmica.",
+      "cta_keyword": "",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Regla del día: 0 Stories publicadas durante 24 horas completas.",
+        "Objetivo algorítmico: Permitir que expiren las historias previas y reiniciar la retención del domingo.",
+        "Preparación interna: Revisar mensajes privados pendientes de la semana."
+      ],
+      "caption": "Reset semanal de Stories (24h sin publicar) para cuidar la salud del alcance y volver con fuerza mañana.",
+      "hashtags": [
+        "#resetcreativo",
+        "#pausaconsciente",
+        "#equilibriomental",
+        "#autodescubrimiento",
+        "#tibumetrico"
+      ]
+    },
+    {
+      "id": "tib-2027-01-31",
+      "date": "2027-01-31",
+      "day_name": "Domingo",
+      "suggested_time": "20:00",
+      "pillar": "Oferta",
+      "format": "Carrusel 4:5",
+      "topic": "Arquitectura moderna de un pipeline deportivo ligero",
+      "hook_3s": "Así es como mis algoritmos procesan la analítica del béisbol invernal sin gastar una fortuna en servidores pesados.",
+      "cta_keyword": "SISTEMA",
+      "status": "Pendiente",
+      "script_or_slides": [
+        "Lámina 1: Arquitectura moderna de un pipeline deportivo ligero y de bajo costo en Tibumétrico.",
+        "Lámina 2: Etapa 1 - Extracción eficiente desde fuentes HTTP con caché inteligente y reintentos automáticos para evitar pérdida de información en vivo.",
+        "Lámina 3: Etapa 2 - Validación rigurosa de esquemas en memoria antes de permitir que cualquier dato corrupto contamine el modelo.",
+        "Lámina 4: Etapa 3 - Persistencia columnar idempotente utilizando DuckDB, optimizada para consultas masivas instantáneas.",
+        "Lámina 5: Etapa 4 - Cómputo determinista mediante SQL avanzado para extraer métricas sabermétricas reales y sin sesgos.",
+        "Lámina 6: Etapa 5 - Capa de narración y entrega automatizada directo al usuario final, transformando código complejo en un análisis claro.",
+        "Lámina 7: ¿El resultado? Todo nuestro núcleo analítico cabe en un contenedor eficiente, ligero y sin mantenimientos absurdos.",
+        "Lámina 8: No necesitas un departamento corporativo de tecnología para entender la sabermetría de la LVBP y el Caribe; necesitas la arquitectura correcta.",
+        "Lámina 9 (CTA): ¿Quieres implementar nuestros pipelines, auditorías o sistemas de datos en tu proyecto deportivo? Comenta la palabra SISTEMA y te enviaré la guía técnica completa por DM."
+      ],
+      "caption": "La analítica avanzada y la ingeniería de datos en el béisbol invernal no tienen por qué ser lentas, costosas ni aburridas. Diseñamos una arquitectura limpia de cinco etapas que procesa la LVBP con precisión quirúrgica y bajo costo operativo. Si quieres llevar tu pasión o tu proyecto al siguiente nivel con nuestros modelos en Python y DuckDB, comenta la palabra SISTEMA.",
+      "hashtags": [
+        "#Tibumetrico",
+        "#Python",
+        "#DuckDB",
+        "#Sabermetria",
+        "#DataEngineering"
+      ],
+      "operational_note": "Entrega en lote de los guiones de video de la semana siguiente.",
+      "source_chunk_id": "3c5b6051a95d8b2b6de142d7842f98a28cc5f694d75a508bb6523afa2311e8e8",
+      "source_section_title": "1. Arquitectura moderna de un pipeline deportivo ligero y de bajo costo"
+    }
+  ]
+}
