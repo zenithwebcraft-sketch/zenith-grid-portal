@@ -18,6 +18,19 @@ export const metadata: Metadata = {
     'Plataforma multi-cliente de estrategia y grilla mensual de Instagram por ZenithWebCraft.',
 };
 
+const THEME_INIT_SCRIPT = `
+(function() {
+  try {
+    var saved = localStorage.getItem('zenith_theme');
+    if (saved === 'dark') {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  } catch (e) {}
+})();
+`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -26,9 +39,13 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      className={`${inter.variable} ${jetbrainsMono.variable} dark h-full antialiased`}
+      suppressHydrationWarning
+      className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-[#0B0E14] text-slate-100 font-sans selection:bg-indigo-500/30 selection:text-indigo-200">
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+      </head>
+      <body className="min-h-full bg-slate-50 text-slate-900 font-sans transition-colors selection:bg-indigo-500/25 selection:text-indigo-900 dark:bg-[#0B0E14] dark:text-slate-100 dark:selection:bg-indigo-500/30 dark:selection:text-indigo-200">
         {children}
       </body>
     </html>

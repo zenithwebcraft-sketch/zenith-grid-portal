@@ -56,9 +56,12 @@ const DEFAULT_PILLAR_COLORS: Record<string, string> = {
 };
 
 const STATUS_BADGE: Record<ContentStatus, string> = {
-  Pendiente: 'border-amber-500/30 bg-amber-500/10 text-amber-300',
-  Aprobado: 'border-indigo-500/30 bg-indigo-500/15 text-indigo-300',
-  Publicado: 'border-emerald-500/30 bg-emerald-500/15 text-emerald-300',
+  Pendiente:
+    'border-amber-300 bg-amber-50 text-amber-800 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-700 dark:text-amber-300',
+  Aprobado:
+    'border-indigo-300 bg-indigo-50 text-indigo-800 dark:border-indigo-500/30 dark:bg-indigo-500/15 dark:text-indigo-600 dark:text-indigo-300',
+  Publicado:
+    'border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-500/30 dark:bg-emerald-500/15 dark:text-emerald-700 dark:text-emerald-300',
 };
 
 const SAMPLE_DEMO_ITEMS: GridItem[] = [
@@ -243,12 +246,12 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
   if (loading) {
     return (
       <div className="space-y-4">
-        <div className="h-28 animate-pulse rounded-2xl border border-white/[0.06] bg-[#111622]" />
+        <div className="h-28 animate-pulse rounded-2xl border border-slate-200/80 dark:border-white/[0.06] bg-white dark:bg-[#111622]" />
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {[1, 2, 3].map((n) => (
             <div
               key={n}
-              className="h-48 animate-pulse rounded-2xl border border-white/[0.06] bg-[#111622]"
+              className="h-48 animate-pulse rounded-2xl border border-slate-200/80 dark:border-white/[0.06] bg-white dark:bg-[#111622]"
             />
           ))}
         </div>
@@ -259,25 +262,25 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
   return (
     <div className="space-y-6">
       {/* Top Brand Summary */}
-      <section className="rounded-2xl border border-white/[0.08] bg-[#111622] p-5 sm:p-6">
+      <section className="rounded-2xl border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#111622] p-5 sm:p-6">
         <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
           <div>
             <div className="flex flex-wrap items-center gap-2.5">
-              <span className="rounded-full border border-indigo-500/30 bg-indigo-500/15 px-3 py-0.5 font-mono text-xs font-semibold text-indigo-300">
+              <span className="rounded-full border border-indigo-500/30 bg-indigo-500/15 px-3 py-0.5 font-mono text-xs font-semibold text-indigo-600 dark:text-indigo-300">
                 {brandConfig?.identity?.ig_handle || `@${clientId}`}
               </span>
               {grid?.month && (
-                <span className="rounded-full border border-white/[0.08] bg-white/[0.04] px-2.5 py-0.5 text-xs text-slate-300">
+                <span className="rounded-full border border-slate-200 dark:border-white/[0.08] bg-slate-100 dark:bg-white/[0.04] px-2.5 py-0.5 text-xs text-slate-700 dark:text-slate-300">
                   {grid.month}
                 </span>
               )}
               {previewSample && (
-                <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-xs font-medium text-amber-300">
+                <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-xs font-medium text-amber-700 dark:text-amber-300">
                   Modo vista previa demo
                 </span>
               )}
             </div>
-            <h1 className="mt-2 text-xl font-semibold tracking-tight text-white sm:text-2xl">
+            <h1 className="mt-2 text-xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-2xl">
               {brandConfig?.identity?.display_name || clientId} · Grilla Mensual
             </h1>
           </div>
@@ -288,7 +291,7 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
               {pillars.map((p) => (
                 <div
                   key={p.id || p.name}
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-[#0B0E14] px-3 py-1.5 text-xs"
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-[#0B0E14] px-3 py-1.5 text-xs"
                 >
                   <span
                     className="h-2.5 w-2.5 rounded-full"
@@ -297,8 +300,8 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
                         p.color || pillarColorMap[p.name] || '#6366F1',
                     }}
                   />
-                  <span className="font-medium text-slate-200">{p.name}</span>
-                  <span className="font-mono text-slate-400">
+                  <span className="font-medium text-slate-800 dark:text-slate-200">{p.name}</span>
+                  <span className="font-mono text-slate-500 dark:text-slate-400">
                     {p.percentage}%
                   </span>
                 </div>
@@ -310,33 +313,33 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
 
       {/* Telegram Automatic Deliveries Card */}
       {brandConfig && (
-        <section className="rounded-2xl border border-white/[0.08] bg-[#111622] p-5 sm:p-6">
-          <div className="flex flex-col justify-between gap-4 border-b border-white/[0.06] pb-4 sm:flex-row sm:items-center">
+        <section className="rounded-2xl border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#111622] p-5 sm:p-6">
+          <div className="flex flex-col justify-between gap-4 border-b border-slate-200/80 dark:border-white/[0.06] pb-4 sm:flex-row sm:items-center">
             <div className="flex items-start gap-3">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-indigo-500/30 bg-indigo-500/15 text-indigo-300">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-indigo-500/30 bg-indigo-500/15 text-indigo-600 dark:text-indigo-300">
                 <Send className="h-4 w-4" />
               </div>
               <div>
                 <div className="flex flex-wrap items-center gap-2">
-                  <h2 className="text-base font-semibold text-white">
+                  <h2 className="text-base font-semibold text-slate-900 dark:text-white">
                     Tus entregas automáticas por Telegram
                   </h2>
                   {brandConfig.identity?.telegram_chat_id?.trim() ? (
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-medium text-emerald-300">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-medium text-emerald-700 dark:text-emerald-300">
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                       Telegram conectado
                     </span>
                   ) : (
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-medium text-amber-300">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-medium text-amber-700 dark:text-amber-300">
                       <span className="h-1.5 w-1.5 rounded-full bg-amber-400" />
                       Pendiente de vincular
                     </span>
                   )}
                 </div>
-                <p className="mt-0.5 flex items-center gap-1.5 text-xs text-slate-400">
+                <p className="mt-0.5 flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
                   <Globe className="h-3.5 w-3.5 text-slate-500" />
                   <span>Zona horaria activa:</span>
-                  <code className="rounded bg-white/[0.05] px-1.5 py-0.5 font-mono text-[11px] text-slate-200">
+                  <code className="rounded bg-slate-100 dark:bg-white/[0.05] px-1.5 py-0.5 font-mono text-[11px] text-slate-800 dark:text-slate-200">
                     {brandConfig.identity?.timezone || 'UTC'}
                   </code>
                 </p>
@@ -347,7 +350,7 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
               href="https://t.me/zwc_radar_bot"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl border border-indigo-500/30 bg-indigo-500/15 px-3.5 py-2 text-xs font-medium text-indigo-200 transition hover:bg-indigo-500/25"
+              className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl border border-indigo-500/30 bg-indigo-500/15 px-3.5 py-2 text-xs font-medium text-indigo-700 dark:text-indigo-200 transition hover:bg-indigo-500/25"
             >
               <Send className="h-3.5 w-3.5" />
               <span>Abrir bot @zwc_radar_bot</span>
@@ -356,51 +359,51 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
           </div>
 
           <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-3">
-            <div className="rounded-xl border border-white/[0.06] bg-[#0B0E14]/80 p-3.5">
-              <div className="flex items-center gap-2 text-xs font-medium text-indigo-300">
+            <div className="rounded-xl border border-slate-200/80 dark:border-white/[0.06] bg-slate-50 dark:bg-slate-50 dark:bg-[#0B0E14]/80 p-3.5">
+              <div className="flex items-center gap-2 text-xs font-medium text-indigo-600 dark:text-indigo-300">
                 <CalendarDays className="h-3.5 w-3.5" />
                 <span>Publicaciones en Feed</span>
               </div>
-              <p className="mt-1.5 text-sm font-semibold text-white">
+              <p className="mt-1.5 text-sm font-semibold text-slate-900 dark:text-white">
                 {(brandConfig.cadence_and_pillars?.preferred_days || [])
                   .map((d) => DAY_EN_TO_ES[d] || d)
                   .join(', ') || 'Sin definir'}
               </p>
-              <p className="mt-1 text-[11px] text-slate-400">
+              <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
                 Recibes el álbum PNG listo + copy y hashtags ese mismo día.
               </p>
             </div>
 
-            <div className="rounded-xl border border-white/[0.06] bg-[#0B0E14]/80 p-3.5">
-              <div className="flex items-center gap-2 text-xs font-medium text-blue-300">
+            <div className="rounded-xl border border-slate-200/80 dark:border-white/[0.06] bg-slate-50 dark:bg-slate-50 dark:bg-[#0B0E14]/80 p-3.5">
+              <div className="flex items-center gap-2 text-xs font-medium text-blue-700 dark:text-blue-300">
                 <Video className="h-3.5 w-3.5" />
                 <span>Lote semanal de guiones (Reels)</span>
               </div>
-              <p className="mt-1.5 text-sm font-semibold text-white">
+              <p className="mt-1.5 text-sm font-semibold text-slate-900 dark:text-white">
                 {DAY_EVERY_ES[
                   brandConfig.cadence_and_pillars?.batch_video_scripts_day || ''
                 ] ||
                   brandConfig.cadence_and_pillars?.batch_video_scripts_day ||
                   'Todos los domingos'}
               </p>
-              <p className="mt-1 text-[11px] text-slate-400">
+              <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
                 Resumen con los hooks y guiones para grabar la semana siguiente.
               </p>
             </div>
 
-            <div className="rounded-xl border border-white/[0.06] bg-[#0B0E14]/80 p-3.5">
-              <div className="flex items-center gap-2 text-xs font-medium text-purple-300">
+            <div className="rounded-xl border border-slate-200/80 dark:border-white/[0.06] bg-slate-50 dark:bg-slate-50 dark:bg-[#0B0E14]/80 p-3.5">
+              <div className="flex items-center gap-2 text-xs font-medium text-purple-700 dark:text-purple-300">
                 <Clock className="h-3.5 w-3.5" />
                 <span>Recordatorio de Stories</span>
               </div>
-              <p className="mt-1.5 text-sm font-semibold text-white">
+              <p className="mt-1.5 text-sm font-semibold text-slate-900 dark:text-white">
                 {DAY_EVERY_ES[
                   brandConfig.cadence_and_pillars?.stories_reset_day || ''
                 ] ||
                   brandConfig.cadence_and_pillars?.stories_reset_day ||
                   'Todos los sábados'}
               </p>
-              <p className="mt-1 text-[11px] text-slate-400">
+              <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
                 Pausa de 24h en Stories para reiniciar el alcance algorítmico.
               </p>
             </div>
@@ -410,16 +413,16 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
 
       {/* Empty State */}
       {isEmpty ? (
-        <section className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-white/[0.12] bg-[#111622]/70 px-6 py-16 text-center">
-          <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-indigo-500/30 bg-indigo-500/10 text-indigo-400">
+        <section className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-200 dark:border-white/[0.12] bg-white/80 dark:bg-white dark:bg-[#111622]/70 px-6 py-16 text-center">
+          <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-indigo-500/30 bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
             <CalendarDays className="h-7 w-7" />
           </div>
-          <h2 className="mt-5 text-lg font-semibold text-white sm:text-xl">
+          <h2 className="mt-5 text-lg font-semibold text-slate-900 dark:text-white sm:text-xl">
             Tu grilla mensual está en preparación
           </h2>
-          <p className="mt-2 max-w-md text-sm leading-relaxed text-slate-400">
+          <p className="mt-2 max-w-md text-sm leading-relaxed text-slate-500 dark:text-slate-400">
             Aún no hay publicaciones cargadas en{' '}
-            <code className="rounded bg-white/[0.06] px-1.5 py-0.5 font-mono text-xs text-slate-200">
+            <code className="rounded bg-slate-100 dark:bg-white/[0.06] px-1.5 py-0.5 font-mono text-xs text-slate-800 dark:text-slate-200">
               /public/data/clients/{clientId}/monthly_grid.json
             </code>
             . Completa tu onboarding para generar tu configuración de marca o
@@ -436,9 +439,9 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
             <button
               type="button"
               onClick={() => setPreviewSample(true)}
-              className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-white/[0.04] px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/[0.08] hover:text-white"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-100 dark:bg-white/[0.04] px-4 py-2.5 text-sm font-medium text-slate-700 dark:text-slate-300 transition hover:bg-slate-100 dark:hover:bg-white/[0.08] hover:text-slate-900 dark:hover:text-slate-900 dark:text-white"
             >
-              <Eye className="h-4 w-4 text-indigo-400" />
+              <Eye className="h-4 w-4 text-indigo-600 dark:text-indigo-400" />
               <span>Ver ejemplo interactivo</span>
             </button>
           </div>
@@ -455,8 +458,8 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
                   onClick={() => setPillarFilter(pillarName)}
                   className={`rounded-xl border px-3 py-1.5 text-xs font-medium transition ${
                     pillarFilter === pillarName
-                      ? 'border-indigo-500/50 bg-indigo-500/20 text-indigo-200'
-                      : 'border-white/[0.08] bg-[#111622] text-slate-400 hover:text-slate-200'
+                      ? 'border-indigo-500/50 bg-indigo-500/20 text-indigo-700 dark:text-indigo-200'
+                      : 'border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#111622] text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:text-slate-200'
                   }`}
                 >
                   {pillarName}
@@ -466,21 +469,21 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
                 <button
                   type="button"
                   onClick={() => setPreviewSample(false)}
-                  className="ml-1 rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-1.5 text-xs font-medium text-amber-300 transition hover:bg-amber-500/20"
+                  className="ml-1 rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-1.5 text-xs font-medium text-amber-700 dark:text-amber-300 transition hover:bg-amber-500/20"
                 >
                   Salir de vista previa
                 </button>
               )}
             </div>
 
-            <div className="inline-flex self-start rounded-xl border border-white/[0.08] bg-[#111622] p-1">
+            <div className="inline-flex self-start rounded-xl border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#111622] p-1">
               <button
                 type="button"
                 onClick={() => setViewMode('calendar')}
                 className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition ${
                   viewMode === 'calendar'
-                    ? 'bg-indigo-500/20 text-indigo-200'
-                    : 'text-slate-400 hover:text-slate-200'
+                    ? 'bg-indigo-500/20 text-indigo-700 dark:text-indigo-200'
+                    : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:text-slate-200'
                 }`}
               >
                 <LayoutGrid className="h-3.5 w-3.5" />
@@ -491,8 +494,8 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
                 onClick={() => setViewMode('list')}
                 className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition ${
                   viewMode === 'list'
-                    ? 'bg-indigo-500/20 text-indigo-200'
-                    : 'text-slate-400 hover:text-slate-200'
+                    ? 'bg-indigo-500/20 text-indigo-700 dark:text-indigo-200'
+                    : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:text-slate-200'
                 }`}
               >
                 <List className="h-3.5 w-3.5" />
@@ -511,7 +514,7 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
                     key={item.id}
                     type="button"
                     onClick={() => setSelectedItem(item)}
-                    className="group flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#111622] p-4 text-left transition hover:-translate-y-0.5 hover:border-indigo-500/40 hover:bg-[#151B2B]"
+                    className="group flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#111622] p-4 text-left transition hover:-translate-y-0.5 hover:border-indigo-500/40 hover:bg-slate-50 dark:hover:bg-[#151B2B]"
                   >
                     <div className="space-y-3">
                       <div className="flex items-center justify-between gap-2">
@@ -530,38 +533,38 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
                         </span>
                       </div>
 
-                      <div className="flex items-center justify-between text-xs text-slate-400">
-                        <span className="font-medium text-slate-300">
+                      <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                        <span className="font-medium text-slate-700 dark:text-slate-300">
                           {item.day_name ? `${item.day_name} · ` : ''}
                           {item.date}
                         </span>
                         <span className="inline-flex items-center gap-1">
-                          <Clock className="h-3 w-3 text-indigo-400" />
+                          <Clock className="h-3 w-3 text-indigo-600 dark:text-indigo-400" />
                           {item.suggested_time}
                         </span>
                       </div>
 
-                      <h3 className="line-clamp-2 text-sm font-semibold text-white group-hover:text-indigo-200">
+                      <h3 className="line-clamp-2 text-sm font-semibold text-slate-900 dark:text-white group-hover:text-indigo-700 dark:text-indigo-200">
                         {item.topic}
                       </h3>
 
-                      <div className="rounded-xl border border-white/[0.06] bg-[#0B0E14] p-2.5">
-                        <span className="inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-indigo-400">
+                      <div className="rounded-xl border border-slate-200/80 dark:border-white/[0.06] bg-slate-50 dark:bg-[#0B0E14] p-2.5">
+                        <span className="inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
                           <Sparkles className="h-3 w-3" />
                           Hook 3s
                         </span>
-                        <p className="mt-1 line-clamp-2 text-xs text-slate-300">
+                        <p className="mt-1 line-clamp-2 text-xs text-slate-700 dark:text-slate-300">
                           “{item.hook_3s}”
                         </p>
                       </div>
                     </div>
 
-                    <div className="mt-4 flex items-center justify-between border-t border-white/[0.06] pt-3 text-xs">
-                      <span className="rounded-md border border-white/[0.08] bg-white/[0.04] px-2 py-0.5 font-medium text-slate-300">
+                    <div className="mt-4 flex items-center justify-between border-t border-slate-200/80 dark:border-white/[0.06] pt-3 text-xs">
+                      <span className="rounded-md border border-slate-200 dark:border-white/[0.08] bg-slate-100 dark:bg-white/[0.04] px-2 py-0.5 font-medium text-slate-700 dark:text-slate-300">
                         {item.format}
                       </span>
                       {item.cta_keyword && (
-                        <span className="inline-flex items-center gap-1 font-mono text-[11px] text-indigo-300">
+                        <span className="inline-flex items-center gap-1 font-mono text-[11px] text-indigo-600 dark:text-indigo-300">
                           <MessageSquareText className="h-3 w-3" />
                           {item.cta_keyword}
                         </span>
@@ -580,11 +583,11 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
                     key={item.id}
                     type="button"
                     onClick={() => setSelectedItem(item)}
-                    className="group flex w-full flex-col justify-between gap-4 rounded-2xl border border-white/[0.08] bg-[#111622] p-4 text-left transition hover:border-indigo-500/40 hover:bg-[#151B2B] sm:flex-row sm:items-center"
+                    className="group flex w-full flex-col justify-between gap-4 rounded-2xl border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#111622] p-4 text-left transition hover:border-indigo-500/40 hover:bg-slate-50 dark:hover:bg-[#151B2B] sm:flex-row sm:items-center"
                   >
                     <div className="space-y-1.5">
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="font-mono text-xs text-slate-400">
+                        <span className="font-mono text-xs text-slate-500 dark:text-slate-400">
                           {item.date} · {item.suggested_time}
                         </span>
                         <span
@@ -593,21 +596,21 @@ export function DashboardClient({ clientId }: DashboardClientProps) {
                         >
                           {item.pillar}
                         </span>
-                        <span className="rounded-md border border-white/[0.08] bg-white/[0.04] px-2 py-0.5 text-[11px] text-slate-300">
+                        <span className="rounded-md border border-slate-200 dark:border-white/[0.08] bg-slate-100 dark:bg-white/[0.04] px-2 py-0.5 text-[11px] text-slate-700 dark:text-slate-300">
                           {item.format}
                         </span>
                       </div>
-                      <h3 className="text-sm font-semibold text-white group-hover:text-indigo-200 sm:text-base">
+                      <h3 className="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-indigo-700 dark:text-indigo-200 sm:text-base">
                         {item.topic}
                       </h3>
-                      <p className="text-xs text-slate-400">
+                      <p className="text-xs text-slate-500 dark:text-slate-400">
                         Hook: “{item.hook_3s}”
                       </p>
                     </div>
 
                     <div className="flex shrink-0 items-center gap-3">
                       {item.cta_keyword && (
-                        <span className="inline-flex items-center gap-1 rounded-lg border border-indigo-500/20 bg-indigo-500/10 px-2.5 py-1 font-mono text-xs text-indigo-300">
+                        <span className="inline-flex items-center gap-1 rounded-lg border border-indigo-500/20 bg-indigo-500/10 px-2.5 py-1 font-mono text-xs text-indigo-600 dark:text-indigo-300">
                           <MessageSquareText className="h-3.5 w-3.5" />
                           {item.cta_keyword}
                         </span>
